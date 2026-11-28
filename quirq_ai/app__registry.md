@@ -24,4 +24,4 @@ Notable exports: `STORY`.
 
 [`app/registry/story.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/registry/story.ts) · code · 4284 bytes
 
-_Generated 2026-11-27 15:41 UTC from `main`._
+_Generated 2026-11-28 14:37 UTC from `main`._

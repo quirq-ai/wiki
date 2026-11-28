@@ -14,4 +14,4 @@ right`, and 199 more. Defines or consumes CSS custom properties (design tokens).
 
 [`css/style.css`](https://github.com/quirq-ai/quirq-orbit/blob/main/css/style.css) · code · 63262 bytes
 
-_Generated 2026-11-27 15:41 UTC from `main`._
+_Generated 2026-11-28 14:37 UTC from `main`._

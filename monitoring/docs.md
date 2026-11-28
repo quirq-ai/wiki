@@ -14,4 +14,4 @@ blobs.
 
 [`docs/calendar-phone.png`](https://github.com/quirq-ai/monitoring/blob/main/docs/calendar-phone.png) · binary · 96025 bytes
 
-_Generated 2026-11-27 15:41 UTC from `main`._
+_Generated 2026-11-28 14:37 UTC from `main`._

@@ -50,4 +50,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/textures` | 1 | [src__textures.md](src__textures.md) |
 | `src/ui` | 30 | [src__ui.md](src__ui.md) |
 
-_Generated 2026-11-27 15:41 UTC._
+_Generated 2026-11-28 14:38 UTC._

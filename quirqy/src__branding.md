@@ -41,4 +41,4 @@ Automated test file.
 
 [`src/branding/logo-preference.test.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/branding/logo-preference.test.js) · code · 9310 bytes
 
-_Generated 2026-11-27 15:41 UTC from `quirq`._
+_Generated 2026-11-28 14:38 UTC from `quirq`._
