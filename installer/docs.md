@@ -15,4 +15,4 @@ main until v2.
 
 [`docs/xo-space-canary.md`](https://github.com/quirq-ai/installer/blob/main/docs/xo-space-canary.md) · code · 7637 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

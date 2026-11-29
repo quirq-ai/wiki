@@ -37,4 +37,4 @@ Static dev server with caching disabled, so edits show on reload. Runnable as a 
 
 [`serve.py`](https://github.com/quirq-ai/quirq-orbit/blob/main/serve.py) · code · 488 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

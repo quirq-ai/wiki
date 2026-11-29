@@ -13,4 +13,4 @@ process.stderr.write(control: ${err.message}\n); process.exitCode = 1; }, ).
 
 [`bin/control.js`](https://github.com/quirq-ai/control/blob/main/bin/control.js) · code · 227 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

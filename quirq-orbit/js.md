@@ -64,4 +64,4 @@ not edit by hand. Notable exports: `WRITING`.
 
 [`js/writing.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/writing.js) · code · 120635 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

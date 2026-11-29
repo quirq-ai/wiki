@@ -12,4 +12,4 @@ Url file `isoglow-anatomy-demo.url`. https://isoglow.dev/demo/anatomy#tf.
 
 [`Chat/quirq-explainer/inputs/isoglow-anatomy-demo.url`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-explainer/inputs/isoglow-anatomy-demo.url) · code · 36 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

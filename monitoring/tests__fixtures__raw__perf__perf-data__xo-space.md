@@ -12,4 +12,4 @@ Jsonl file `xo-space-server-start.jsonl`.
 
 [`tests/fixtures/raw/perf/perf-data/xo-space/xo-space-server-start.jsonl`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/perf/perf-data/xo-space/xo-space-server-start.jsonl) · code · 7693 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

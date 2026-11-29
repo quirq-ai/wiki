@@ -12,4 +12,4 @@ Markdown page “launchpad”. XO Launchpad CLI: create apps and manage deployme
 
 [`Chat/quirq-ai-wiki/launchpad/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/launchpad/output/one-pager.md) · code · 1555 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._

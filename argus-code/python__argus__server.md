@@ -34,4 +34,4 @@ FastAPI app builder + uvicorn launcher. Classes: `ServerOpts`, `SafeStaticFiles`
 
 [`python/argus/server/app.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/server/app.py) · code · 9353 bytes
 
-_Generated 2026-11-28 14:37 UTC from `main`._
+_Generated 2026-11-29 14:38 UTC from `main`._
