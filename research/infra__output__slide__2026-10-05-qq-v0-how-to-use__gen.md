@@ -22,4 +22,4 @@ slide per page Fonts: Inter, Poppins and JetBrains Mono from Google Fonts.
 
 [`infra/output/slide/2026-10-05-qq-v0-how-to-use/gen/render.js`](https://github.com/quirq-ai/research/blob/main/infra/output/slide/2026-10-05-qq-v0-how-to-use/gen/render.js) · code · 3392 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -8,17 +8,16 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### chat-without-runtime.json
 
-JSON document `chat-without-runtime.json` whose top-level keys are `antigravity`,
-`claude_code`, `codex`, `grokbot`, `hermes`, `openclaw`. Structured data consumed by the
-surrounding app or tooling.
+JSON file `chat-without-runtime.json` that did not parse from the prefix that was read. Open
+the source file for the full document.
 
-[`tests/fixtures/golden/chat-without-runtime.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/golden/chat-without-runtime.json) · code · 63246 bytes
+[`tests/fixtures/golden/chat-without-runtime.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/golden/chat-without-runtime.json) · code · 79438 bytes
 
 ### frozen-surfaces.json
 
 JSON file `frozen-surfaces.json` that did not parse from the prefix that was read. Open the
 source file for the full document.
 
-[`tests/fixtures/golden/frozen-surfaces.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/golden/frozen-surfaces.json) · code · 180607 bytes
+[`tests/fixtures/golden/frozen-surfaces.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/golden/frozen-surfaces.json) · code · 224591 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

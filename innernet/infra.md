@@ -15,4 +15,4 @@ show, qqsync pin, or the qqsync.manifest library); never parse it any other way.
 
 [`infra/repo.toml`](https://github.com/quirq-ai/innernet/blob/main/infra/repo.toml) · code · 1843 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

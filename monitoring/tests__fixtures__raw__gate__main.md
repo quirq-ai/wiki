@@ -14,4 +14,4 @@ rollers move these pins. Sections: `infra-config`, `sync`.
 
 [`tests/fixtures/raw/gate/main/pins.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gate/main/pins.toml) · code · 517 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -90,4 +90,4 @@ so it runs in the browser.
 
 [`components/beats/space-showcase.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/components/beats/space-showcase.tsx) · code · 11273 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

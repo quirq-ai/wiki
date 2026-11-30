@@ -14,35 +14,57 @@ The agy runtime: storm's contract on agy's headless stream-json (storm ch 04).
 
 ### account.py
 
-What an agy session knows about its account: the login it started with and agy's own usage
-windows (storm ch 04 §10). Classes: `Window`, `UsageGuard`. Functions: `login_fingerprint`,
-`account_fingerprint`, `logged_in`, `window_name`, `command_data`, `parse_usage`,
-`json_response`, `group_of`, and 3 more.
+What an agy session knows of agy's own usage windows (storm ch 04 §10); its login is read by
+`lifecycle/login.py`. Classes: `Window`, `UsageGuard`. Functions: `window_name`,
+`command_data`, `parse_usage`, `json_response`, `group_of`, `agy_error`, `is_quota`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/account.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/account.py) · code · 11584 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/account.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/account.py) · code · 8130 bytes
+
+### acp_session.py
+
+One agy session over the Agent Client Protocol: `agy acp`, one long-lived process per
+session, JSON-RPC over its stdio (agy 1.5.15+). Classes: `AcpError`, `SandboxState`,
+`AcpSession`. Functions: `sandbox_can_start`.
+
+[`services/cowork_agent/adapters/antigravity/runtime/acp_session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/acp_session.py) · code · 37762 bytes
+
+### acp_wire.py
+
+agy's ACP `session/update` notifications as contract events. Classes: `AcpWire`. Functions:
+`acp_usage`, `diff_stat`, `command_result`.
+
+[`services/cowork_agent/adapters/antigravity/runtime/acp_wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/acp_wire.py) · code · 14540 bytes
 
 ### argv.py
 
-The command line of one agy process (storm ch 04 §1). Functions: `argv`, `user_line`,
-`schema_text`.
+The command line of one agy process (storm ch 04 §1): print mode's (`argv) or ACP's
+(acp_argv`). Functions: `argv`, `acp_argv`, `user_line`, `schema_text`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/argv.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/argv.py) · code · 2300 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/argv.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/argv.py) · code · 2743 bytes
+
+### config.py
+
+How XO runs agy, from `config/agents/antigravity/settings.json` Functions: `load`,
+`transport`, `terminal_sandbox`.
+
+[`services/cowork_agent/adapters/antigravity/runtime/config.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/config.py) · code · 1463 bytes
 
 ### core.py
 
 The agy runtime: storm's contract (`adapters/contract.py`) on agy's headless stream-json
-(storm ch 04). Classes: `_Executor`, `AgyRuntime`. Functions: `find_binary`, `models_from`,
-`runtime`. Built with FastAPI.
+(storm ch 04), or on `agy acp` (the Agent Client Protocol, agy 1.5.15+), chosen per session
+by `transport_for`. Classes: `_Executor`, `AgyRuntime`. Functions: `transport_for`,
+`models_from`, `runtime`. Built with FastAPI.
 
-[`services/cowork_agent/adapters/antigravity/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/core.py) · code · 17002 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/core.py) · code · 17007 bytes
 
 ### env.py
 
 The env one agy process runs with, built from scratch at spawn time (storm ch 04 §10, ch 16
-§1), and where agy keeps its files. Functions: `agy_home`, `config_root`, `token_file`,
-`brain_dir`, `session_env`, `probe_env`.
+§1), and where agy keeps its files. Functions: `agy_home`, `config_root`, `brain_dir`,
+`session_env`, `probe_env`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/env.py) · code · 3855 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/env.py) · code · 3550 bytes
 
 ### hooks.py
 
@@ -79,14 +101,14 @@ What agy leaves running when it ends (storm ch 04 §7). Functions: `descendants`
 """One agy session: an agy stream-json process for its conversation, and the socket XO's
 plugin reaches it through (storm ch 04 §1–§9).
 
-[`services/cowork_agent/adapters/antigravity/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/session.py) · code · 70090 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/session.py) · code · 71835 bytes
 
 ### support.py
 
 What the agy runtime supports: `check(spec)` (storm ch 01 §6) and the feature list (ch 01
 §4.8, ch 04 §5). Functions: `check`, `features`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/support.py) · code · 14586 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/support.py) · code · 16486 bytes
 
 ### tools.py
 
@@ -94,21 +116,22 @@ agy's tool calls in the contract's neutral terms (storm ch 04 §8). Classes: `Ca
 Functions: `one_line`, `absolute`, `direct_mcp`, `describe`, `protected_paths`, `protected`,
 `protected_any`, `inside`, and 2 more.
 
-[`services/cowork_agent/adapters/antigravity/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/tools.py) · code · 13532 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/tools.py) · code · 13665 bytes
 
 ### transcript.py
 
 agy's own files read as the contract's transcript (storm ch 04 §9, §10; §0.110), and the
 live follower of a sub-agent's steps. Classes: `Tail`. Functions: `transcript_file`,
-`steps`, `parse_lines`, `result_text`, `message_text`, `items`, `page`, `read`, and 4 more.
+`steps`, `parse_lines`, `strip_header`, `result_text`, `message_text`, `items`, `page`, and
+5 more.
 
-[`services/cowork_agent/adapters/antigravity/runtime/transcript.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/transcript.py) · code · 13828 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/transcript.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/transcript.py) · code · 13977 bytes
 
 ### wire.py
 
 agy's stream-json output as contract events (storm ch 04 §7, §8). Classes: `Out`, `_Tool`,
 `_Run`, `_Turn`, `Wire`. Functions: `usage_of`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/wire.py) · code · 21818 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/wire.py) · code · 21825 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

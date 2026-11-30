@@ -14,4 +14,4 @@ Serve generated media and videos from the content store at the URLs records alre
 
 [`app/research/[...path]/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/research/[...path]/route.ts) · code · 4216 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

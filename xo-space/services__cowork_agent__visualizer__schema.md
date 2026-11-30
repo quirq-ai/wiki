@@ -28,7 +28,7 @@ JSON document `github-issues.schema.json` whose top-level keys are `$schema`, `$
 `title`, `description`, `type`, `additionalProperties`, `required`, `properties`,
 `definitions`. Structured data consumed by the surrounding app or tooling.
 
-[`services/cowork_agent/visualizer/schema/github-issues.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/github-issues.schema.json) · code · 10515 bytes
+[`services/cowork_agent/visualizer/schema/github-issues.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/github-issues.schema.json) · code · 15631 bytes
 
 ### inbox.schema.json
 
@@ -126,4 +126,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`services/cowork_agent/visualizer/schema/workitems.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/workitems.schema.json) · code · 10095 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

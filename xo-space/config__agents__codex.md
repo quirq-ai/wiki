@@ -15,12 +15,12 @@ JSON document `capabilities.json` whose top-level keys are `models`, `data`, `ch
 
 ### manifest.json
 
-JSON document `manifest.json` whose top-level keys are `name`, `binary`, `install_url`,
-`home_dir`, `env_file`, `config_file`, `agents_dir`, `workspace_dir`, `provisioning_log`,
-`precreate_home_for_skills`, `cwd`, `project_config_paths`, and 6 more. Structured data
-consumed by the surrounding app or tooling.
+JSON document `manifest.json` whose top-level keys are `name`, `boot_rank`, `binary`,
+`account_kind`, `lifecycle`, `legacy_paths`, `install_url`, `home_dir`, `env_file`,
+`config_file`, `agents_dir`, `workspace_dir`, and 10 more. Structured data consumed by the
+surrounding app or tooling.
 
-[`config/agents/codex/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/manifest.json) · code · 1004 bytes
+[`config/agents/codex/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/manifest.json) · code · 1367 bytes
 
 ### settings.json
 
@@ -36,7 +36,7 @@ Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log
 `prov`, `install_apt_prereqs`, `install_node`, `write_repo_env_file`, `seed_agent_env`,
 `check_codex_cli`, and 1 more.
 
-[`config/agents/codex/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/setup.sh) · code · 10522 bytes
+[`config/agents/codex/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/setup.sh) · code · 10567 bytes
 
 ### troubleshoot.py
 
@@ -46,4 +46,4 @@ __name__ == '__main__'`. Classes: `Report`. Functions: `expand`, `load_json`,
 
 [`config/agents/codex/troubleshoot.py`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/troubleshoot.py) · code · 5749 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

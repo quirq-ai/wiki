@@ -54,11 +54,11 @@ Git provenance for one project — its origin URL and default branch. Functions:
 
 ### github_mirror.py
 
-`~/.quirq/projects//github/issues.json` — the GitHub issue mirror. Classes: `MirrorState`.
-Functions: `mirror_path`, `read_mirror`, `load_state`, `record_pages`, `record_failure`,
-`reset_mirror`.
+`~/.quirq/projects//github/issues.json` — the GitHub issue and pull request mirror. Classes:
+`MirrorState`. Functions: `mirror_path`, `read_mirror`, `load_state`, `mirror_pulls`,
+`record_pages`, `record_failure`, `reset_mirror`.
 
-[`services/cowork_agent/visualizer/github_mirror.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/github_mirror.py) · code · 15082 bytes
+[`services/cowork_agent/visualizer/github_mirror.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/github_mirror.py) · code · 22988 bytes
 
 ### migrate.py
 
@@ -92,7 +92,7 @@ Moved to services.storage.reader; this import path stays valid.
 Aggregate every installed read-only session telemetry capability. Classes:
 `SessionTelemetryUnavailable`. Functions: `build_session_telemetry`. Built with FastAPI.
 
-[`services/cowork_agent/visualizer/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/session_telemetry.py) · code · 15549 bytes
+[`services/cowork_agent/visualizer/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/session_telemetry.py) · code · 17380 bytes
 
 ### source_loader.py
 
@@ -106,7 +106,7 @@ Dynamic loader for the active agent's visualizer source module. Functions:
 Space graph builder — maps ```` to the xo-atlas space.json shape. Functions:
 `build_space_data`, `materialize`.
 
-[`services/cowork_agent/visualizer/space_index.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/space_index.py) · code · 21604 bytes
+[`services/cowork_agent/visualizer/space_index.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/space_index.py) · code · 26840 bytes
 
 ### state.py
 
@@ -144,7 +144,7 @@ Watcher main loop — drains the runtime source(s), fans events to sinks, refres
 workspace tier, and persists offsets. Classes: `Watcher`. Functions: `start_watcher`. Built
 with FastAPI.
 
-[`services/cowork_agent/visualizer/watcher.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/watcher.py) · code · 15245 bytes
+[`services/cowork_agent/visualizer/watcher.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/watcher.py) · code · 15214 bytes
 
 ### workitem_claims.py
 
@@ -179,4 +179,4 @@ Workspace discovery — every project the watcher should track. Functions:
 
 [`services/cowork_agent/visualizer/workspace_index.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace_index.py) · code · 3268 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

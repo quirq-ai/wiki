@@ -10,16 +10,16 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Presets: every storm surface becomes a `SessionSpec` (design ch 10). Functions: `build`.
 
-[`services/cowork_agent/storm/presets/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/__init__.py) · code · 1520 bytes
+[`services/cowork_agent/storm/presets/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/__init__.py) · code · 1545 bytes
 
 ### common.py
 
 What every preset shares (design ch 10 §2) and the rules that read a runtime's feature list
 instead of its name (ch 10 §5; §0.70, §0.90). Classes: `Intelligence`, `PresetContext`,
 `PresetResult`, `PresetRefused`. Functions: `offered`, `thread_mode`, `default_effort`,
-`intended_effort`, `role_prompt`, `fingerprint`.
+`intended_effort`, `role_prompt`, `fingerprint`, `with_persona`, `persona_record`.
 
-[`services/cowork_agent/storm/presets/common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/common.py) · code · 5860 bytes
+[`services/cowork_agent/storm/presets/common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/common.py) · code · 7924 bytes
 
 ### coordinators.py
 
@@ -38,6 +38,6 @@ owner decisions ch 10 §13.3–§13.5). Functions: `build`.
 
 A thread, and a job run, which is a thread (design ch 10 §4.4, §4.5). Functions: `build`.
 
-[`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 1762 bytes
+[`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 2674 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

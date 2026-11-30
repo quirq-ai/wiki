@@ -18,7 +18,7 @@ GitHub connector — gh auth login (CLI device-flow) acquisition. Classes: `_Ses
 Functions: `gh_login_token`, `missing_scopes`, `existing_login`, `import_existing_login`,
 `start_login`, `poll_login`, `connect`, `cancel_login`. Built with FastAPI.
 
-[`services/cowork_agent/connectors/github/cli_auth.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/cli_auth.py) · code · 18611 bytes
+[`services/cowork_agent/connectors/github/cli_auth.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/cli_auth.py) · code · 18688 bytes
 
 ### common.py
 
@@ -30,19 +30,20 @@ GitHub connector — shared core, common to every auth method. Functions: `get_g
 
 ### issue_actions.py
 
-The GitHub reads a *person* triggers: fetch one issue, ask who we are. Classes:
-`IssueResult`, `LoginResult`. Functions: `fetch_issue`, `authenticated_login`.
+The GitHub reads a *person* triggers: fetch one issue or pull request, ask who we are.
+Classes: `IssueResult`, `LoginResult`, `DetailResult`. Functions: `fetch_issue`,
+`authenticated_login`, `fetch_detail`.
 
-[`services/cowork_agent/connectors/github/issue_actions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/issue_actions.py) · code · 6474 bytes
+[`services/cowork_agent/connectors/github/issue_actions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/issue_actions.py) · code · 13696 bytes
 
 ### issues.py
 
 One repo's open GitHub issues, read through `gh api graphql`. Classes: `RepoRef`,
 `RateLimit`, `IssuesResult`, `GhResult`. Functions: `parse_remote_url`, `parse_repo_slug`,
-`query_connections`, `gh_available`, `run_graphql`, `run_rest`, `fetch_open_issues`,
-`fetch_open_issues_for_remote`.
+`query_connections`, `gh_available`, `run_graphql`, `run_rest`, `person`, `total_count`, and
+6 more.
 
-[`services/cowork_agent/connectors/github/issues.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/issues.py) · code · 25133 bytes
+[`services/cowork_agent/connectors/github/issues.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/issues.py) · code · 33590 bytes
 
 ### pat.py
 
@@ -51,4 +52,4 @@ GitHub connector — PAT (Personal Access Token) acquisition. Functions: `looks_
 
 [`services/cowork_agent/connectors/github/pat.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/connectors/github/pat.py) · code · 1948 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

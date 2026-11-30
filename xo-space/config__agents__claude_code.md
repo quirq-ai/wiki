@@ -15,12 +15,12 @@ JSON document `capabilities.json` whose top-level keys are `models`, `data`, `ch
 
 ### manifest.json
 
-JSON document `manifest.json` whose top-level keys are `name`, `binary`, `install_url`,
-`home_dir`, `env_file`, `config_file`, `agents_dir`, `workspace_dir`, `provisioning_log`,
-`precreate_home_for_skills`, `cwd`, `project_config_paths`, and 8 more. Structured data
-consumed by the surrounding app or tooling.
+JSON document `manifest.json` whose top-level keys are `name`, `boot_rank`, `binary`,
+`account_kind`, `lifecycle`, `legacy_paths`, `install_url`, `home_dir`, `env_file`,
+`config_file`, `agents_dir`, `workspace_dir`, and 12 more. Structured data consumed by the
+surrounding app or tooling.
 
-[`config/agents/claude_code/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/claude_code/manifest.json) · code · 2008 bytes
+[`config/agents/claude_code/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/claude_code/manifest.json) · code · 2534 bytes
 
 ### settings.json
 
@@ -33,10 +33,10 @@ JSON document `settings.json` whose top-level keys are `cli_path_env`, `cowork_r
 
 config/agents/claude_code/setup.sh — install + configure the claude_code agent. Shebang
 `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log_error`,
-`install_apt_prereqs`, `install_node`, `write_env_file`, `ensure_claude_cli`,
-`install_login_guard`, `claude`, and 1 more.
+`install_apt_prereqs`, `install_node`, `write_env_file`, `install_login_guard`, `claude`,
+`seed_remote_control_config`.
 
-[`config/agents/claude_code/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/claude_code/setup.sh) · code · 13699 bytes
+[`config/agents/claude_code/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/claude_code/setup.sh) · code · 12851 bytes
 
 ### troubleshoot.py
 
@@ -46,4 +46,4 @@ Check the live claude_code install against its commands.json paths. Runnable as 
 
 [`config/agents/claude_code/troubleshoot.py`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/claude_code/troubleshoot.py) · code · 5192 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

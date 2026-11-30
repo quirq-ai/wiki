@@ -62,9 +62,9 @@ Capability `oneshot_prompt`: one tool-free codex completion (storm ch 01 §4.7, 
 ### paths.py
 
 Codex CLI on-disk rollout discovery. Functions: `codex_home`, `rollout_root`,
-`find_rollout`, `iter_rollouts`, `read_session_meta`, `read_session_cwd`.
+`find_rollout`, `archived_root`, `iter_rollouts`, `read_session_meta`, `read_session_cwd`.
 
-[`services/cowork_agent/adapters/codex/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/paths.py) · code · 5978 bytes
+[`services/cowork_agent/adapters/codex/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/paths.py) · code · 6448 bytes
 
 ### providers_status.py
 
@@ -72,24 +72,21 @@ Codex providers-status adapter. Functions: `get_providers_status`.
 
 [`services/cowork_agent/adapters/codex/providers_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/providers_status.py) · code · 1499 bytes
 
+### raw_log.py
+
+Capability `raw_log`: split codex's cumulative-diff lines into per-file blocks so the raw
+log stores each once. Functions: `split`.
+
+[`services/cowork_agent/adapters/codex/raw_log.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/raw_log.py) · code · 1147 bytes
+
 ### remote_control.py
 
 Codex Remote Control lifecycle: start / pair / stop / inspect the codex app-server daemon so
 the ChatGPT app can drive this machine. Classes: `RemoteControlError`. Functions:
-`parse_json_object`, `collapse_cli_error`, `resolve_binary`, `get_status`, `start`, `pair`,
+`parse_json_object`, `collapse_cli_error`, `resolve_binary`, `status`, `start`, `pair`,
 `pairing_status`, `stop`.
 
-[`services/cowork_agent/adapters/codex/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/remote_control.py) · code · 30558 bytes
-
-### routes.py
-
-codex adapter-owned routes, mounted only while codex is the active agent. Defines the
-`router` application object. HTTP routes: `GET /api/remote-control/status`, `POST
-/api/remote-control/start`, `POST /api/remote-control/pair`, `POST /api/remote-
-control/pair/status`, `POST /api/remote-control/stop`. Classes: `RemoteControlStartBody`,
-`PairingStatusBody`.
-
-[`services/cowork_agent/adapters/codex/routes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/routes.py) · code · 2137 bytes
+[`services/cowork_agent/adapters/codex/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/remote_control.py) · code · 30550 bytes
 
 ### session_prompts.py
 
@@ -114,11 +111,11 @@ Codex sessions capability. Functions: `resolve_native_file`, `enrich_project_ses
 
 ### usage.py
 
-Codex CLI usage — discovery + parser + dashboard aggregator. Functions: `get_session_files`,
-`parse_file`, `aggregate_for_dashboard`, `dashboard`, `build_summary`, `analytics`,
-`summary`, `summary_card`, and 3 more.
+Codex CLI usage — discovery + parser + dashboard aggregator. Classes: `_User`, `_Call`.
+Functions: `get_session_files`, `parse_file`, `aggregate_for_dashboard`, `dashboard`,
+`build_summary`, `analytics`, `summary`, `summary_card`, and 3 more.
 
-[`services/cowork_agent/adapters/codex/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/usage.py) · code · 21696 bytes
+[`services/cowork_agent/adapters/codex/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/usage.py) · code · 19940 bytes
 
 ### visualizer_source.py
 
@@ -128,4 +125,4 @@ Classes: `Source`. Functions: `_uuid_from_rollout`.
 
 [`services/cowork_agent/adapters/codex/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/visualizer_source.py) · code · 17436 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

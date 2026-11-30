@@ -17,20 +17,20 @@ Broker status endpoints (/models/status, /channels/status, /providers/status).
 Channels status API router. Defines the `router` application object. HTTP routes: `GET
 /status`. Functions: `channels_status`.
 
-[`routers/status/channels.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/channels.py) · code · 2386 bytes
+[`routers/status/channels.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/channels.py) · code · 2696 bytes
 
 ### models.py
 
 Models status API router. Defines the `router` application object. HTTP routes: `GET
 /status`. Functions: `models_status`.
 
-[`routers/status/models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/models.py) · code · 2583 bytes
+[`routers/status/models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/models.py) · code · 2893 bytes
 
 ### providers.py
 
 Providers status API router. Defines the `router` application object. HTTP routes: `GET
 /status`. Functions: `providers_status`.
 
-[`routers/status/providers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/providers.py) · code · 1928 bytes
+[`routers/status/providers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/providers.py) · code · 3326 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -9,10 +9,10 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### __init__.py
 
 Storm's events and streams (design ch 09): the bus, the turn presenter and the SSE writers.
-Functions: `listener`, `attach`, `detach`, `end_streams_on_exit_signal`, `current`,
-`stream`, `events_page`, `require_session`.
+Functions: `listener`, `attach`, `detach`, `end_streams_on_exit_signal`, `open_streams`,
+`current`, `stream`, `events_page`, and 1 more.
 
-[`services/cowork_agent/storm/stream/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/__init__.py) · code · 7748 bytes
+[`services/cowork_agent/storm/stream/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/__init__.py) · code · 7977 bytes
 
 ### bus.py
 
@@ -40,9 +40,9 @@ B3's `share` event brings). Classes: `Streams`, `Out`, `_Row`, `_Block`, `_Appen
 ### replay.py
 
 Reading the state log back as frames (design ch 09 §4, §6): a reconnect's replay and `GET
-/api/chat/events`. Classes: `Replay`. Functions: `read_page`, `stale_point`.
+/api/chat/events`. Classes: `Replay`. Functions: `read_page`, `visible`, `stale_point`.
 
-[`services/cowork_agent/storm/stream/replay.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/replay.py) · code · 5097 bytes
+[`services/cowork_agent/storm/stream/replay.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/replay.py) · code · 6877 bytes
 
 ### source.py
 
@@ -66,6 +66,6 @@ from the tool `kind` the runtime supplies (ch 01 §5.3), the same for every CLI.
 `Wording`. Functions: `row_line`, `pending_line`, `group_header`, `thinking_header`,
 `plan_header`, `human_size`, `shared_header`.
 
-[`services/cowork_agent/storm/stream/wording.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/wording.py) · code · 7047 bytes
+[`services/cowork_agent/storm/stream/wording.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/wording.py) · code · 7043 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

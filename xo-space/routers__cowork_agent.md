@@ -11,7 +11,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 Router aggregation for the cowork_agent subpackage. Functions: `_active_agent_routes`. Built
 with FastAPI.
 
-[`routers/cowork_agent/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/__init__.py) · code · 3395 bytes
+[`routers/cowork_agent/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/__init__.py) · code · 3540 bytes
 
 ### agents.py
 
@@ -28,7 +28,7 @@ Classes: `CreateAgentBody`, `UpdateAgentBody`. Functions: `get_agent_detail`, `l
 Channel provisioning endpoints. Defines the `router` application object. HTTP routes: `POST
 /api/channels/add`. Functions: `add_channel`.
 
-[`routers/cowork_agent/channels.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/channels.py) · code · 7225 bytes
+[`routers/cowork_agent/channels.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/channels.py) · code · 7282 bytes
 
 ### chat.py
 
@@ -38,7 +38,7 @@ application object. HTTP routes: `POST /api/chat/prompt`, `GET
 /api/chat/stream/{stream_id}`, `POST /api/chat/abort`, `GET /api/chat/active`. Classes:
 `PlainPrompt`, `AbortSession`, `_OneTarget`.
 
-[`routers/cowork_agent/chat.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/chat.py) · code · 21186 bytes
+[`routers/cowork_agent/chat.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/chat.py) · code · 21197 bytes
 
 ### config.py
 
@@ -47,7 +47,7 @@ HTTP routes: `POST /api/config/providers/{provider_id}/key`, `DELETE
 /api/config/providers/{provider_id}/key`, `GET /api/models`, `GET /api/config/api-key`, `GET
 /api/config/providers`, `GET /api/config/openai-subscription`, and 5 more.
 
-[`routers/cowork_agent/config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/config.py) · code · 12333 bytes
+[`routers/cowork_agent/config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/config.py) · code · 12382 bytes
 
 ### doctor.py
 
@@ -110,6 +110,15 @@ application object. HTTP routes: `GET /api/quirq`. Functions: `get_quirq_catalog
 
 [`routers/cowork_agent/quirq_state.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/quirq_state.py) · code · 276 bytes
 
+### remote_control.py
+
+Remote control for the Space's agent (`/api/remote-control/*`) and for each runtime by name,
+resolved per call. Defines the `router` application object. Classes: `StartBody`,
+`PairingStatusBody`. Functions: `remote_control_status`, `remote_control_start`,
+`remote_control_stop`, `remote_control_pair`, `remote_control_pair_status`.
+
+[`routers/cowork_agent/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/remote_control.py) · code · 2760 bytes
+
 ### runtime_config.py
 
 Runtime setup routes for the local Quirq installation. Defines the `router` application
@@ -118,7 +127,7 @@ object. HTTP routes: `GET /api/runtime-config`, `PUT /api/runtime-config`, `PUT
 `RuntimeConfigRequest`, `RootConfigRequest`. Functions: `get_runtime_config`,
 `put_runtime_config`, `put_runtime_roots`, `restart_runtime`.
 
-[`routers/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtime_config.py) · code · 1763 bytes
+[`routers/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtime_config.py) · code · 1744 bytes
 
 ### secrets.py
 
@@ -158,13 +167,11 @@ and 2 more. Classes: `CreateTerminal`, `RenameTerminal`.
 
 ### usage.py
 
-Canonical usage router — /api/usage/*. Defines the `router` application object. HTTP routes:
-`GET /api/usage`, `GET /api/usage/analytics`, `GET /api/usage/summary`, `GET
-/api/usage/summary/card`, `GET /api/usage/sessions`, `GET /api/usage/sessions/{session_id}`.
-Functions: `usage_dashboard`, `usage_analytics`, `usage_summary`, `usage_summary_card`,
-`usage_sessions`, `usage_session`.
+Usage for the Space (`/api/usage/*`) and each runtime by name; the legacy alias binds these
+handlers. Defines the `router` application object. Functions: `usage_dashboard`,
+`usage_analytics`, `usage_summary`, `usage_summary_card`, `usage_sessions`, `usage_session`.
 
-[`routers/cowork_agent/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/usage.py) · code · 4821 bytes
+[`routers/cowork_agent/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/usage.py) · code · 5859 bytes
 
 ### workspace_memory.py
 
@@ -185,4 +192,4 @@ xo-projects backup/restore router. Defines the `router` application object. HTTP
 
 [`routers/cowork_agent/xo_projects_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/xo_projects_sync.py) · code · 13060 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

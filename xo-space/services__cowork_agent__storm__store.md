@@ -33,31 +33,31 @@ Classes: `EngineElsewhere`, `EngineLock`. Functions: `lock_path`.
 Bringing an older store to this build's schema, in place (ch 08 §2). Classes:
 `MigrationMismatch`. Functions: `steps_from`, `rehearse`, `migrate`.
 
-[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 15768 bytes
+[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 16910 bytes
 
 ### recovery.py
 
 Boot recovery: put the store back in order after the server stopped without warning (ch 07
-§9.3). Classes: `RecoveryReport`. Functions: `recover`, `own_work`, `hand_back`, `scrub`,
-`dropped_message`, `last_step`.
+§9.3). Classes: `RecoveryReport`. Functions: `recover`, `own_work`, `cut_turns_usage`,
+`hand_back`, `scrub`, `dropped_message`, `last_step`.
 
-[`services/cowork_agent/storm/store/recovery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/recovery.py) · code · 18088 bytes
+[`services/cowork_agent/storm/store/recovery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/recovery.py) · code · 19708 bytes
 
 ### retention.py
 
-The daily retention prune (design ch 08 §6; §0.106): what the store and the raw turn logs
-keep, as fixed values, not settings. Classes: `Pruned`. Functions: `prune`.
+Daily prune with fixed keep-times in short batches; never raw turn logs, the newest event or
+a live turn's events. Classes: `Pruned`. Functions: `prune`.
 
-[`services/cowork_agent/storm/store/retention.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/retention.py) · code · 8365 bytes
+[`services/cowork_agent/storm/store/retention.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/retention.py) · code · 5069 bytes
 
 ### schema.sql
 
-Sql file `schema.sql`. -- Storm's store, schema version 6 (design ch 08 §2, with the columns
+Sql file `schema.sql`. -- Storm's store, schema version 7 (design ch 08 §2, with the columns
 chapters -- 07, 11, 14, 15 and 16 own; v2 adds what a person catching up reads: a --
 thread's git state and summary, a chat's seen mark, and what it made; v3 -- adds the
 founder's intents, the ledger, a review item's subject, and the -- goals, tasks, results,
 timers and leases, per the record design v2, and -- drops the pools' own copies of usage.
 
-[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 33297 bytes
+[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 34643 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

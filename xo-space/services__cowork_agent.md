@@ -28,12 +28,12 @@ Moved to services.project_files.history; this import path stays valid.
 
 ### github_poller.py
 
-The GitHub issue poller: a standalone loop, deliberately not a watcher sink. Classes:
-`_Budget`, `PollOutcome`. Functions: `poller_enabled`, `poll_interval_seconds`, `max_pages`,
-`warn_repo_threshold`, `reset_state`, `budget_snapshot`, `auth_detect_enabled`,
-`note_auth_change`, and 5 more.
+The GitHub issue and pull request poller: a standalone loop, deliberately not a watcher
+sink. Classes: `_Budget`, `PollOutcome`. Functions: `poller_enabled`,
+`poll_interval_seconds`, `max_pages`, `warn_repo_threshold`, `reset_state`,
+`budget_snapshot`, `observe_rate`, `auth_detect_enabled`, and 6 more.
 
-[`services/cowork_agent/github_poller.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/github_poller.py) · code · 28515 bytes
+[`services/cowork_agent/github_poller.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/github_poller.py) · code · 29255 bytes
 
 ### helpers.py
 
@@ -71,7 +71,7 @@ Shared building blocks for /providers/status. Functions: `parse_env_file`,
 `codex_oauth_connected`, `claude_auth_status`, `claude_oauth_connected`,
 `build_providers_status`.
 
-[`services/cowork_agent/providers_status_lib.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/providers_status_lib.py) · code · 8377 bytes
+[`services/cowork_agent/providers_status_lib.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/providers_status_lib.py) · code · 8636 bytes
 
 ### quirq_catalog.py
 
@@ -85,7 +85,7 @@ Validated machine-local runtime configuration and diagnostics. Functions: `resta
 `native_restart_pid`, `runtime_config_file`, `root_config_file`, `effective_settings`,
 `saved_settings`, `configured_settings`, `secrets_restart_required`, and 11 more.
 
-[`services/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/runtime_config.py) · code · 24616 bytes
+[`services/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/runtime_config.py) · code · 26664 bytes
 
 ### scopes.py
 
@@ -114,7 +114,7 @@ A session as a flat chat transcript: title plus role/content bubbles. Classes:
 On-demand skill install catalog. Classes: `UnknownSkillError`, `InstallInProgressError`.
 Functions: `load_catalog`, `install`, `install_startup_skills`.
 
-[`services/cowork_agent/skill_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_catalog.py) · code · 14058 bytes
+[`services/cowork_agent/skill_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_catalog.py) · code · 13836 bytes
 
 ### skill_installer.py
 
@@ -128,4 +128,4 @@ Quirq machine-local UI/installation state. Functions: `get_state`, `update_state
 
 [`services/cowork_agent/xo_cowork_state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/xo_cowork_state.py) · code · 2499 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

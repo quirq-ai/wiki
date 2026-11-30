@@ -13,6 +13,13 @@ Empty file `__init__.py` in the source tree. It is present (often as a placehold
 
 [`services/cowork_agent/adapters/hermes/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/__init__.py) · empty · 0 bytes
 
+### account_listeners.py
+
+What a sign-in to an account sets up for Hermes (the `account_listeners` capability, run
+only on a Hermes Space). Functions: `openai_signed_in`.
+
+[`services/cowork_agent/adapters/hermes/account_listeners.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/account_listeners.py) · code · 3347 bytes
+
 ### adapter.py
 
 Hermes adapter: drives the local Hermes gateway (`hermes gateway`) on
@@ -138,4 +145,4 @@ level events into the watcher. Classes: `Source`. Functions: `_profile_state_dbs
 
 [`services/cowork_agent/adapters/hermes/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/visualizer_source.py) · code · 13462 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

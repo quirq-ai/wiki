@@ -46,4 +46,4 @@ Environment, paths, and constants for the cowork_agent subsystem. Functions:
 
 [`services/cowork_agent/registry/settings.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/services/cowork_agent/registry/settings.py) · code · 3267 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

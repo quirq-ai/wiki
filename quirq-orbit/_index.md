@@ -8,7 +8,7 @@ The quirq site as an orbit of globes: work, solutions, process, research and not
 - [Activity history](../_activity/repos/quirq-orbit.md)
 - Default branch: `main`
 - Primary language (GitHub): HTML
-- Last push: `2026-11-27T02:34:50Z`
+- Last push: `2026-11-30T15:10:16Z`
 - Snapshot SHA: `ceed7339a56f`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -26,4 +26,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tools` | 0 | [tools.md](tools.md) |
 | `tools/import-quirq` | 7 | [tools__import-quirq.md](tools__import-quirq.md) |
 
-_Generated 2026-11-29 14:38 UTC._
+_Generated 2026-11-30 17:33 UTC._

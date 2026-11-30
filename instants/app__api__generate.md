@@ -13,4 +13,4 @@ maxDuration = 600 Notable exports: `POST`, `runtime`, `dynamic`, `maxDuration`.
 
 [`app/api/generate/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/api/generate/route.ts) · code · 5976 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

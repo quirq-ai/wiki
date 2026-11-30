@@ -15,4 +15,11 @@ Functions: `version`, `plugin_list`, `models`, `usage`, `probes`, `user_message`
 
 [`tests/fakes/agy/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/__init__.py) · code · 9441 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+### acp.py
+
+`agy acp`: the Agent Client Protocol over stdio, as the fake speaks it. Functions: `probes`,
+`call`, `refuse`, `opened`, `initialize`, `started`, `loaded`, `update`, and 11 more.
+
+[`tests/fakes/agy/acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/acp.py) · code · 9619 bytes
+
+_Generated 2026-11-30 17:33 UTC from `main`._

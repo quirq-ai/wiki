@@ -40,12 +40,14 @@ Session-file I/O, and the per-project session index itself. Functions: `shard_fi
 `write_session_row`, `iter_project_session_indexes`, `load_all_sessions`,
 `find_session_file`, and 1 more.
 
-[`services/cowork_agent/engine/sessions_io.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/sessions_io.py) · code · 14707 bytes
+[`services/cowork_agent/engine/sessions_io.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/sessions_io.py) · code · 14718 bytes
 
 ### usage_loader.py
 
-Dynamic loader for the active agent's usage module. Functions: `load_usage_module`.
+Usage of every runtime on this machine, for `/api/usage` and the daily sync. Classes:
+`AllRuntimesUsage`. Functions: `load_usage_module`, `usage_providers`, `all_runtimes_usage`,
+`all_runtimes_sync_payload`.
 
-[`services/cowork_agent/engine/usage_loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/usage_loader.py) · code · 1198 bytes
+[`services/cowork_agent/engine/usage_loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/usage_loader.py) · code · 15421 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -25,27 +25,52 @@ ch 10 §4.1). Functions: `marker`, `mounted`, `redact_token`, `filled`.
 
 [`services/cowork_agent/storm/composio.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/composio.py) · code · 4216 bytes
 
+### file_versions.py
+
+Joins Space's file versions with storm's running turns: attributes changes to agents and
+streams file events. Classes: `_Turn`, `FileVersions`. Functions: `_project_chat`,
+`_attribute_all`.
+
+[`services/cowork_agent/storm/file_versions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/file_versions.py) · code · 11041 bytes
+
 ### health.py
 
 Whether each runtime is usable now: one view the routes, the chats and the runtime choice
-read (mixed-runtime plan, step 3). Classes: `Health`. Functions: `check`, `check_all`.
+read (mixed-runtime plan, step 3). Classes: `Health`. Functions: `check`, `described`,
+`known`, `check_all`, `slow`, `slow_error`.
 
-[`services/cowork_agent/storm/health.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/health.py) · code · 6013 bytes
+[`services/cowork_agent/storm/health.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/health.py) · code · 8081 bytes
 
 ### made.py
 
-What a chat's threads made (v2): the files they shared or wrote, the links in their replies,
-and their branches, one row each in `made`. Classes: `MadeRefused`, `Made`. Functions:
-`current`, `item_id`, `shared_path`, `file_id`, `links`, `address`. Contains tests.
+What a chat's threads made (shared or written files, reply links, branches), one `made` row
+each. Classes: `MadeRefused`, `Made`. Functions: `current`, `item_id`, `shared_path`,
+`file_id`, `links`, `address`. Contains tests.
 
-[`services/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/made.py) · code · 24496 bytes
+[`services/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/made.py) · code · 24478 bytes
+
+### notices.py
+
+Space advisory notices: a crossed memory level becomes a workspace message and a coordinator
+wake; a runtime's change is recorded and has the project coordinators it concerns list their
+tools again. Classes: `MemoryNotices`, `RuntimeChanges`. Functions: `crossing`, `users`,
+`text`, `runtime_state`, `runtime_line`.
+
+[`services/cowork_agent/storm/notices.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/notices.py) · code · 9174 bytes
 
 ### person_edits.py
 
 Telling an agent what the person changed in its folder (owner's choice B, 5 Nov 2026).
 Classes: `PersonEdits`. Functions: `note_text`.
 
-[`services/cowork_agent/storm/person_edits.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/person_edits.py) · code · 4494 bytes
+[`services/cowork_agent/storm/person_edits.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/person_edits.py) · code · 4578 bytes
+
+### personas.py
+
+Agents a person defines (the UI says "Agents"; the code says persona). Classes: `Problem`,
+`Persona`. Functions: `parse`, `rel_path`, `listing`, `resolve`.
+
+[`services/cowork_agent/storm/personas.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/personas.py) · code · 12932 bytes
 
 ### plain.py
 
@@ -55,7 +80,7 @@ Plain chat on storm: what `POST /api/chat/prompt, /api/chat/abort` and `GET
 `_AdoptedMeanwhile`. Functions: `running`, `route`, `prompt`, `abort`, `active`, `find`,
 `request_digest`.
 
-[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 27843 bytes
+[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 27854 bytes
 
 ### redact.py
 
@@ -67,10 +92,10 @@ Functions: `redact`, `redact_data`, `watch_env`, `add_token`, `drop_token`, `red
 ### runtime_policy.py
 
 Which runtime a new thread runs on (mixed-runtime plan, step 5). Classes: `PolicyRefused`,
-`NoRuntime`, `Policy`, `Choice`. Functions: `project_key`, `effective`, `validate`,
-`choose`, `read`, `write`.
+`NoRuntime`, `Policy`, `Choice`. Functions: `project_key`, `stored`, `effective`,
+`validate`, `choose`, `read`, `write`, `set_default`, and 1 more.
 
-[`services/cowork_agent/storm/runtime_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/runtime_policy.py) · code · 9440 bytes
+[`services/cowork_agent/storm/runtime_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/runtime_policy.py) · code · 11298 bytes
 
 ### timers.py
 
@@ -78,6 +103,6 @@ The timer loop: every armed timer goes off at its time or on its event, and a le
 with its holder's process or its time (record design v2 §4, §5 rules 5 and 9; w5-w7-design
 W6). Classes: `TimerLoop`. Functions: `_release`, `_processes`.
 
-[`services/cowork_agent/storm/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/timers.py) · code · 17754 bytes
+[`services/cowork_agent/storm/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/timers.py) · code · 17806 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

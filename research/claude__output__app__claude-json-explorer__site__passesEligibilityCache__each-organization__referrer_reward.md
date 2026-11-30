@@ -14,4 +14,4 @@ id&gt;].referrer_reward · XO Research.
 
 [`claude/output/app/claude-json-explorer/site/passesEligibilityCache/each-organization/referrer_reward/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/passesEligibilityCache/each-organization/referrer_reward/index.html) · code · 16124 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

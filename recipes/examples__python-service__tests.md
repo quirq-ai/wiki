@@ -27,4 +27,4 @@ stays a single short line. Functions: `test_greeting_is_one_bounded_line`,
 
 [`examples/python-service/tests/test_greet_properties.py`](https://github.com/quirq-ai/recipes/blob/main/examples/python-service/tests/test_greet_properties.py) · code · 639 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

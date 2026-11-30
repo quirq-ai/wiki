@@ -17,9 +17,16 @@ disagree. Shebang `#!/usr/bin/env bash`. Functions: `compare`.
 ### check_route_parity.py
 
 Route-parity guard for the agent-modular broker. Runnable as a script via `if __name__ ==
-'__main__'`. Functions: `discover_agents`, `probe`, `main`.
+'__main__'`. Functions: `discover_agents`, `is_runtime`, `probe`, `main`.
 
-[`scripts/check_route_parity.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/check_route_parity.py) · code · 5490 bytes
+[`scripts/check_route_parity.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/check_route_parity.py) · code · 6047 bytes
+
+### command_log_expand.py
+
+Expand a command log's "output unchanged" references back to the log written in full, byte
+for byte. Runnable as a script via `if __name__ == '__main__'`. Functions: `expand`, `main`.
+
+[`scripts/command_log_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/command_log_expand.py) · code · 4261 bytes
 
 ### install_shared_deps.sh
 
@@ -35,6 +42,14 @@ Print host directories the Docker installer should expose to the runtime. Runnab
 script via `if __name__ == '__main__'`. Functions: `runtime_mounts`.
 
 [`scripts/list_runtime_mounts.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/list_runtime_mounts.py) · code · 2160 bytes
+
+### raw_turn_expand.py
+
+Restore a raw turn log's split lines to the (redacted) lines storm wrote, byte for byte.
+Runnable as a script via `if __name__ == '__main__'`. Functions: `expand_lines`, `expand`,
+`main`.
+
+[`scripts/raw_turn_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/raw_turn_expand.py) · code · 3345 bytes
 
 ### storm_audit.py
 
@@ -60,4 +75,4 @@ __name__ == '__main__'`. Functions: `backup`, `facts`, `checks`, `open_copy`, `r
 
 [`scripts/storm_rehearse_upgrade.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/storm_rehearse_upgrade.py) · code · 7501 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

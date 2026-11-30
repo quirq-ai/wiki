@@ -13,6 +13,13 @@ Empty file `__init__.py` in the source tree. It is present (often as a placehold
 
 [`services/cowork_agent/adapters/openclaw/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/__init__.py) · empty · 0 bytes
 
+### account_listeners.py
+
+What a sign-in to an account sets up for OpenClaw (the `account_listeners` capability, run
+only on an OpenClaw Space). Functions: `openai_signed_in`.
+
+[`services/cowork_agent/adapters/openclaw/account_listeners.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/account_listeners.py) · code · 3292 bytes
+
 ### adapter.py
 
 Python module `adapter.py`. Classes: `OpenclawAdapter`.
@@ -125,4 +132,4 @@ OpenClaw visualizer source — tails `~/.openclaw/agents//sessions/.jsonl`. Clas
 
 [`services/cowork_agent/adapters/openclaw/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/visualizer_source.py) · code · 10272 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

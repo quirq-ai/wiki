@@ -13,15 +13,15 @@ Classes: `ChatRefused`, `Chats`. Functions: `live_coordinator`, `project_folders
 `valid_project_name`, `project_pid`, `describe_project`, `pid_keys`, `read_catalog`,
 `check_pin`, and 5 more.
 
-[`services/cowork_agent/storm/chats/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/__init__.py) · code · 39232 bytes
+[`services/cowork_agent/storm/chats/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/__init__.py) · code · 42599 bytes
 
 ### attachments.py
 
 Files the owner attaches to a message (hub #30). Classes: `AttachmentRefused`, `Upload`.
-Functions: `chat_folder`, `attachments_root`, `path_of`, `clean_name`, `public`, `lookup`,
-`open_file`, `read_chunks`, and 9 more.
+Functions: `chat_folder`, `attachments_root`, `path_of`, `is_upload`, `location`,
+`shared_location`, `label`, `clean_name`, and 14 more.
 
-[`services/cowork_agent/storm/chats/attachments.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/attachments.py) · code · 20485 bytes
+[`services/cowork_agent/storm/chats/attachments.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/attachments.py) · code · 23457 bytes
 
 ### authority.py
 
@@ -43,28 +43,36 @@ audit's two fixes). Functions: `card`.
 What a person catching up on a chat reads (v2): what happened in its threads and when, and
 when they last looked. Functions: `event_view`, `thread_events`, `seen`, `set_seen`.
 
-[`services/cowork_agent/storm/chats/catchup.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/catchup.py) · code · 5451 bytes
+[`services/cowork_agent/storm/chats/catchup.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/catchup.py) · code · 5669 bytes
 
 ### continuation.py
 
 Continue a thread's work in a new thread, on another runtime (mixed-runtime plan, step 9).
 Classes: `ContinueRefused`. Functions: `continued_to`, `continue_thread`.
 
-[`services/cowork_agent/storm/chats/continuation.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/continuation.py) · code · 13456 bytes
+[`services/cowork_agent/storm/chats/continuation.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/continuation.py) · code · 14944 bytes
 
 ### conversation.py
 
 The conversation's part of a review item (design ch 15 §5.2, ch 11 §10, §16): the review
 queue's `Conversation`. Classes: `Conversation`. Functions: `_thread_of`.
 
-[`services/cowork_agent/storm/chats/conversation.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/conversation.py) · code · 6288 bytes
+[`services/cowork_agent/storm/chats/conversation.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/conversation.py) · code · 7568 bytes
+
+### deletion.py
+
+Delete a thread: soft at once (its branch always kept), undoable for `UNDO_S, purged after
+PURGE_AFTER_S`. Classes: `ThreadWouldLoseWork`. Functions: `refuse_deleted`, `undo_until`,
+`delete`, `restore`, `purge_due`, `purge`.
+
+[`services/cowork_agent/storm/chats/deletion.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/deletion.py) · code · 23023 bytes
 
 ### delivery.py
 
 Delivering the person's message (design ch 11 §2, §3, §7.4; sedc 09 #12). Functions: `post`,
 `to_coordinator`, `as_coordinator`, `recover`, `hand_over`.
 
-[`services/cowork_agent/storm/chats/delivery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/delivery.py) · code · 21389 bytes
+[`services/cowork_agent/storm/chats/delivery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/delivery.py) · code · 21798 bytes
 
 ### digest.py
 
@@ -72,7 +80,7 @@ What a project coordinator no longer hears through wakes, read at the top of its
 turn (w5-w7-design W5, "Wakes that go away"). Classes: `SinceLastTurn`. Functions: `_lines`,
 `_named`.
 
-[`services/cowork_agent/storm/chats/digest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/digest.py) · code · 5994 bytes
+[`services/cowork_agent/storm/chats/digest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/digest.py) · code · 6428 bytes
 
 ### envelope.py
 
@@ -80,7 +88,7 @@ What an agent is handed as a turn's input: ```, ``` Functions: `goal_wake`, `esc
 `escape_attr`, `attachment_tags`, `message_tag`, `wake`, `relay`, `review_answered`, and 3
 more.
 
-[`services/cowork_agent/storm/chats/envelope.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/envelope.py) · code · 16690 bytes
+[`services/cowork_agent/storm/chats/envelope.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/envelope.py) · code · 16829 bytes
 
 ### keeper.py
 
@@ -94,10 +102,10 @@ goal's state. Classes: `GoalKeeper`. Functions: `progress`, `busy`, `reconcile`.
 
 What the conversation does when its sessions move (design ch 11 §5, §6.2, §7.3, §16.2): an
 engine `Listener` that hears the store's commits and the runtime's `SessionIdle`, and acts
-on them in tasks it owns, one session at a time. Classes: `Lifecycle`. Functions: `_input`,
-`_ended`, `_decisions`, `_settle_asks`, `_answers`, `_hands_on`, `_status`, `_decided`.
+on them in tasks it owns, one session at a time. Classes: `Lifecycle`. Functions:
+`wake_coordinator`.
 
-[`services/cowork_agent/storm/chats/lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/lifecycle.py) · code · 21198 bytes
+[`services/cowork_agent/storm/chats/lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/lifecycle.py) · code · 23277 bytes
 
 ### limits.py
 
@@ -121,7 +129,7 @@ A chat's memory: what a coordinator learned that must outlive its incarnation (d
 Projects coming into the workspace (design ch 11 §9; requirement R3). Functions: `sync`,
 `create`.
 
-[`services/cowork_agent/storm/chats/projects.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/projects.py) · code · 7192 bytes
+[`services/cowork_agent/storm/chats/projects.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/projects.py) · code · 6812 bytes
 
 ### recycle.py
 
@@ -137,10 +145,10 @@ Functions: `is_coordinator`, `input_ended`, `replace_at`, `nearly_full`, `contex
 
 The router: who decides where the person's message on a timeline goes (design ch 11 §3,
 §14.1–§14.4, §14.7; §0.47–§0.52). Classes: `RouterRefused`. Functions: `action_of`,
-`read_setting`, `write_setting`, `space_router`, `chat_override`, `effective`, `check`,
-`get`, and 16 more.
+`read_setting`, `read_settings`, `write_setting`, `space_router`, `chat_override`,
+`effective`, `check`, and 17 more.
 
-[`services/cowork_agent/storm/chats/router.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/router.py) · code · 21075 bytes
+[`services/cowork_agent/storm/chats/router.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/router.py) · code · 21526 bytes
 
 ### rows.py
 
@@ -148,9 +156,9 @@ The conversation's rows (design ch 08 §2, ch 11, ch 11 §16.2): chats, messages
 hops, each written with its event in the caller's transaction (`Writes`), and read as the
 routes and the tools show them. Functions: `new_id`, `chat_view`, `get_chat`,
 `workspace_chat`, `project_chat`, `retire_project_chat`, `message_view`, `get_message`, and
-16 more.
+23 more.
 
-[`services/cowork_agent/storm/chats/rows.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/rows.py) · code · 20136 bytes
+[`services/cowork_agent/storm/chats/rows.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/rows.py) · code · 25056 bytes
 
 ### shape.py
 
@@ -169,18 +177,17 @@ Functions: `describe`, `extra_for`, `attach_late`.
 
 ### summaries.py
 
-A thread's one-sentence summary (v2): what it did, in the past tense, 90 characters at most,
-for a person catching up ("Since you left"). Classes: `Summaries`, `_Launcher`. Functions:
-`clean`.
+A thread's one-sentence past-tense summary (at most 90 characters), written by a model call
+after its turns. Classes: `Summaries`, `_Launcher`. Functions: `clean`, `background`.
 
-[`services/cowork_agent/storm/chats/summaries.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/summaries.py) · code · 12933 bytes
+[`services/cowork_agent/storm/chats/summaries.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/summaries.py) · code · 13416 bytes
 
 ### thread_status.py
 
-A thread's state, derived from the store's records as they are now and never saved as a
-label (the plan's W6; record design v2 §4). Classes: `Publisher`. Functions: `read`.
+A thread's `activity (true state) and API state`, derived from the store's records, never
+saved. Classes: `Publisher`. Functions: `read`.
 
-[`services/cowork_agent/storm/chats/thread_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/thread_status.py) · code · 12565 bytes
+[`services/cowork_agent/storm/chats/thread_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/thread_status.py) · code · 13817 bytes
 
 ### views.py
 
@@ -188,7 +195,7 @@ What the `/api/chat/chats*` routes show and change (design ch 17 §2.2; ch 10 §
 §3.1, §7.4, §8, §16.2). Functions: `list_chats`, `get_chat`, `update_chat`, `messages`,
 `hops`, `memory_files`, `memory_file`, `list_threads`, and 2 more.
 
-[`services/cowork_agent/storm/chats/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/views.py) · code · 13222 bytes
+[`services/cowork_agent/storm/chats/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/views.py) · code · 13576 bytes
 
 ### work.py
 
@@ -197,6 +204,6 @@ its goals that haven't ended, with each one's pause or stall reason; every task 
 or stopped, and every task of those goals; the timers and jobs armed in it; and the leases
 its sessions hold. Functions: `snapshot`, `reports`.
 
-[`services/cowork_agent/storm/chats/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/work.py) · code · 3683 bytes
+[`services/cowork_agent/storm/chats/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/chats/work.py) · code · 3993 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

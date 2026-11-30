@@ -29,7 +29,7 @@ Everything the review queue asks of the engine, in one place (design ch 07 §6; 
 `storm/engine/ports.py`). Classes: `Asked`, `Resolved`. Functions: `boot`, `shutdown`,
 `current`, `desk`, `clock`, `subscribe`, `read`, `write`, and 5 more.
 
-[`services/cowork_agent/storm/review/engine_link.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/engine_link.py) · code · 5701 bytes
+[`services/cowork_agent/storm/review/engine_link.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/engine_link.py) · code · 5827 bytes
 
 ### integrity.py
 
@@ -52,10 +52,11 @@ it runs, the baselines it keeps, and the report it opens. Classes: `Target`,
 
 ### items.py
 
-The review item: one model for every kind (design ch 15 §5; ch 08 §2). Classes: `ItemSpec`.
-Functions: `fixed_options`, `expiry`, `permission_options`, `render_rule`, `view`.
+The review item, one model for every kind; its risk is computed by policy, never taken from
+the agent. Classes: `ItemSpec`. Functions: `fixed_options`, `expiry`, `permission_options`,
+`render_rule`, `suggested`, `risk_groups`, `risk_line`, `view`.
 
-[`services/cowork_agent/storm/review/items.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/items.py) · code · 11094 bytes
+[`services/cowork_agent/storm/review/items.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/items.py) · code · 12506 bytes
 
 ### loops.py
 
@@ -85,7 +86,7 @@ The policy engine: what happens to an action a CLI asked about (design ch 15 §2
 §0.61, §0.62, §0.75, §0.80). Classes: `SessionRef`, `Action`, `Grant`, `PolicyContext`,
 `Verdict`. Functions: `action_sha256`, `request_sha256`, `decide`, `assess`.
 
-[`services/cowork_agent/storm/review/policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/policy.py) · code · 11104 bytes
+[`services/cowork_agent/storm/review/policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/policy.py) · code · 12552 bytes
 
 ### queue.py
 
@@ -93,7 +94,7 @@ The review queue: everything only the person can settle (design ch 15 §5–§9;
 ch 11 §10). Classes: `Conversation`, `ReviewQueue`. Functions: `boot`, `shutdown`,
 `current`.
 
-[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 35487 bytes
+[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 41421 bytes
 
 ### rule_store.py
 
@@ -102,7 +103,7 @@ and the revocations of XO's default rules. Classes: `RuleRefused`. Functions: `m
 `match_of`, `widest_tier`, `project_name`, `check_match`, `create`, `by_client_id`,
 `create_from_settings`, and 4 more.
 
-[`services/cowork_agent/storm/review/rule_store.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/rule_store.py) · code · 10964 bytes
+[`services/cowork_agent/storm/review/rule_store.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/rule_store.py) · code · 10949 bytes
 
 ### rules.py
 
@@ -110,7 +111,7 @@ Rules: the person's standing answers, and XO's default rules (design ch 15 §3, 
 decision §0.62). Classes: `Match`, `Rule`, `DefaultRule`. Functions: `prefix_rules_allowed`,
 `scope_refusal`, `render_sentence`.
 
-[`services/cowork_agent/storm/review/rules.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/rules.py) · code · 9710 bytes
+[`services/cowork_agent/storm/review/rules.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/rules.py) · code · 9398 bytes
 
 ### shell.py
 
@@ -124,6 +125,6 @@ A small shell parser for the policy engine (design ch 15 §2.1; decision §0.61)
 """The tier of an action, computed and never claimed (design ch 15 §2.2; ch 16 §7; R-E
 §3.2). Contains tests.
 
-[`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92340 bytes
+[`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92984 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

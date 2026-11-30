@@ -8,12 +8,9 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### __init__.py
 
-Subprocess command-runner utility. Classes: `CommandResult`, `LineTooLong`, `LiveProcess`,
-`_StreamProtocol`, `StreamProcess`, `CommandSpecError`, `CommandSpec`, `PtyProcess`.
-Functions: `spawn_detached`, `archive_path_for`, `run`, `run_watched`, `run_sync`,
-`run_chain`, `live_processes`, `process_start_ticks`, and 9 more.
+""" Subprocess command-runner utility.
 
-[`utils/commands/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/commands/__init__.py) · code · 74275 bytes
+[`utils/commands/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/commands/__init__.py) · code · 82460 bytes
 
 ### scheduler.py
 
@@ -24,4 +21,4 @@ Manual and fixed-interval commands: the job store and the tick. Classes: `Schedu
 
 [`utils/commands/scheduler.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/commands/scheduler.py) · code · 48782 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

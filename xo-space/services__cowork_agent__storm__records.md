@@ -29,7 +29,7 @@ The founder's intents: the rows, how they are written, and which one holds (reco
 `load`, `set_intent`, `clear_intent`, `scope_chain`, `chain`, `session_run`, `run_state`,
 `paid_mode`.
 
-[`services/cowork_agent/storm/records/intents.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/intents.py) · code · 10733 bytes
+[`services/cowork_agent/storm/records/intents.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/intents.py) · code · 10829 bytes
 
 ### leases.py
 
@@ -38,7 +38,7 @@ Leases: one holder at a time of a shared thing, a browser seat or a port (record
 Functions: `get`, `held`, `live`, `of_session`, `of_process`, `of_tasks`, `expired`,
 `next_expiry`, and 2 more.
 
-[`services/cowork_agent/storm/records/leases.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/leases.py) · code · 6462 bytes
+[`services/cowork_agent/storm/records/leases.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/leases.py) · code · 6480 bytes
 
 ### ledger.py
 
@@ -66,17 +66,17 @@ invariant 10; w5-w7-design W5). Classes: `Result`. Functions: `of_task`, `create
 ### tasks.py
 
 Tasks: one thread's piece of work (record design v2 §2, §4, §5 rules 6 to 8; w5-w7-design
-W5). Classes: `Task`, `Report`. Functions: `get`, `reports`, `report_count`, `by_key`,
-`of_thread`, `of_chat`, `create`, `report`, and 1 more.
+W5). Classes: `Task`, `Report`, `Round`. Functions: `get`, `reports`, `report_count`,
+`rounds`, `round_of`, `by_key`, `of_thread`, `of_chat`, and 3 more.
 
-[`services/cowork_agent/storm/records/tasks.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/tasks.py) · code · 7284 bytes
+[`services/cowork_agent/storm/records/tasks.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/tasks.py) · code · 8819 bytes
 
 ### timers.py
 
 Timers: every wake set for later, and every agent job (record design v2 §2, §4, §5 rules 5
 to 7 and 9; w5-w7-design W6). Classes: `Timer`. Functions: `on`, `get`, `by_key`,
-`addressed`, `jobs`, `armed_in`, `due`, `next_due`, and 7 more.
+`addressed`, `jobs`, `armed_in`, `due`, `next_due`, and 10 more.
 
-[`services/cowork_agent/storm/records/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/timers.py) · code · 13012 bytes
+[`services/cowork_agent/storm/records/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/timers.py) · code · 16733 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

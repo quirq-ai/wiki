@@ -25,4 +25,4 @@ Notable exports: `STORY`.
 
 [`app/tree/story.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/tree/story.ts) · code · 4109 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -16,4 +16,4 @@ limit gates submission, not creation.
 
 [`tests/fixtures/raw/infra-config/bf3ad29834d85489c49aa6d41ec3c7e59474b746/config/auto_revert.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/infra-config/bf3ad29834d85489c49aa6d41ec3c7e59474b746/config/auto_revert.toml) · code · 2101 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

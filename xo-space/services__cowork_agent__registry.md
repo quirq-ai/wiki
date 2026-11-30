@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 The agent framework: discovery, configuration, and dispatch wiring.
 
-[`services/cowork_agent/registry/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/__init__.py) · code · 491 bytes
+[`services/cowork_agent/registry/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/__init__.py) · code · 486 bytes
 
 ### adapter_registry.py
 
@@ -23,14 +23,15 @@ Adapter resolution — no hardcoded agent list. Functions: `get_adapter`, `list_
 Helpers for the active agent's `.env` file. Functions: `parse_env_file`,
 `serialize_env_file`, `load_env_entries`, `save_env_entries`, `upsert_env_entry`.
 
-[`services/cowork_agent/registry/agent_env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_env.py) · code · 6385 bytes
+[`services/cowork_agent/registry/agent_env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_env.py) · code · 6632 bytes
 
 ### agent_registry.py
 
-Agent manifest registry. Classes: `AgentManifest`. Functions: `get_active_agent`,
-`get_agent`, `all_agents`.
+Agent manifest registry. Classes: `AgentManifest`, `UnknownRuntime`. Functions:
+`preferred_runtime`, `set_preferred_runtime`, `runtimes`, `runtime`, `installed`,
+`installed_runtimes`, `default_runtime`, `resolve_runtime`, and 6 more.
 
-[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 10320 bytes
+[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 12632 bytes
 
 ### agent_settings.py
 
@@ -46,4 +47,4 @@ Environment, paths, and constants for the cowork_agent subsystem. Functions:
 
 [`services/cowork_agent/registry/settings.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/settings.py) · code · 3267 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

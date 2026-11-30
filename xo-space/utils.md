@@ -34,4 +34,20 @@ Reading a state file whole without trusting what sits at its path. Classes:
 
 [`utils/safe_read.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/safe_read.py) · code · 2895 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+### schedule_rule.py
+
+When a job runs, as a calendar rule in a named time zone (standard library only). Functions:
+`well_formed`, `zone`, `zone_or_utc`, `validate`, `next_after`, `upcoming`, `describe`,
+`interval`.
+
+[`utils/schedule_rule.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/schedule_rule.py) · code · 8271 bytes
+
+### stamped_output.py
+
+Each line the server writes to its log starts with the UTC time it was written, whoever
+wrote it: `print`, logging, uvicorn, a traceback. Classes: `StampedLines`. Functions:
+`stamp_lines`.
+
+[`utils/stamped_output.py`](https://github.com/quirq-ai/xo-space/blob/main/utils/stamped_output.py) · code · 1856 bytes
+
+_Generated 2026-11-30 17:33 UTC from `main`._

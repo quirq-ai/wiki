@@ -15,19 +15,20 @@ JSON document `capabilities.json` whose top-level keys are `models`, `data`, `ch
 
 ### manifest.json
 
-JSON document `manifest.json` whose top-level keys are `name`, `binary`, `install_url`,
-`home_dir`, `env_file`, `config_file`, `agents_dir`, `workspace_dir`, `provisioning_log`,
-`cwd`, `project_config_paths`, `inherited_env`, and 7 more. Structured data consumed by the
+JSON document `manifest.json` whose top-level keys are `name`, `boot_rank`, `binary`,
+`install_url`, `account_kind`, `aliases`, `lifecycle`, `legacy_paths`, `home_dir`,
+`env_file`, `config_file`, `agents_dir`, and 12 more. Structured data consumed by the
 surrounding app or tooling.
 
-[`config/agents/antigravity/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/manifest.json) · code · 1558 bytes
+[`config/agents/antigravity/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/manifest.json) · code · 1783 bytes
 
 ### settings.json
 
 JSON document `settings.json` whose top-level keys are `cli_path_env`, `timeout`,
-`default_model`. Structured data consumed by the surrounding app or tooling.
+`default_model`, `transport`, `terminal_sandbox`. Structured data consumed by the
+surrounding app or tooling.
 
-[`config/agents/antigravity/settings.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/settings.json) · code · 100 bytes
+[`config/agents/antigravity/settings.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/settings.json) · code · 152 bytes
 
 ### setup.sh
 
@@ -36,6 +37,6 @@ Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log
 `write_env_file`, `check_agy_cli`, `check_login`, `seed_onboarding_state`,
 `install_xo_plugin`.
 
-[`config/agents/antigravity/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/setup.sh) · code · 11192 bytes
+[`config/agents/antigravity/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/setup.sh) · code · 11353 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

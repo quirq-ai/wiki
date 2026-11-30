@@ -37,4 +37,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `web` | 1 | [web.md](web.md) |
 | `web/src` | 17 | [web__src.md](web__src.md) |
 
-_Generated 2026-11-29 14:38 UTC._
+_Generated 2026-11-30 17:33 UTC._

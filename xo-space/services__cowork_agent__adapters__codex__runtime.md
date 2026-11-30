@@ -16,26 +16,25 @@ The codex runtime: storm's contract on codex's app-server (storm ch 03).
 
 What a codex session knows about its account: the login it started with and the rate limits
 codex reports (storm ch 03 §3.4, §9). Classes: `Window`, `UsageGuard`. Functions:
-`login_fingerprint`, `account_fingerprint`, `api_key_login`, `api_key_usage`, `logged_in`,
-`iso_from_epoch`, `windows`, `paid`, and 1 more.
+`login_fingerprint`, `api_key_usage`, `iso_from_epoch`, `windows`, `paid`, `usage_snapshot`.
 
-[`services/cowork_agent/adapters/codex/runtime/account.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/account.py) · code · 11458 bytes
+[`services/cowork_agent/adapters/codex/runtime/account.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/account.py) · code · 8776 bytes
 
 ### core.py
 
 The codex runtime: storm's contract (`adapters/contract.py`) on codex's app-server (storm ch
-03). Classes: `_Executor`, `CodexRuntime`. Functions: `find_binary`, `models_from`,
-`runtime`. Built with FastAPI.
+03). Classes: `_Executor`, `CodexRuntime`. Functions: `models_from`, `runtime`. Built with
+FastAPI.
 
-[`services/cowork_agent/adapters/codex/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/core.py) · code · 17734 bytes
+[`services/cowork_agent/adapters/codex/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/core.py) · code · 15107 bytes
 
 ### env.py
 
 The env one codex app-server runs with, built from scratch at spawn time (storm ch 03 §3.3,
-ch 16 §1). Functions: `codex_home`, `read_config`, `provider_key_vars`, `mcp_var_names`,
+ch 16 §1). Functions: `read_config`, `provider_key_vars`, `mcp_var_names`,
 `credential_vars`, `session_env`.
 
-[`services/cowork_agent/adapters/codex/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/env.py) · code · 4941 bytes
+[`services/cowork_agent/adapters/codex/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/env.py) · code · 4353 bytes
 
 ### params.py
 
@@ -43,7 +42,7 @@ The app-server parameters for one session (storm ch 03 §3.2, §4). Functions:
 `approval_policy`, `is_comms`, `mcp_servers`, `instructions`, `web_search`, `thread_params`,
 `resume_params`, `turn_params`, and 3 more.
 
-[`services/cowork_agent/adapters/codex/runtime/params.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/params.py) · code · 10273 bytes
+[`services/cowork_agent/adapters/codex/runtime/params.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/params.py) · code · 11014 bytes
 
 ### rpc.py
 
@@ -59,7 +58,7 @@ and its sub-agents' threads (storm ch 03 §1–§5; one process per session, own
 so the engine sees codex exactly as it sees claude). Classes: `CodexSession`. Functions:
 `_now`, `_native`, `_elicited_tool`, `_refusal`, `_cancel_and_wait`.
 
-[`services/cowork_agent/adapters/codex/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/session.py) · code · 56694 bytes
+[`services/cowork_agent/adapters/codex/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/session.py) · code · 56977 bytes
 
 ### support.py
 
@@ -71,10 +70,10 @@ What the codex runtime supports: `check(spec)` (storm ch 01 §6) and the feature
 ### tools.py
 
 codex's tool calls in the contract's neutral terms (storm ch 03 §2, §8.1). Classes: `Call`.
-Functions: `one_line`, `unwrap`, `describe_command`, `change_paths`, `describe_change`,
-`describe_file`, `file_changes`, `file_call_id`, and 11 more.
+Functions: `one_line`, `unwrap`, `describe_command`, `action_title`, `change_paths`,
+`describe_change`, `describe_file`, `file_changes`, and 12 more.
 
-[`services/cowork_agent/adapters/codex/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/tools.py) · code · 15459 bytes
+[`services/cowork_agent/adapters/codex/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/tools.py) · code · 17653 bytes
 
 ### transcript.py
 
@@ -91,4 +90,4 @@ codex's app-server notifications as contract events (storm ch 03 §5, §8). Clas
 
 [`services/cowork_agent/adapters/codex/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/wire.py) · code · 49274 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

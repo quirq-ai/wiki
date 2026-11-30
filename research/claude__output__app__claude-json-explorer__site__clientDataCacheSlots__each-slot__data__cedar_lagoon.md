@@ -13,4 +13,4 @@ HTML document `index.html` titled “clientDataCacheSlots[&lt;slot key&gt;].data
 
 [`claude/output/app/claude-json-explorer/site/clientDataCacheSlots/each-slot/data/cedar_lagoon/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/clientDataCacheSlots/each-slot/data/cedar_lagoon/index.html) · code · 15976 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

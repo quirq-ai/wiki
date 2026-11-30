@@ -18,7 +18,7 @@ Pydantic response models for the visualizer BFF endpoints. Classes: `_ForbidExtr
 `AnalyticsStats`, `CostAndTokensEntry`, `MessagesEntry`, `PerformanceEntry`,
 `ToolUsageEntry`, `ToolUsage`, `ModelUsageEntry`, and 45 more.
 
-[`routers/cowork_agent/bff/_visualizer_models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_models.py) · code · 21342 bytes
+[`routers/cowork_agent/bff/_visualizer_models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_models.py) · code · 21631 bytes
 
 ### _visualizer_presenter.py
 
@@ -46,14 +46,14 @@ application object. HTTP routes: `GET /api/deploy/flow`, `GET /api/deploy/sizes`
 /api/deploy/{project}`, `DELETE /api/deploy/{project}`, and 5 more. Classes:
 `DeployRequest`, `LinkRequest`, `AgentRequest`.
 
-[`routers/cowork_agent/bff/deploy.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/deploy.py) · code · 10375 bytes
+[`routers/cowork_agent/bff/deploy.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/deploy.py) · code · 10372 bytes
 
 ### errors.py
 
-HTTP glue shared by the Space BFF routes (`inbox.py, connections.py`). Classes:
-`ForbidExtra`. Functions: `http_error`.
+HTTP glue for Space BFF routes: ServiceError to HTTPException/response, and ForbidExtra
+(unknown key = 422). Classes: `ForbidExtra`. Functions: `http_error`, `refused_response`.
 
-[`routers/cowork_agent/bff/errors.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/errors.py) · code · 705 bytes
+[`routers/cowork_agent/bff/errors.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/errors.py) · code · 1011 bytes
 
 ### filters.py
 
@@ -118,15 +118,19 @@ object. HTTP routes: `GET /api/secrets`, `GET /api/secrets/{key}/reveal`, `PUT
 
 [`routers/cowork_agent/bff/secrets.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/secrets.py) · code · 6901 bytes
 
+### ui_writer.py
+
+UI writer key check: the proxy adds the header only to requests that carry its page's Origin
+and Sec-Fetch-Site. Functions: `check_ui_writer`, `require_ui_writer`.
+
+[`routers/cowork_agent/bff/ui_writer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/ui_writer.py) · code · 854 bytes
+
 ### visualizer.py
 
-"""Project-scope BFF endpoints over one project's state.""" HTTP routes: `GET /api/xo-
-projects/{project_id}/usage/summary/card`, `GET /api/xo-projects/{project_id}/todos`, `POST
-/api/xo-projects/{project_id}/todos`, `GET /api/xo-projects/{project_id}/todos/{todo_id}`,
-`PATCH /api/xo-projects/{project_id}/todos/{todo_id}`, `DELETE /api/xo-
-projects/{project_id}/todos/{todo_id}`, and 18 more.
+Project-scope BFF endpoints over one project's state. Defines the `router` application
+object.
 
-[`routers/cowork_agent/bff/visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/visualizer.py) · code · 72637 bytes
+[`routers/cowork_agent/bff/visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/visualizer.py) · code · 72888 bytes
 
 ### workspace_visualizer.py
 
@@ -140,13 +144,10 @@ Classes: `WorkspaceWorkitem`, `SkippedProject`, `WorkspaceWorkitemsResponse`.
 
 ### xo_project_files.py
 
-Editing a project's files, and what a thread changed (Space's own API). Defines the `router`
-application object. HTTP routes: `PUT /api/xo-projects/{project_id}/file`, `GET /api/xo-
-projects/{project_id}/changes`, `GET /api/xo-projects/{project_id}/edits`, `POST /api/xo-
-projects/{project_id}/edits/{edit_id}/undo`. Classes: `SaveRequest`. Functions:
-`save_project_file`, `project_changes_route`, `project_edits`, `undo_project_edit`.
+Project file routes (save, changes, edits, undo, versions, file ops); every write needs the
+UI writer key. Defines the `router` application object.
 
-[`routers/cowork_agent/bff/xo_project_files.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_project_files.py) · code · 6785 bytes
+[`routers/cowork_agent/bff/xo_project_files.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_project_files.py) · code · 9564 bytes
 
 ### xo_projects.py
 
@@ -155,6 +156,6 @@ HTTP routes: `GET /api/xo-projects`, `GET /api/xo-projects/{project_id}/tree`, `
 projects/{project_id}/file`, `GET /api/xo-projects/{project_id}/image`, `GET /api/xo-
 projects/{project_id}/download`, `GET /api/xo-projects/{project_id}/file-history`.
 
-[`routers/cowork_agent/bff/xo_projects.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_projects.py) · code · 25117 bytes
+[`routers/cowork_agent/bff/xo_projects.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_projects.py) · code · 26016 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-11-29T14:38:40.197030+00:00",
+  "generated_at": "2026-11-30T17:33:53.159319+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -139,7 +139,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/gardener",
-      "pushed_at": "2026-11-16T11:11:49Z",
+      "pushed_at": "2026-11-30T10:27:12Z",
       "sha": "8681a0562de4197aec801371ed18f9ab75686e0f"
     },
     {
@@ -265,7 +265,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-11-16T17:31:18Z",
+      "pushed_at": "2026-11-30T11:55:04Z",
       "sha": "d2d594b6464ffbf0802f66f88265e916975c554c"
     },
     {
@@ -292,7 +292,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/quirq-orbit",
-      "pushed_at": "2026-11-27T02:34:50Z",
+      "pushed_at": "2026-11-30T15:10:16Z",
       "sha": "ceed7339a56f09aee1884376c67d0d5882fa897c"
     },
     {
@@ -337,7 +337,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-11-29T07:41:03Z",
+      "pushed_at": "2026-11-30T14:49:57Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -400,7 +400,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-11-29T07:42:05Z",
+      "pushed_at": "2026-11-30T08:42:15Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -481,8 +481,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-11-27T21:39:39Z",
-      "sha": "9bc003e27b15325a308a8b9fd15ec6732a4c73f0"
+      "pushed_at": "2026-11-30T16:08:50Z",
+      "sha": "b7efdadeb48ec2717a9fcac56297de9be6aaf974"
     }
   ]
 }

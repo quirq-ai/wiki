@@ -18,7 +18,7 @@ FastAPI.
 What each state file is, what its damage costs, and the safe next step. Classes: `About`,
 `_Missing`. Functions: `about`, `level_for`, `labels`, `fill`, `read_evidence`.
 
-[`services/doctor/catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/catalog.py) · code · 30148 bytes
+[`services/doctor/catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/catalog.py) · code · 31119 bytes
 
 ### checks.py
 
@@ -54,7 +54,7 @@ The state files the doctor knows: where they live, how much they matter, and whi
 versions this xo-space reads (architecture §7.2-7.3). Classes: `Spec`. Functions:
 `spec_for`, `schema_file_versions`, `stamp_required`, `accepted`, `names`, `walk_files`.
 
-[`services/doctor/inventory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/inventory.py) · code · 12075 bytes
+[`services/doctor/inventory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/inventory.py) · code · 12332 bytes
 
 ### leftovers.py
 
@@ -69,7 +69,7 @@ Is each background part of the Space alive and succeeding? Functions: `watcher_e
 `stale_after`, `heartbeat_age`, `watcher_dead`, `watcher_alive`, `usage_state_path`,
 `watcher`, `components`, and 6 more.
 
-[`services/doctor/liveness.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/liveness.py) · code · 43473 bytes
+[`services/doctor/liveness.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/liveness.py) · code · 43484 bytes
 
 ### model.py
 
@@ -106,4 +106,4 @@ Run every check with error isolation and assemble the report (architecture §5).
 
 [`services/doctor/run.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/run.py) · code · 6838 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

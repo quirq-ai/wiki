@@ -14,13 +14,19 @@ design ch 06 §1). Classes: `FakeCli`. Functions: `scenario`, `by_prompt`, `expe
 
 [`tests/fakes/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/__init__.py) · code · 5624 bytes
 
+### acp_native.py
+
+Python module `acp_native.py`. Functions: `catalog`, `cases`, `transcript`.
+
+[`tests/fakes/acp_native.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/acp_native.py) · code · 4575 bytes
+
 ### engine.py
 
 The fake-CLI engine: plays a scripted scenario over newline-delimited JSON. Runnable as a
 script via `if __name__ == '__main__'`. Classes: `Fake`. Functions: `matches`, `dig`,
 `main`.
 
-[`tests/fakes/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/engine.py) · code · 20642 bytes
+[`tests/fakes/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/engine.py) · code · 21339 bytes
 
 ### host.py
 
@@ -36,4 +42,4 @@ A model-free MCP server used by installed-CLI integration tests. Runnable as a s
 
 [`tests/fakes/mcp_stdio.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/mcp_stdio.py) · code · 1034 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

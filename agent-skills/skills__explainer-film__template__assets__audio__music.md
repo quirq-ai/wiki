@@ -13,4 +13,4 @@ turns. The plan (chunks, trims, an optional close-in) lives in src/music.mjs.
 
 [`skills/explainer-film/template/assets/audio/music/bed.mjs`](https://github.com/quirq-ai/agent-skills/blob/main/skills/explainer-film/template/assets/audio/music/bed.mjs) · code · 15644 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -19,7 +19,7 @@ The founder's Stop, pause and resume on a scope, what the founder's own message 
 the founder's paid-usage mode (w2-w3 design §4; plan W2). Classes: `Acted`, `PaidSet`.
 Functions: `stop`, `pause`, `resume`, `set_paid`, `own_message`, `live`.
 
-[`services/cowork_agent/storm/control/founder.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/control/founder.py) · code · 13119 bytes
+[`services/cowork_agent/storm/control/founder.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/control/founder.py) · code · 13245 bytes
 
 ### halt.py
 
@@ -43,4 +43,4 @@ Find and stop every process that carries a session's marker (plan W3). Classes: 
 
 [`services/cowork_agent/storm/control/sweep.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/control/sweep.py) · code · 7261 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

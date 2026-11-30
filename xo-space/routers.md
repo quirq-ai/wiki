@@ -35,14 +35,21 @@ Which browser requests may change things in Space. Classes: `RecordTransportClie
 
 [`routers/browser_guard.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/browser_guard.py) · code · 14491 bytes
 
+### runtime_scope.py
+
+The per-runtime prefix `/api/chat/runtimes/{name} and the checks of its {name}`. Functions:
+`known_runtime`, `installed_runtime`, `unsupported`.
+
+[`routers/runtime_scope.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/runtime_scope.py) · code · 1312 bytes
+
 ### schedules.py
 
 `/api/schedules*` — fixed-interval command jobs (local layer). Defines the `router`
-application object. HTTP routes: `GET /api/schedules`, `POST /api/schedules`, `GET
-/api/schedules/{job_id}`, `PUT /api/schedules/{job_id}`, `DELETE /api/schedules/{job_id}`,
-`POST /api/schedules/{job_id}/run`, and 1 more.
+application object. HTTP routes: `GET /api/schedules`, `GET /api/schedules/time-zone`, `PUT
+/api/schedules/time-zone`, `POST /api/schedules`, `GET /api/schedules/{job_id}`, `PUT
+/api/schedules/{job_id}`, and 3 more.
 
-[`routers/schedules.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/schedules.py) · code · 4520 bytes
+[`routers/schedules.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/schedules.py) · code · 7891 bytes
 
 ### space.py
 
@@ -77,4 +84,4 @@ application object. HTTP routes: `GET /space.json`, `GET /dashboard.json`, `GET
 
 [`routers/xo_data.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/xo_data.py) · code · 2720 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

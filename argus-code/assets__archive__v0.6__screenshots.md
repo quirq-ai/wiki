@@ -94,4 +94,4 @@ generated blobs.
 
 [`assets/archive/v0.6/screenshots/trends.png`](https://github.com/quirq-ai/argus-code/blob/main/assets/archive/v0.6/screenshots/trends.png) · binary · 505363 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

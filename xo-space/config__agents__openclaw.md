@@ -24,12 +24,12 @@ JSON document `capabilities.json` whose top-level keys are `models`, `data`, `ch
 
 ### manifest.json
 
-JSON document `manifest.json` whose top-level keys are `name`, `binary`, `install_url`,
-`home_dir`, `env_file`, `config_file`, `agents_dir`, `workspace_dir`, `provisioning_log`,
-`cwd`, `cli_timeout_seconds`, `api`, and 7 more. Structured data consumed by the surrounding
-app or tooling.
+JSON document `manifest.json` whose top-level keys are `name`, `binary`,
+`requires_runtimes`, `install_url`, `home_dir`, `env_file`, `config_file`, `agents_dir`,
+`workspace_dir`, `provisioning_log`, `cwd`, `cli_timeout_seconds`, and 8 more. Structured
+data consumed by the surrounding app or tooling.
 
-[`config/agents/openclaw/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/manifest.json) · code · 4829 bytes
+[`config/agents/openclaw/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/manifest.json) · code · 4837 bytes
 
 ### settings.json
 
@@ -57,4 +57,4 @@ Cross-check xo-project intent against the live OpenClaw install. Runnable as a s
 
 [`config/agents/openclaw/troubleshoot.py`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/troubleshoot.py) · code · 9135 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

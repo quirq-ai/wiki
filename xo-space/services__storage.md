@@ -16,10 +16,11 @@ File primitives every part of a Space builds on.
 
 Atomic file writes for the records this system keeps on disk. Classes:
 `CorruptDocumentError`, `_Unset`, `ChangeGate`. Functions: `write_json_atomic`,
-`write_text_durable`, `create_file_exclusive`, `create_json_exclusive`, `append_jsonl`,
-`read_stamped_document`, `unsupported_schema_message`, `write_json_owned`, and 1 more.
+`write_text_durable`, `write_bytes_durable`, `create_file_exclusive`,
+`create_json_exclusive`, `append_jsonl`, `read_stamped_document`,
+`unsupported_schema_message`, and 2 more.
 
-[`services/storage/atomic_write.py`](https://github.com/quirq-ai/xo-space/blob/main/services/storage/atomic_write.py) · code · 14664 bytes
+[`services/storage/atomic_write.py`](https://github.com/quirq-ai/xo-space/blob/main/services/storage/atomic_write.py) · code · 14807 bytes
 
 ### flock.py
 
@@ -31,10 +32,10 @@ endpoints. Functions: `locked`.
 ### layout.py
 
 The folders of the machine-local state root (`~/.quirq/`). Functions: `projects_dir`,
-`sessions_dir`, `inbox_dir`, `connections_dir`, `sharing_dir`, `usage_dir`, `settings_dir`,
-`secrets_dir`, and 7 more.
+`sessions_dir`, `inbox_dir`, `agents_dir`, `connections_dir`, `sharing_dir`, `usage_dir`,
+`settings_dir`, and 8 more.
 
-[`services/storage/layout.py`](https://github.com/quirq-ai/xo-space/blob/main/services/storage/layout.py) · code · 3993 bytes
+[`services/storage/layout.py`](https://github.com/quirq-ai/xo-space/blob/main/services/storage/layout.py) · code · 4449 bytes
 
 ### migrations.py
 
@@ -57,4 +58,4 @@ Pure JSON readers for visualizer and watcher state. Functions: `read_json`,
 
 [`services/storage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/storage/reader.py) · code · 8221 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

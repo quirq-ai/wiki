@@ -12,7 +12,26 @@ Routes of the coworker add-ons (`services/coworker`): views that exist only for 
 coworker UI, under `/api/coworker/`, kept apart from Space's core routes so the core stays
 small.
 
-[`routers/cowork_agent/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/__init__.py) · code · 330 bytes
+[`routers/cowork_agent/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/__init__.py) · code · 581 bytes
+
+### finder.py
+
+Coworker-only routes listing every path of a root (/paths) and searching its lines
+(/search). Defines the `router` application object. HTTP routes: `GET /api/coworker/xo-
+projects/{project_id}/paths`, `GET /api/coworker/xo-projects/{project_id}/search`.
+Functions: `project_paths`, `project_search`.
+
+[`routers/cowork_agent/coworker/finder.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/finder.py) · code · 2160 bytes
+
+### github.py
+
+The coworker's Issues & PRs page: a project's pull requests, and one issue or pull request
+as a person opens it. Defines the `router` application object. HTTP routes: `GET /api/xo-
+projects/{project_id}/github/pulls`, `GET /api/xo-
+projects/{project_id}/github/issues/{number}`, `GET /api/xo-
+projects/{project_id}/github/pulls/{number}`.
+
+[`routers/cowork_agent/coworker/github.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/github.py) · code · 2078 bytes
 
 ### versions.py
 
@@ -22,4 +41,4 @@ GET /api/coworker/xo-projects/{project_id}/version: one project file's bytes at 
 
 [`routers/cowork_agent/coworker/versions.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/versions.py) · code · 4873 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

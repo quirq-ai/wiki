@@ -26,21 +26,21 @@ Who is calling, and running one tool call (design ch 12 §1, §2.2, §7). Classe
 `CommsError`, `TokenRefused`, `CitationRefused`, `Caller`, `ToolCall`. Functions: `resolve`,
 `caller_of`, `tool_list`, `call`, `current_turn`.
 
-[`services/cowork_agent/storm/comms/calls.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/calls.py) · code · 13103 bytes
+[`services/cowork_agent/storm/comms/calls.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/calls.py) · code · 14037 bytes
 
 ### handlers.py
 
 Every `xo_comms` tool's handler, by name (the tools' table is `tools.py; which role has
 which is tools.ROLE_TOOLS`).
 
-[`services/cowork_agent/storm/comms/handlers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/handlers.py) · code · 1929 bytes
+[`services/cowork_agent/storm/comms/handlers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/handlers.py) · code · 2137 bytes
 
 ### jobs.py
 
 The job tools, for every role (design ch 12 §5.8; ch 11 §14.6; §0.107). Functions:
 `create_job`, `list_jobs`, `cancel_job`.
 
-[`services/cowork_agent/storm/comms/jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/jobs.py) · code · 10204 bytes
+[`services/cowork_agent/storm/comms/jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/jobs.py) · code · 10826 bytes
 
 ### owner.py
 
@@ -48,15 +48,30 @@ The tools that reach the person (design ch 12 §5.2–§5.5): asks, the coordina
 the review queue, and proposing a project. Functions: `ask`, `withdraw_ask`, `list_review`,
 `annotate_review`, `propose_project`.
 
-[`services/cowork_agent/storm/comms/owner.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/owner.py) · code · 13589 bytes
+[`services/cowork_agent/storm/comms/owner.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/owner.py) · code · 14219 bytes
+
+### personas.py
+
+The agent tools, for every role, as every role has the job tools. Functions:
+`create_persona`, `list_personas`, `save_allowed`.
+
+[`services/cowork_agent/storm/comms/personas.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/personas.py) · code · 8328 bytes
+
+### runtimes.py
+
+`manage_runtime`, a project coordinator's tool: install, update or uninstall a runtime's CLI
+through the lifecycle engine, the same job the owner's buttons run, with the command fixed
+in the runtime's manifest. Functions: `manage_runtime`, `approved`.
+
+[`services/cowork_agent/storm/comms/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/runtimes.py) · code · 4593 bytes
 
 ### talk.py
 
 The tools agents speak, route and read with (design ch 12 §3–§5, §5.9; the PoC's `comms.py
-and workspace.py`). Functions: `answered`, `post_message`, `reply`, `update_status`,
-`react`, `no_reply_needed`, `no_such_project`, `forward_to_project`, and 16 more.
+and workspace.py`). Functions: `answered`, `round_view`, `post_message`, `reply`,
+`update_status`, `react`, `no_reply_needed`, `no_such_project`, and 18 more.
 
-[`services/cowork_agent/storm/comms/talk.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/talk.py) · code · 48429 bytes
+[`services/cowork_agent/storm/comms/talk.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/talk.py) · code · 55016 bytes
 
 ### timers.py
 
@@ -71,7 +86,7 @@ The `xo_comms` tools: each one's schema and kind, and which roles have it (desig
 §3–§5, §0.54). Functions: `kind`, `unknown_tool`, `terminal_tools`, `tools_for`,
 `endpoint_url`, `server_for`.
 
-[`services/cowork_agent/storm/comms/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/tools.py) · code · 34099 bytes
+[`services/cowork_agent/storm/comms/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/tools.py) · code · 38614 bytes
 
 ### work.py
 
@@ -80,6 +95,6 @@ chat memory, the project's todos, sharing files, the records of its work and rea
 state. Functions: `read_memory`, `update_memory`, `add_todo`, `update_todo`, `list_todos`,
 `share_files`, `report`, `submit_result`, and 3 more.
 
-[`services/cowork_agent/storm/comms/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/work.py) · code · 25368 bytes
+[`services/cowork_agent/storm/comms/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/work.py) · code · 27595 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

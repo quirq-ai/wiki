@@ -8,9 +8,34 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### __init__.py
 
-Add-ons that exist only for the xo-coworker UI (owner, 6 Nov 2026).
+Add-ons only the xo-coworker UI uses; they reuse core primitives without copying and never
+write project files.
 
-[`services/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/__init__.py) · code · 972 bytes
+[`services/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/__init__.py) · code · 118 bytes
+
+### finder.py
+
+Find paths and matching lines in a project root via hardened git or a link-free walk;
+patterns go via stdin. Classes: `Root`, `Query`. Functions: `root_of`, `paths`,
+`parse_query`, `search`.
+
+[`services/coworker/finder.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/finder.py) · code · 15725 bytes
+
+### github.py
+
+A GitHub project's pull requests, and one issue or pull request as a person opens it, for
+the coworker's Issues & PRs page. Classes: `GithubRefused`. Functions: `pulls`, `item`,
+`conflicting_files`.
+
+[`services/coworker/github.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/github.py) · code · 13198 bytes
+
+### regex_child.py
+
+How a search hit is shaped, and the child process that runs a person's regex (stdlib only:
+run with `python -I`). Runnable as a script via `if __name__ == '__main__'`. Functions:
+`shape`, `read_text_file`, `main`.
+
+[`services/coworker/regex_child.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/regex_child.py) · code · 3251 bytes
 
 ### versions.py
 
@@ -20,4 +45,4 @@ Functions: `not_found`, `bytes_at_commit`.
 
 [`services/coworker/versions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/versions.py) · code · 4951 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

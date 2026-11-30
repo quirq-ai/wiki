@@ -39,9 +39,10 @@ Run `git clone --progress` and say what it is doing, and why it failed. Classes:
 
 XO's own git commands, through the one executor (`utils.commands.run`), and the parsers for
 what they print. Classes: `GitFailed`, `Entry`, `Change`. Functions: `git`, `git_sync`,
-`git_out`, `version`, `relative_paths`, `default_branch`, `worktree_list`, `status`.
+`git_streaming`, `git_bytes`, `git_out`, `version`, `relative_paths`, `default_branch`, and
+2 more.
 
-[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 8472 bytes
+[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 9674 bytes
 
 ### loop_watchdog.py
 
@@ -112,20 +113,20 @@ Timestamp helpers shared by the Space packages. Functions: `now_iso`, `parse_ts`
 usage_sync.py: Daily usage sync to xo-swarm-api. Functions: `usage_reporting_status`,
 `start_usage_sync_scheduler`. Built with FastAPI.
 
-[`services/usage_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/services/usage_sync.py) · code · 18866 bytes
+[`services/usage_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/services/usage_sync.py) · code · 18614 bytes
 
 ### xo_manifest.py
 
-xo.json — agent capability + live-status manifest. Functions: `build_static_manifest`,
-`resolve_agent_name`, `write_static_manifest`, `patch_status`, `seed_agent_status`.
+xo.json — agent capability + live-status manifest. Functions: `own_oauth`,
+`build_static_manifest`, `write_static_manifest`, `patch_status`, `seed_agent_status`.
 
-[`services/xo_manifest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_manifest.py) · code · 9198 bytes
+[`services/xo_manifest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_manifest.py) · code · 9010 bytes
 
 ### xo_structure.py
 
 The canonical `.xo/` directory every xo-project carries. Classes: `EnsureReport`. Functions:
 `empty_documents`, `ensure_xo_structure`, `ensure_xo_structure_if_changed`.
 
-[`services/xo_structure.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_structure.py) · code · 11562 bytes
+[`services/xo_structure.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_structure.py) · code · 11642 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

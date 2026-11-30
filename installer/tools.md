@@ -37,4 +37,4 @@ rewrites). Functions: `isolate`.
 
 [`tools/hermetic.py`](https://github.com/quirq-ai/installer/blob/main/tools/hermetic.py) · code · 604 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

@@ -11,14 +11,14 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 The space advisory: live facts about the Space's accounts, machine and sessions, each with
 its source and age. Functions: `current`.
 
-[`services/advisory/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/__init__.py) · code · 1316 bytes
+[`services/advisory/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/__init__.py) · code · 1604 bytes
 
 ### advisory.py
 
 The space advisory: one live, versioned snapshot of the Space's facts. Classes: `Advisory`.
 Functions: `_never_raises`, `_no_readers`.
 
-[`services/advisory/advisory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/advisory.py) · code · 16873 bytes
+[`services/advisory/advisory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/advisory.py) · code · 20836 bytes
 
 ### facts.py
 
@@ -38,16 +38,16 @@ The container's CPU and memory, read from its cgroup (v2). Classes: `Sample`. Fu
 ### model.py
 
 The advisory's snapshot: everything it knows, at one version. Classes: `Window`, `Paid`,
-`Account`, `Machine`, `Session`, `Snapshot`. Functions: `frozen`.
+`Account`, `Machine`, `Session`, `RuntimeFacts`, `Snapshot`. Functions: `frozen`.
 
-[`services/advisory/model.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/model.py) · code · 6959 bytes
+[`services/advisory/model.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/model.py) · code · 8033 bytes
 
 ### runtimes.py
 
-The runtimes that can read their account's usage with no model call. Functions:
-`usage_readers`.
+What the advisory reads from the runtimes, discovered, never named. Classes: `CliReader`,
+`LocalCli`, `DescribedCli`. Functions: `usage_readers`, `cli_readers`.
 
-[`services/advisory/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/runtimes.py) · code · 1530 bytes
+[`services/advisory/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/runtimes.py) · code · 5794 bytes
 
 ### sessions.py
 
@@ -65,4 +65,4 @@ plan. Classes: `WindowState`, `AccountState`, `UsageBook`. Functions: `reset_sec
 
 [`services/advisory/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/usage.py) · code · 10347 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

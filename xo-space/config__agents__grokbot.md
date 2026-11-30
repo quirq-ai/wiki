@@ -20,7 +20,7 @@ JSON document `manifest.json` whose top-level keys are `name`, `binary`, `instal
 `cwd`, `cli_timeout_seconds`, `api`, and 3 more. Structured data consumed by the surrounding
 app or tooling.
 
-[`config/agents/grokbot/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/grokbot/manifest.json) · code · 2033 bytes
+[`config/agents/grokbot/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/grokbot/manifest.json) · code · 2006 bytes
 
 ### settings.json
 
@@ -29,4 +29,4 @@ by the surrounding app or tooling.
 
 [`config/agents/grokbot/settings.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/grokbot/settings.json) · code · 21 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

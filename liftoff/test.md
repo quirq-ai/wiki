@@ -72,4 +72,4 @@ const awkward = 'p@ss wörd/with+odd=chars"\'%$`é漢' Automated test file.
 
 [`test/vault.test.js`](https://github.com/quirq-ai/liftoff/blob/main/test/vault.test.js) · code · 3320 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._

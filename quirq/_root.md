@@ -68,4 +68,4 @@ together.
 
 [`SPACE.md`](https://github.com/quirq-ai/quirq/blob/main/SPACE.md) · code · 1839 bytes
 
-_Generated 2026-11-29 14:38 UTC from `main`._
+_Generated 2026-11-30 17:33 UTC from `main`._
