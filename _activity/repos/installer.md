@@ -4,13 +4,14 @@
 
 **Status:** Collected
 
-**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-11-29T15:36:40Z
+**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-11-30T19:17:46Z
 
-**Stored records:** 236
+**Stored records:** 238
 
 | Date (UTC) | Records | Kinds |
 | --- | ---: | --- |
-| [2026-11-29](../2026/11/29/README.md) | 1 | workflow: 1 |
+| [2026-11-30](../2026/11/30/README.md) | 1 | workflow: 1 |
+| [2026-11-29](../2026/11/29/README.md) | 2 | workflow: 2 |
 | [2026-11-28](../2026/11/28/README.md) | 2 | workflow: 2 |
 | [2026-11-27](../2026/11/27/README.md) | 2 | workflow: 2 |
 | [2026-11-26](../2026/11/26/README.md) | 2 | workflow: 2 |

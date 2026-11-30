@@ -4,12 +4,13 @@
 
 **Status:** Collected
 
-**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-11-29T15:36:40Z
+**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-11-30T19:17:46Z
 
-**Stored records:** 9
+**Stored records:** 10
 
 | Date (UTC) | Records | Kinds |
 | --- | ---: | --- |
+| [2026-11-30](../2026/11/30/README.md) | 1 | pull request: 1 |
 | [2026-11-18](../2026/11/18/README.md) | 1 | issue: 1 |
 | [2026-11-16](../2026/11/16/README.md) | 1 | pull request: 1 |
 | [2026-11-07](../2026/11/07/README.md) | 1 | pull request: 1 |
