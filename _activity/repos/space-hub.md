@@ -4,7 +4,7 @@
 
 **Status:** Collected
 
-**Requested from:** 2026-10-16T11:42:20Z · **Last success:** 2026-11-30T19:17:46Z
+**Requested from:** 2026-10-16T11:42:20Z · **Last success:** 2026-12-02T02:37:48Z
 
 **Stored records:** 353
 
