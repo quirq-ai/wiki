@@ -22,4 +22,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/transports` | 3 | [src__transports.md](src__transports.md) |
 | `test` | 11 | [test.md](test.md) |
 
-_Generated 2026-11-30 17:33 UTC._
+_Generated 2026-12-02 00:33 UTC._

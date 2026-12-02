@@ -31,4 +31,4 @@ describe the scenario: it('returns null when user not found').
 
 [`templates/default/.claude/rules/testing.md`](https://github.com/quirq-ai/argus-code/blob/main/templates/default/.claude/rules/testing.md) · code · 566 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

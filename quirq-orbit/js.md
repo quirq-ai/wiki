@@ -14,7 +14,7 @@ stand-ins until the real repositories, deliveries and posts are supplied.
 ================================================================== Notable exports:
 `CONFIG`, `SECTIONS`.
 
-[`js/content.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/content.js) · code · 9241 bytes
+[`js/content.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/content.js) · code · 6684 bytes
 
 ### icons.js
 
@@ -31,7 +31,7 @@ masks that become the dot patterns on each globe. svg: small inline icons for th
 (list + detail), modal, contact window.
 ==================================================================.
 
-[`js/main.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/main.js) · code · 27706 bytes
+[`js/main.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/main.js) · code · 30478 bytes
 
 ### repos.js
 
@@ -55,7 +55,7 @@ pattern globes, starfield, camera fly-to.
 ================================================================== Notable exports:
 `createScene`.
 
-[`js/scene.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/scene.js) · code · 17504 bytes
+[`js/scene.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/scene.js) · code · 17827 bytes
 
 ### writing.js
 
@@ -64,4 +64,4 @@ not edit by hand. Notable exports: `WRITING`.
 
 [`js/writing.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/js/writing.js) · code · 120635 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

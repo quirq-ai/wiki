@@ -127,4 +127,4 @@ A small shell parser for the policy engine (design ch 15 §2.1; decision §0.61)
 
 [`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92984 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

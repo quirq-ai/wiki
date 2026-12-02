@@ -10,8 +10,8 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ================================================================== Leading class selectors
 include `ico`, `grid-overlay`, `labels`, `globe-label`, `nav`, `logo`, `logo-word`, `nav-
-right`, and 199 more. Defines or consumes CSS custom properties (design tokens).
+right`, and 206 more. Defines or consumes CSS custom properties (design tokens).
 
-[`css/style.css`](https://github.com/quirq-ai/quirq-orbit/blob/main/css/style.css) · code · 63262 bytes
+[`css/style.css`](https://github.com/quirq-ai/quirq-orbit/blob/main/css/style.css) · code · 65305 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

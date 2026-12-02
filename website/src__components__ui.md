@@ -59,4 +59,4 @@ background. Notable exports: `Tabs`, `TabsList`, `TabsTrigger`, `TabsContent`.
 
 [`src/components/ui/tabs.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/ui/tabs.tsx) · code · 1942 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

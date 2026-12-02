@@ -12,4 +12,4 @@ export const { GET } = createFromSource(source, { language: "english", }).
 
 [`src/app/api/search/route.ts`](https://github.com/quirq-ai/docs/blob/main/src/app/api/search/route.ts) · code · 181 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

@@ -13,4 +13,4 @@ Research”. replBridgePlaceholders[&lt;session id&gt;] · XO Research.
 
 [`claude/output/app/claude-json-explorer/site/replBridgePlaceholders/each-session/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/replBridgePlaceholders/each-session/index.html) · code · 16171 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

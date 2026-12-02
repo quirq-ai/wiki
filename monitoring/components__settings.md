@@ -38,4 +38,4 @@ it runs in the browser.
 
 [`components/settings/review.tsx`](https://github.com/quirq-ai/monitoring/blob/main/components/settings/review.tsx) · code · 11170 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

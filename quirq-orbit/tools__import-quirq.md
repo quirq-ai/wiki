@@ -22,7 +22,7 @@ encodes with ffmpeg. node capture.mjs ../../assets/work heartwood=https://...
 instants=https://... node capture.mjs ../../assets/work --from ../../js/repos.js (every repo
 with a live app).
 
-[`tools/import-quirq/capture.mjs`](https://github.com/quirq-ai/quirq-orbit/blob/main/tools/import-quirq/capture.mjs) · code · 6768 bytes
+[`tools/import-quirq/capture.mjs`](https://github.com/quirq-ai/quirq-orbit/blob/main/tools/import-quirq/capture.mjs) · code · 6870 bytes
 
 ### convert.py
 
@@ -61,4 +61,4 @@ as a script via `if __name__ == '__main__'`. Functions: `gh`, `projects_file`, `
 
 [`tools/import-quirq/repos.py`](https://github.com/quirq-ai/quirq-orbit/blob/main/tools/import-quirq/repos.py) · code · 13618 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._

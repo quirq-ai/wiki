@@ -20,4 +20,4 @@ executable source.
 
 [`brand/xo-logo.svg`](https://github.com/quirq-ai/xo-cowork-api/blob/main/brand/xo-logo.svg) · code · 754 bytes
 
-_Generated 2026-11-30 17:33 UTC from `main`._
+_Generated 2026-12-02 00:33 UTC from `main`._
