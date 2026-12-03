@@ -11,6 +11,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **.github**<br>Quirq's GitHub organization profile and shared community guidelines. | public | [`.github/`](.github/_index.md) | [.github](https://github.com/quirq-ai/.github) |
 | **agent-skills** | public | [`agent-skills/`](agent-skills/_index.md) | [agent-skills](https://github.com/quirq-ai/agent-skills) |
 | **argus-code**<br>See what Claude Code and Codex actually did. Local-first observability for every session: which tools ran, what each sub-agent was told, which turn blew the budget. Cost, tokens, error alerts, full-text search. SQLite on your machine, nothing leaves it. | public fork | [`argus-code/`](argus-code/_index.md) | [argus-code](https://github.com/quirq-ai/argus-code) |
+| **book**<br>Self-hosted booking for people and agents. Month and week calendars, a scheduling API, and zero runtime dependencies. | public | [`book/`](book/_index.md) | [book](https://github.com/quirq-ai/book) |
 | **claude-code** | public | [`claude-code/`](claude-code/_index.md) | [claude-code](https://github.com/quirq-ai/claude-code) |
 | **cli-console** | public | [`cli-console/`](cli-console/_index.md) | [cli-console](https://github.com/quirq-ai/cli-console) |
 | **control** | public | [`control/`](control/_index.md) | [control](https://github.com/quirq-ai/control) |
@@ -68,4 +69,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-02 00:33 UTC._
+_Generated 2026-12-03 05:45 UTC._

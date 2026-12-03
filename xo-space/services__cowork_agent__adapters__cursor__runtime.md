@@ -13,4 +13,4 @@ Classes: `CursorRuntime`. Functions: `runtime`.
 
 [`services/cowork_agent/adapters/cursor/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/cursor/runtime/__init__.py) · code · 2601 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

@@ -14,4 +14,4 @@ qqcfg: validate and generate quirq infra (qq) config. Runnable as a script via `
 
 [`tools/qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tools/qqcfg.py) · code · 65249 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

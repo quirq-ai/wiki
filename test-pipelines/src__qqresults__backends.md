@@ -29,4 +29,4 @@ Functions: `run_from_args`.
 
 [`src/qqresults/backends/local.py`](https://github.com/quirq-ai/test-pipelines/blob/main/src/qqresults/backends/local.py) · code · 605 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

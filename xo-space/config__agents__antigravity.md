@@ -17,18 +17,17 @@ JSON document `capabilities.json` whose top-level keys are `models`, `data`, `ch
 
 JSON document `manifest.json` whose top-level keys are `name`, `boot_rank`, `binary`,
 `install_url`, `account_kind`, `aliases`, `lifecycle`, `legacy_paths`, `home_dir`,
-`env_file`, `config_file`, `agents_dir`, and 12 more. Structured data consumed by the
+`env_file`, `config_file`, `agents_dir`, and 11 more. Structured data consumed by the
 surrounding app or tooling.
 
-[`config/agents/antigravity/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/manifest.json) · code · 1783 bytes
+[`config/agents/antigravity/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/manifest.json) · code · 1636 bytes
 
 ### settings.json
 
 JSON document `settings.json` whose top-level keys are `cli_path_env`, `timeout`,
-`default_model`, `transport`, `terminal_sandbox`. Structured data consumed by the
-surrounding app or tooling.
+`transport`, `terminal_sandbox`. Structured data consumed by the surrounding app or tooling.
 
-[`config/agents/antigravity/settings.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/settings.json) · code · 152 bytes
+[`config/agents/antigravity/settings.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/settings.json) · code · 107 bytes
 
 ### setup.sh
 
@@ -39,4 +38,4 @@ Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log
 
 [`config/agents/antigravity/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/setup.sh) · code · 11353 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

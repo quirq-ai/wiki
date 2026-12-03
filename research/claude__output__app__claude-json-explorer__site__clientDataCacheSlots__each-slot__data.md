@@ -13,4 +13,4 @@ Research”. clientDataCacheSlots[&lt;slot key&gt;].data · XO Research.
 
 [`claude/output/app/claude-json-explorer/site/clientDataCacheSlots/each-slot/data/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/clientDataCacheSlots/each-slot/data/index.html) · code · 17164 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

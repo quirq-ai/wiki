@@ -33,4 +33,4 @@ Notable exports: `Actor`, `PostImage`, `PostDesign`, `PollOption`, `Poll`, `Acti
 
 [`src/engine/types.ts`](https://github.com/quirq-ai/quitter/blob/main/src/engine/types.ts) · code · 3199 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

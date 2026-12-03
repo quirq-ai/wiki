@@ -20,4 +20,4 @@ of quirq-ai/gate (V0-GAT-01).
 
 [`tests/fakes/qqgate`](https://github.com/quirq-ai/qq/blob/main/tests/fakes/qqgate) · other · 2013 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

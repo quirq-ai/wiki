@@ -145,4 +145,4 @@ level events into the watcher. Classes: `Source`. Functions: `_profile_state_dbs
 
 [`services/cowork_agent/adapters/hermes/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/visualizer_source.py) · code · 13462 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

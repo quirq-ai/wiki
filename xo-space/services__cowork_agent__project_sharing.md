@@ -83,4 +83,4 @@ workspace_id, commits} to swarm. Functions: `run_tick_repo`.
 
 [`services/cowork_agent/project_sharing/watcher.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/project_sharing/watcher.py) · code · 2821 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

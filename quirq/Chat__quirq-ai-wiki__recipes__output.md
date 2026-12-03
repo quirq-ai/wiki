@@ -12,4 +12,4 @@ Markdown page “recipes”. Build adapters per target kind.
 
 [`Chat/quirq-ai-wiki/recipes/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/recipes/output/one-pager.md) · code · 1856 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

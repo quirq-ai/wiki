@@ -30,4 +30,4 @@ the open. Provides a default export as the module's public entry.
 
 [`skills/explainer-film/template/src/scenes/04-close.mjs`](https://github.com/quirq-ai/agent-skills/blob/main/skills/explainer-film/template/src/scenes/04-close.mjs) · code · 2113 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

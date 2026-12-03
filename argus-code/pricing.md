@@ -34,4 +34,4 @@ data consumed by the surrounding app or tooling.
 
 [`pricing/2026-10-04.json`](https://github.com/quirq-ai/argus-code/blob/main/pricing/2026-10-04.json) · code · 6862 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

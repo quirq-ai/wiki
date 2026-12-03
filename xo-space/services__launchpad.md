@@ -49,4 +49,4 @@ Functions: `project_path`, `launchpad_url`, `github_login`, `script_env`, `cli_i
 
 [`services/launchpad/runs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/launchpad/runs.py) · code · 25738 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

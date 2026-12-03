@@ -12,4 +12,4 @@ HTML document `index.html` titled “pluginUsage · XO Research”. pluginUsage 
 
 [`claude/output/app/claude-json-explorer/site/pluginUsage/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/pluginUsage/index.html) · code · 15889 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

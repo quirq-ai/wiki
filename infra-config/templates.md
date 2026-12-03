@@ -13,4 +13,4 @@ draft | in review | final Failure record.
 
 [`templates/postmortem.md`](https://github.com/quirq-ai/infra-config/blob/main/templates/postmortem.md) · code · 1630 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

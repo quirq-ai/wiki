@@ -18,4 +18,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | (repository root) | 4 | [_root.md](_root.md) |
 | `launchpad` | 1 | [launchpad.md](launchpad.md) |
 
-_Generated 2026-12-02 00:33 UTC._
+_Generated 2026-12-03 05:45 UTC._

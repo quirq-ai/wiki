@@ -28,4 +28,4 @@ waits until the person has entered it. Functions: `auth_url`, `legacy_view`.
 
 [`services/cowork_agent/adapters/codex/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/signin.py) · code · 1678 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

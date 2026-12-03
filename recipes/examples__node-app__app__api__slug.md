@@ -14,4 +14,4 @@ slugify(title) }); } Notable exports: `GET`.
 
 [`examples/node-app/app/api/slug/route.ts`](https://github.com/quirq-ai/recipes/blob/main/examples/node-app/app/api/slug/route.ts) · code · 208 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

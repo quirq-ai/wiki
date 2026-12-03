@@ -14,4 +14,4 @@ scripts/install_shared_deps.sh — install shared system deps once at boot. Sheb
 
 [`scripts/install_shared_deps.sh`](https://github.com/quirq-ai/xo-cowork-api/blob/main/scripts/install_shared_deps.sh) · code · 5920 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

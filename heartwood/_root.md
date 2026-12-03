@@ -78,4 +78,4 @@ entry.
 
 [`vite.config.js`](https://github.com/quirq-ai/heartwood/blob/main/vite.config.js) · code · 449 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

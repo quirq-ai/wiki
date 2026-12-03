@@ -36,4 +36,4 @@ Markdown document `review.md`. Review staged changes before committing.
 
 [`templates/default/.claude/commands/review.md`](https://github.com/quirq-ai/argus-code/blob/main/templates/default/.claude/commands/review.md) · code · 423 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

@@ -15,4 +15,4 @@ stands for stores already on people's disks.
 
 [`tests/fixtures/storm_store_v1.sql`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/storm_store_v1.sql) · code · 30937 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

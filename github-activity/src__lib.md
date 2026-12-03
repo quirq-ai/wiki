@@ -14,4 +14,4 @@ exports: `getDashboard`, `getRepoDetail`, `OWNERS`, `WEEKS`, `CiState`, `Repo`, 
 
 [`src/lib/github.ts`](https://github.com/quirq-ai/github-activity/blob/main/src/lib/github.ts) · code · 17393 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

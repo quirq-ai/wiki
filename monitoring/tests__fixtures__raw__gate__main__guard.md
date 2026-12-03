@@ -15,4 +15,4 @@ surface), so it needs suraj. Sections: `terms`, `[allow`.
 
 [`tests/fixtures/raw/gate/main/guard/terms.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gate/main/guard/terms.toml) · code · 4846 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._

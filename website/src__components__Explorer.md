@@ -23,4 +23,4 @@ import ScrollArea from 'components/RadixUI/ScrollArea' import { useWindow } from
 
 [`src/components/Explorer/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/Explorer/index.tsx) · code · 2288 bytes
 
-_Generated 2026-12-02 00:33 UTC from `main`._
+_Generated 2026-12-03 05:45 UTC from `main`._
