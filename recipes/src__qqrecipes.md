@@ -74,4 +74,4 @@ Classes: `Probe`, `Deployment`, `_SameHostRedirects`. Functions: `free_port`, `g
 
 [`src/qqrecipes/service.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/service.py) · code · 9195 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

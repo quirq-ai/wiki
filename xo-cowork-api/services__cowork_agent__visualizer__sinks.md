@@ -50,4 +50,4 @@ FastAPI.
 
 [`services/cowork_agent/visualizer/sinks/todos.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/services/cowork_agent/visualizer/sinks/todos.py) · code · 5189 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

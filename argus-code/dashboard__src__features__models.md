@@ -12,4 +12,4 @@ type ShareView = 'lines' | 'columns' | 'table' Notable exports: `ModelsPage`.
 
 [`dashboard/src/features/models/ModelsPage.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/models/ModelsPage.tsx) · code · 4933 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

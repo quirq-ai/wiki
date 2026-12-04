@@ -14,4 +14,4 @@ data consumed by the surrounding app or tooling.
 
 [`src/qqsync/schema/quirq-repo-1.schema.json`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/schema/quirq-repo-1.schema.json) · code · 6937 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

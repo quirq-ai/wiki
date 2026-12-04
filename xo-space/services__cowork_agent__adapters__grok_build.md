@@ -58,4 +58,4 @@ Python module `visualizer_source.py`. Classes: `Source`.
 
 [`services/cowork_agent/adapters/grok_build/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/visualizer_source.py) · code · 240 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

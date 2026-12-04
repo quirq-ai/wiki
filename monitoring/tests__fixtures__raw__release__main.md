@@ -14,4 +14,4 @@ config`, `gate`.
 
 [`tests/fixtures/raw/release/main/pins.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/release/main/pins.toml) · code · 438 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

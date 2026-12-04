@@ -12,4 +12,4 @@ The project README (“_claude”). euler.
 
 [`Chat/quirq-ai-wiki/claude/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/claude/README.md) · code · 416 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

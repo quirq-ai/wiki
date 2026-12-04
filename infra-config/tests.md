@@ -14,4 +14,4 @@ The seed config passes, and known-bad changes fail. Runnable as a script via `if
 
 [`tests/test_qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tests/test_qqcfg.py) · code · 63611 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

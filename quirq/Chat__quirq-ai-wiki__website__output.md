@@ -12,4 +12,4 @@ Markdown page “website”. quirq home base, the public site at quirq.dev.
 
 [`Chat/quirq-ai-wiki/website/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/website/output/one-pager.md) · code · 1956 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

@@ -14,4 +14,4 @@ consumed by the surrounding app or tooling.
 
 [`plugin/.claude-plugin/plugin.json`](https://github.com/quirq-ai/xo-space/blob/main/plugin/.claude-plugin/plugin.json) · code · 518 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

@@ -8,7 +8,7 @@ Self-hosted booking for people and agents. Month and week calendars, a schedulin
 - [Activity history](../_activity/repos/book.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-02T21:54:35Z`
+- Last push: `2026-12-03T10:24:10Z`
 - Snapshot SHA: `3eee1d3c27d4`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -27,4 +27,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `test` | 3 | [test.md](test.md) |
 | `tools` | 2 | [tools.md](tools.md) |
 
-_Generated 2026-12-03 05:45 UTC._
+_Generated 2026-12-04 06:27 UTC._

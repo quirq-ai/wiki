@@ -13,4 +13,4 @@ additionalModelCostsCache · XO Research.
 
 [`claude/output/app/claude-json-explorer/site/additionalModelCostsCache/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/additionalModelCostsCache/index.html) · code · 16040 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

@@ -21,4 +21,4 @@ Runnable as a script via `if __name__ == '__main__'`. Functions: `git`, `digest`
 
 [`tools/rollback_drill.py`](https://github.com/quirq-ai/release/blob/main/tools/rollback_drill.py) · code · 4994 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

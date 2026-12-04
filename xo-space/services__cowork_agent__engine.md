@@ -50,4 +50,4 @@ Usage of every runtime on this machine, for `/api/usage` and the daily sync. Cla
 
 [`services/cowork_agent/engine/usage_loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/usage_loader.py) · code · 15421 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

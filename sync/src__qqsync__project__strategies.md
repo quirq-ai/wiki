@@ -19,4 +19,4 @@ ff-only: fast-forward HEAD to origin/, or refuse and say why. Functions: `apply`
 
 [`src/qqsync/project/strategies/ff_only.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/project/strategies/ff_only.py) · code · 3144 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

@@ -12,4 +12,4 @@ Markdown page “agent-skills”. Agent skills, starting with explainer-film.
 
 [`Chat/quirq-ai-wiki/agent-skills/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/agent-skills/output/one-pager.md) · code · 1814 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

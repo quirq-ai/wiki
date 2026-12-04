@@ -13,4 +13,4 @@ Per-user activity (save, pin, hide, read, notes). Local only. Notable exports: `
 
 [`app/api/activity/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/api/activity/route.ts) · code · 3112 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

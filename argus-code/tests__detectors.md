@@ -50,4 +50,4 @@ tool_error_rate_spike detector tests.
 
 [`tests/detectors/test_tool_error_rate_spike.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/detectors/test_tool_error_rate_spike.py) · code · 5433 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

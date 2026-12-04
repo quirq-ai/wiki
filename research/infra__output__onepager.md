@@ -19,4 +19,4 @@ a couple of minutes.
 
 [`infra/output/onepager/README.md`](https://github.com/quirq-ai/research/blob/main/infra/output/onepager/README.md) · code · 361 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._

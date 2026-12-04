@@ -123,4 +123,4 @@ Watchdog live-tail. Slow-ish because we wait for the debouncer to fire. Function
 
 [`tests/collector/test_watcher.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/collector/test_watcher.py) · code · 2078 bytes
 
-_Generated 2026-12-03 05:45 UTC from `main`._
+_Generated 2026-12-04 06:27 UTC from `main`._
