@@ -4,13 +4,14 @@
 
 **Status:** Collected
 
-**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-12-04T14:53:55Z
+**Requested from:** 2026-10-01T18:05:58Z · **Last success:** 2026-12-05T15:40:03Z
 
-**Stored records:** 19,385
+**Stored records:** 19,719
 
 | Date (UTC) | Records | Kinds |
 | --- | ---: | --- |
-| [2026-12-04](../2026/12/04/README.md) | 195 | workflow: 195 |
+| [2026-12-05](../2026/12/05/README.md) | 210 | workflow: 210 |
+| [2026-12-04](../2026/12/04/README.md) | 319 | commit: 2, workflow: 317 |
 | [2026-12-03](../2026/12/03/README.md) | 320 | workflow: 320 |
 | [2026-12-02](../2026/12/02/README.md) | 321 | commit: 1, workflow: 320 |
 | [2026-12-01](../2026/12/01/README.md) | 320 | workflow: 320 |
