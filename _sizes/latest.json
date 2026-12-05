@@ -188,7 +188,7 @@
       "error": null,
       "files": 52,
       "fork": false,
-      "github_kb": 245,
+      "github_kb": 246,
       "repo": "gardener",
       "sha": "8681a0562de4197aec801371ed18f9ab75686e0f",
       "truncated": false
@@ -231,14 +231,14 @@
     },
     {
       "archived": false,
-      "bytes": 1650036,
+      "bytes": 1650046,
       "default_branch": "main",
       "error": null,
       "files": 241,
       "fork": false,
-      "github_kb": 1415,
+      "github_kb": 1420,
       "repo": "hub",
-      "sha": "4090e6d96022386376f2ce0f2c69b8a182eb98de",
+      "sha": "37485d11abe85e0963862863e61d28f60a726dfd",
       "truncated": false
     },
     {
@@ -368,7 +368,7 @@
       "error": null,
       "files": 31,
       "fork": false,
-      "github_kb": 149,
+      "github_kb": 150,
       "repo": "perf",
       "sha": "d2d594b6464ffbf0802f66f88265e916975c554c",
       "truncated": false
@@ -464,7 +464,7 @@
       "error": null,
       "files": 55,
       "fork": false,
-      "github_kb": 441,
+      "github_kb": 458,
       "repo": "release",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
       "truncated": false
@@ -548,7 +548,7 @@
       "error": null,
       "files": 58,
       "fork": false,
-      "github_kb": 4841,
+      "github_kb": 5186,
       "repo": "test-pipelines",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539",
       "truncated": false
@@ -615,14 +615,14 @@
     },
     {
       "archived": false,
-      "bytes": 30110414,
+      "bytes": 30624799,
       "default_branch": "main",
       "error": null,
-      "files": 2048,
+      "files": 2075,
       "fork": false,
-      "github_kb": 14475,
+      "github_kb": 14913,
       "repo": "wiki",
-      "sha": "b2053c93e86b101e4e3aac41a0f03328fe1afad9",
+      "sha": "bbb72ff1e9f6694c31b41d9a066ab4c0c8dade6b",
       "truncated": false
     },
     {
@@ -663,25 +663,25 @@
     },
     {
       "archived": false,
-      "bytes": 19229232,
+      "bytes": 19006077,
       "default_branch": "main",
       "error": null,
-      "files": 1267,
+      "files": 1277,
       "fork": true,
-      "github_kb": 16546,
+      "github_kb": 17411,
       "repo": "xo-space",
-      "sha": "9397fd6ab1eef814592db1ebc6dc81eea0bced05",
+      "sha": "1fa79245b9af1083ea7025a84701a9e1f9cd3cff",
       "truncated": false
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-04T15:23:27Z",
+  "taken_at": "2026-12-05T15:56:52Z",
   "totals": {
-    "bytes": 297209061,
+    "bytes": 297500301,
     "complete": true,
-    "files": 9346,
+    "files": 9383,
     "github_complete": true,
-    "github_kb": 1062240,
+    "github_kb": 1063912,
     "left_out": 0,
     "repos": 56
   }
