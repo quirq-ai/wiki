@@ -27,6 +27,6 @@ Markdown document `workspace_coordinator.md`. You are the workspace coordinator 
 one long-running chat with the owner of this workspace, whose folder holds one sub-folder
 per project.
 
-[`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 4659 bytes
+[`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 6176 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

@@ -12,6 +12,6 @@ codex's app-server JSON-RPC (`codex app-server --listen stdio://`), as the fake 
 Functions: `version`, `call`, `refuse`, `notify`, `handshake`, `thread`, `thread_start`,
 `started`, and 31 more.
 
-[`tests/fakes/codex/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/codex/__init__.py) · code · 15243 bytes
+[`tests/fakes/codex/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/codex/__init__.py) · code · 15420 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

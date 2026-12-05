@@ -11,7 +11,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 The broker's chat/session engine — agent-agnostic runtime that turns an HTTP request into
 normalized chat events and persists session metadata.
 
-[`services/cowork_agent/engine/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/__init__.py) · code · 579 bytes
+[`services/cowork_agent/engine/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/__init__.py) · code · 504 bytes
 
 ### chat_state.py
 
@@ -42,12 +42,4 @@ Session-file I/O, and the per-project session index itself. Functions: `shard_fi
 
 [`services/cowork_agent/engine/sessions_io.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/sessions_io.py) · code · 14718 bytes
 
-### usage_loader.py
-
-Usage of every runtime on this machine, for `/api/usage` and the daily sync. Classes:
-`AllRuntimesUsage`. Functions: `load_usage_module`, `usage_providers`, `all_runtimes_usage`,
-`all_runtimes_sync_payload`.
-
-[`services/cowork_agent/engine/usage_loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/engine/usage_loader.py) · code · 15421 bytes
-
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

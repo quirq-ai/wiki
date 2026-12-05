@@ -71,7 +71,7 @@ The tools agents speak, route and read with (design ch 12 §3–§5, §5.9; the 
 and workspace.py`). Functions: `answered`, `round_view`, `post_message`, `reply`,
 `update_status`, `react`, `no_reply_needed`, `no_such_project`, and 18 more.
 
-[`services/cowork_agent/storm/comms/talk.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/talk.py) · code · 55016 bytes
+[`services/cowork_agent/storm/comms/talk.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/talk.py) · code · 57844 bytes
 
 ### timers.py
 
@@ -86,7 +86,7 @@ The `xo_comms` tools: each one's schema and kind, and which roles have it (desig
 §3–§5, §0.54). Functions: `kind`, `unknown_tool`, `terminal_tools`, `tools_for`,
 `endpoint_url`, `server_for`.
 
-[`services/cowork_agent/storm/comms/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/tools.py) · code · 38614 bytes
+[`services/cowork_agent/storm/comms/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/tools.py) · code · 39063 bytes
 
 ### work.py
 
@@ -95,6 +95,6 @@ chat memory, the project's todos, sharing files, the records of its work and rea
 state. Functions: `read_memory`, `update_memory`, `add_todo`, `update_todo`, `list_todos`,
 `share_files`, `report`, `submit_result`, and 3 more.
 
-[`services/cowork_agent/storm/comms/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/work.py) · code · 27595 bytes
+[`services/cowork_agent/storm/comms/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/work.py) · code · 29363 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

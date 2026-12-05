@@ -50,10 +50,10 @@ Connect install events (`installing, install_log, done or error`). Functions: `r
 ### registry.py
 
 Every runtime with a lifecycle: an adapter with a `lifecycle` capability (its `SPEC) and the
-lifecycle` block of its manifest. Classes: `Runtime`. Functions: `version_of`, `runtimes`,
-`get`.
+lifecycle` block of its manifest. Classes: `Runtime`. Functions: `version_of`,
+`cli_installed`, `runtimes`, `get`.
 
-[`services/runtime_lifecycle/registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/registry.py) · code · 2404 bytes
+[`services/runtime_lifecycle/registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/registry.py) · code · 2802 bytes
 
 ### signin.py
 
@@ -78,4 +78,4 @@ The sign-in's events as the engine's own frames (`standard`), and the pieces a r
 
 [`services/runtime_lifecycle/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/views.py) · code · 1619 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

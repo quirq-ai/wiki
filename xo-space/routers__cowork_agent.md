@@ -149,11 +149,13 @@ more. Functions: `list_sessions`, `search_sessions`, `get_session`, `get_message
 
 ### skills.py
 
-Skill install catalog endpoints. Defines the `router` application object. HTTP routes: `GET
-/api/skills/catalog`, `POST /api/skills/install`. Classes: `InstallRequest`. Functions:
-`list_catalog`, `install_skill`.
+Skill endpoints: what a project's agents load, and installing skills. Defines the `router`
+application object. HTTP routes: `GET /api/xo-projects/{project_id}/skills`, `GET
+/api/skills/catalog`, `POST /api/skills/sources/preview`, `POST /api/skills/install`.
+Classes: `InstallRequest`, `PreviewRequest`. Functions: `project_skills`, `list_catalog`,
+`preview_source`, `install_skill`.
 
-[`routers/cowork_agent/skills.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/skills.py) · code · 1826 bytes
+[`routers/cowork_agent/skills.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/skills.py) · code · 4913 bytes
 
 ### terminal.py
 
@@ -167,11 +169,11 @@ and 2 more. Classes: `CreateTerminal`, `RenameTerminal`.
 
 ### usage.py
 
-Usage for the Space (`/api/usage/*`) and each runtime by name; the legacy alias binds these
-handlers. Defines the `router` application object. Functions: `usage_dashboard`,
-`usage_analytics`, `usage_summary`, `usage_summary_card`, `usage_sessions`, `usage_session`.
+Usage for the Space (`/api/usage/*`) and each runtime by name. Defines the `router`
+application object. Functions: `usage_dashboard`, `usage_analytics`, `usage_summary`,
+`usage_summary_card`, `usage_sessions`, `usage_session`.
 
-[`routers/cowork_agent/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/usage.py) · code · 5859 bytes
+[`routers/cowork_agent/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/usage.py) · code · 5239 bytes
 
 ### workspace_memory.py
 
@@ -192,4 +194,4 @@ xo-projects backup/restore router. Defines the `router` application object. HTTP
 
 [`routers/cowork_agent/xo_projects_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/xo_projects_sync.py) · code · 13060 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

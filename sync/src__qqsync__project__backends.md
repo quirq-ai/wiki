@@ -19,4 +19,4 @@ Classes: `Response`. Functions: `api`, `members`, `invite`, `revoke`.
 
 [`src/qqsync/project/backends/github.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/project/backends/github.py) · code · 7986 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

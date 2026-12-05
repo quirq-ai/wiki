@@ -22,7 +22,7 @@ Python module `guard.py`. Classes: `ToolGuard`.
 
 Python module `history.py`. Classes: `ActivitySource`. Functions: `read_page`.
 
-[`services/cowork_agent/acp/history.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/history.py) · code · 4739 bytes
+[`services/cowork_agent/acp/history.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/history.py) · code · 4698 bytes
 
 ### hook.py
 
@@ -35,20 +35,20 @@ Python module `hook.py`. Runnable as a script via `if __name__ == '__main__'`. F
 
 Python module `observations.py`. Classes: `Observations`.
 
-[`services/cowork_agent/acp/observations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/observations.py) · code · 4241 bytes
+[`services/cowork_agent/acp/observations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/observations.py) · code · 4099 bytes
 
 ### runtime.py
 
 Python module `runtime.py`. Classes: `AcpRuntime`. Functions: `_answered`.
 
-[`services/cowork_agent/acp/runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/runtime.py) · code · 14928 bytes
+[`services/cowork_agent/acp/runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/runtime.py) · code · 14604 bytes
 
 ### session.py
 
 Python module `session.py`. Classes: `_Plain`, `AcpSession`. Functions: `usage_of`,
 `mcp_servers`.
 
-[`services/cowork_agent/acp/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/session.py) · code · 23058 bytes
+[`services/cowork_agent/acp/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/session.py) · code · 24673 bytes
 
 ### transport.py
 
@@ -56,4 +56,4 @@ Python module `transport.py`. Classes: `AcpResponseError`, `AcpConnection`.
 
 [`services/cowork_agent/acp/transport.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/transport.py) · code · 4939 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

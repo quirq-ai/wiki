@@ -33,4 +33,4 @@ Providers status API router. Defines the `router` application object. HTTP route
 
 [`routers/status/providers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/providers.py) · code · 3326 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

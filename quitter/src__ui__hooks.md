@@ -16,4 +16,4 @@ engine.getSnapshot, engine.getSnapshot); return { engine, snapshot }; } Notable 
 
 [`src/ui/hooks/useQuitterEngine.ts`](https://github.com/quirq-ai/quitter/blob/main/src/ui/hooks/useQuitterEngine.ts) · code · 503 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

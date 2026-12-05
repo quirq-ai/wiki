@@ -50,7 +50,7 @@ FastAPI.
 Codex models-status view (Twin A — CLI exit-code probe). Functions: `build_status_view`,
 `get_models_status`.
 
-[`services/cowork_agent/adapters/codex/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/models_status.py) · code · 3181 bytes
+[`services/cowork_agent/adapters/codex/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/models_status.py) · code · 3148 bytes
 
 ### oneshot_prompt.py
 
@@ -86,21 +86,14 @@ the ChatGPT app can drive this machine. Classes: `RemoteControlError`. Functions
 `parse_json_object`, `collapse_cli_error`, `resolve_binary`, `status`, `start`, `pair`,
 `pairing_status`, `stop`.
 
-[`services/cowork_agent/adapters/codex/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/remote_control.py) · code · 30550 bytes
+[`services/cowork_agent/adapters/codex/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/remote_control.py) · code · 29842 bytes
 
 ### session_prompts.py
 
 Per-turn user prompts for one Codex session (Space detail view). Functions:
 `collect_session_prompts`.
 
-[`services/cowork_agent/adapters/codex/session_prompts.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/session_prompts.py) · code · 4509 bytes
-
-### session_telemetry.py
-
-Read-only Space session telemetry for local Codex sessions. Functions: `runtime_mounts`,
-`collect_session_telemetry`.
-
-[`services/cowork_agent/adapters/codex/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/session_telemetry.py) · code · 31616 bytes
+[`services/cowork_agent/adapters/codex/session_prompts.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/session_prompts.py) · code · 4000 bytes
 
 ### sessions.py
 
@@ -109,13 +102,12 @@ Codex sessions capability. Functions: `resolve_native_file`, `enrich_project_ses
 
 [`services/cowork_agent/adapters/codex/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/sessions.py) · code · 20462 bytes
 
-### usage.py
+### skill_roots.py
 
-Codex CLI usage — discovery + parser + dashboard aggregator. Classes: `_User`, `_Call`.
-Functions: `get_session_files`, `parse_file`, `aggregate_for_dashboard`, `dashboard`,
-`build_summary`, `analytics`, `summary`, `summary_card`, and 3 more.
+codex's `skill_roots` capability: the folders codex loads skills from, `/SKILL.md in each
+(contract: claude_code/skill_roots.py`). Functions: `roots`.
 
-[`services/cowork_agent/adapters/codex/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/usage.py) · code · 19940 bytes
+[`services/cowork_agent/adapters/codex/skill_roots.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/skill_roots.py) · code · 873 bytes
 
 ### visualizer_source.py
 
@@ -123,6 +115,6 @@ Codex (OpenAI Codex CLI) visualizer source — tails the date-nested rollout fil
 `~/.codex/sessions/YYYY/MM/DD/rollout--.jsonl` and emits normalised activity events.
 Classes: `Source`. Functions: `_uuid_from_rollout`.
 
-[`services/cowork_agent/adapters/codex/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/visualizer_source.py) · code · 17436 bytes
+[`services/cowork_agent/adapters/codex/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/visualizer_source.py) · code · 17267 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

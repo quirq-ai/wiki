@@ -33,4 +33,4 @@ Date('2026-12-01T12:00:00Z')), -300); assert.equal(zon Automated test file.
 
 [`test/slots.test.js`](https://github.com/quirq-ai/book/blob/main/test/slots.test.js) · code · 2689 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

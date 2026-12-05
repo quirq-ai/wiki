@@ -12,4 +12,4 @@ Python module `qqcfg.py`.
 
 [`tests/fixtures/quirq/infra-config/tools/qqcfg.py`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/quirq/infra-config/tools/qqcfg.py) · code · 78 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

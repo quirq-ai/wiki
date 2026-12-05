@@ -118,18 +118,10 @@ Tee OpenClaw exchanges into the per-project session index. Functions: `tee_excha
 
 [`services/cowork_agent/adapters/openclaw/transcript.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/transcript.py) · code · 3257 bytes
 
-### usage.py
-
-OpenClaw usage — discovery + parser + dashboard aggregator. Functions: `get_session_files`,
-`parse_file`, `aggregate_for_dashboard`, `dashboard`, `build_summary`, `analytics`,
-`summary`, `summary_card`, and 3 more.
-
-[`services/cowork_agent/adapters/openclaw/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/usage.py) · code · 20193 bytes
-
 ### visualizer_source.py
 
 OpenClaw visualizer source — tails `~/.openclaw/agents//sessions/.jsonl`. Classes: `Source`.
 
-[`services/cowork_agent/adapters/openclaw/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/visualizer_source.py) · code · 10272 bytes
+[`services/cowork_agent/adapters/openclaw/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/visualizer_source.py) · code · 12431 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

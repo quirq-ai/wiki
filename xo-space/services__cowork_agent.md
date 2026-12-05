@@ -55,7 +55,7 @@ OpenTelemetry GenAI Semantic Conventions & OTLP Exporter implementation. Functio
 `build_otel_genai_spans`, `format_otlp_resource_spans`, `export_otlp_traces`,
 `async_export_otlp_traces`. Built with FastAPI.
 
-[`services/cowork_agent/opentelemetry_exporter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/opentelemetry_exporter.py) · code · 12718 bytes
+[`services/cowork_agent/opentelemetry_exporter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/opentelemetry_exporter.py) · code · 12722 bytes
 
 ### project_layout.py
 
@@ -63,7 +63,7 @@ Canonical project layout for //. Functions: `xo_projects_root`, `workspace_xo_di
 `workspace_runtime_dir`, `workspace_sessions_dir`, `workspace_timeline_path`,
 `xo_runtime_root`, `runtime_dir`, `runtime_sessions_dir`, and 29 more.
 
-[`services/cowork_agent/project_layout.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/project_layout.py) · code · 32530 bytes
+[`services/cowork_agent/project_layout.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/project_layout.py) · code · 32514 bytes
 
 ### providers_status_lib.py
 
@@ -77,7 +77,7 @@ Shared building blocks for /providers/status. Functions: `parse_env_file`,
 
 Read-only, privacy-aware catalog of machine-local Quirq state. Functions: `quirq_catalog`.
 
-[`services/cowork_agent/quirq_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/quirq_catalog.py) · code · 29207 bytes
+[`services/cowork_agent/quirq_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/quirq_catalog.py) · code · 28749 bytes
 
 ### runtime_config.py
 
@@ -85,7 +85,7 @@ Validated machine-local runtime configuration and diagnostics. Functions: `resta
 `native_restart_pid`, `runtime_config_file`, `root_config_file`, `effective_settings`,
 `saved_settings`, `configured_settings`, `secrets_restart_required`, and 11 more.
 
-[`services/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/runtime_config.py) · code · 26664 bytes
+[`services/cowork_agent/runtime_config.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/runtime_config.py) · code · 26694 bytes
 
 ### scopes.py
 
@@ -93,7 +93,7 @@ Centralised scope→handle resolution for the BFF layer. Classes: `ScopeNotFound
 `SecretsScope`, `_XoReader`, `VisualizerScope`, `WorkspaceVisualizerScope`,
 `WorkitemRollup`. Functions: `resolve_scope`.
 
-[`services/cowork_agent/scopes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/scopes.py) · code · 23670 bytes
+[`services/cowork_agent/scopes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/scopes.py) · code · 22520 bytes
 
 ### self_update.py
 
@@ -111,16 +111,33 @@ A session as a flat chat transcript: title plus role/content bubbles. Classes:
 
 ### skill_catalog.py
 
-On-demand skill install catalog. Classes: `UnknownSkillError`, `InstallInProgressError`.
-Functions: `load_catalog`, `install`, `install_startup_skills`.
+On-demand skill install catalog. Classes: `UnknownSkillError`, `InstallInProgressError`,
+`ScopeUnsupportedError`. Functions: `load_catalog`, `install`, `install_startup_skills`.
 
-[`services/cowork_agent/skill_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_catalog.py) · code · 13836 bytes
+[`services/cowork_agent/skill_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_catalog.py) · code · 17070 bytes
 
 ### skill_installer.py
 
-Bundled-skill installer. Functions: `install_xo_skills`, `link_global_skill`.
+Bundled-skill installer. Classes: `SkillCopyRefused`. Functions: `install_xo_skills`,
+`link_global_skill`, `inside`, `canonical_dir`, `link_project_skill`, `check_copyable`,
+`copy_skill`.
 
-[`services/cowork_agent/skill_installer.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_installer.py) · code · 6367 bytes
+[`services/cowork_agent/skill_installer.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_installer.py) · code · 12975 bytes
+
+### skill_inventory.py
+
+The skills a project's agents load, read where each runtime loads them (`GET /api/xo-
+projects/{project_id}/skills`). Classes: `Runtime`. Functions: `runtimes`, `problem`,
+`read_skill`, `scan_root`, `shown`, `sources_file`, `load_sources`, `listing`.
+
+[`services/cowork_agent/skill_inventory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_inventory.py) · code · 8697 bytes
+
+### skill_sources.py
+
+Skills installed from a GitHub repo: preview, then install. Classes: `SkillSourceRefused`.
+Functions: `parse_repo`, `previews_dir`, `find_skills`, `preview`, `install`.
+
+[`services/cowork_agent/skill_sources.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_sources.py) · code · 14560 bytes
 
 ### xo_cowork_state.py
 
@@ -128,4 +145,4 @@ Quirq machine-local UI/installation state. Functions: `get_state`, `update_state
 
 [`services/cowork_agent/xo_cowork_state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/xo_cowork_state.py) · code · 2499 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

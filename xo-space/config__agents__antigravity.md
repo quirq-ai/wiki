@@ -22,6 +22,13 @@ surrounding app or tooling.
 
 [`config/agents/antigravity/manifest.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/manifest.json) · code · 1636 bytes
 
+### model_pricing.json
+
+JSON document `model_pricing.json` whose top-level keys are `version`, `rates_date`,
+`units`, `sources`, `models`. Structured data consumed by the surrounding app or tooling.
+
+[`config/agents/antigravity/model_pricing.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/model_pricing.json) · code · 5753 bytes
+
 ### settings.json
 
 JSON document `settings.json` whose top-level keys are `cli_path_env`, `timeout`,
@@ -38,4 +45,4 @@ Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log
 
 [`config/agents/antigravity/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/setup.sh) · code · 11353 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

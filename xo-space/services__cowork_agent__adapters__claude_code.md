@@ -53,14 +53,14 @@ FastAPI.
 Claude Code models-status view. Functions: `build_status_view`, `fetch_raw_status`,
 `get_models_status`.
 
-[`services/cowork_agent/adapters/claude_code/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/models_status.py) · code · 3600 bytes
+[`services/cowork_agent/adapters/claude_code/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/models_status.py) · code · 3569 bytes
 
 ### oneshot_prompt.py
 
 Capability `oneshot_prompt`: one tool-free claude completion (storm ch 01 §4.7, ch 10 §8).
 Classes: `ClaudeOneshot`. Functions: `build_argv`, `oneshot`.
 
-[`services/cowork_agent/adapters/claude_code/oneshot_prompt.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/oneshot_prompt.py) · code · 5244 bytes
+[`services/cowork_agent/adapters/claude_code/oneshot_prompt.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/oneshot_prompt.py) · code · 5129 bytes
 
 ### persona_import.py
 
@@ -80,21 +80,14 @@ Claude-code providers-status adapter. Functions: `get_providers_status`.
 claude_code Remote Control lifecycle. Functions: `native_login_present`,
 `ensure_gates_seeded`, `status`, `start`, `stop`. Built with FastAPI.
 
-[`services/cowork_agent/adapters/claude_code/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/remote_control.py) · code · 13280 bytes
+[`services/cowork_agent/adapters/claude_code/remote_control.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/remote_control.py) · code · 13258 bytes
 
 ### session_prompts.py
 
 Per-turn user prompts for one Claude Code session (Space detail view). Functions:
 `collect_session_prompts`.
 
-[`services/cowork_agent/adapters/claude_code/session_prompts.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/session_prompts.py) · code · 6988 bytes
-
-### session_telemetry.py
-
-Read-only Space session telemetry for the Claude Code runtime. Functions:
-`collect_session_telemetry`, `start_daemon`, `stop_daemon`.
-
-[`services/cowork_agent/adapters/claude_code/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/session_telemetry.py) · code · 4624 bytes
+[`services/cowork_agent/adapters/claude_code/session_prompts.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/session_prompts.py) · code · 6960 bytes
 
 ### sessions.py
 
@@ -103,6 +96,13 @@ Claude Code sessions capability. Functions: `enrich_project_session`, `resolve_n
 
 [`services/cowork_agent/adapters/claude_code/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/sessions.py) · code · 5392 bytes
 
+### skill_roots.py
+
+claude_code's `skill_roots` capability: the folders Claude Code loads skills from,
+`/SKILL.md` in each. Functions: `roots`.
+
+[`services/cowork_agent/adapters/claude_code/skill_roots.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/skill_roots.py) · code · 766 bytes
+
 ### turn_usage.py
 
 Capability `turn_usage`: at boot, recount a turn's tokens from its raw log when the server
@@ -110,20 +110,12 @@ died mid-turn. Functions: `usage_of`.
 
 [`services/cowork_agent/adapters/claude_code/turn_usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/turn_usage.py) · code · 1859 bytes
 
-### usage.py
-
-Claude Code usage — discovery + parser + dashboard aggregator. Functions:
-`get_session_files`, `parse_file`, `aggregate_for_dashboard`, `dashboard`, `build_summary`,
-`analytics`, `summary`, `summary_card`, and 3 more.
-
-[`services/cowork_agent/adapters/claude_code/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/usage.py) · code · 16351 bytes
-
 ### visualizer_source.py
 
 Claude Code visualizer source — tails `~/.claude/projects/*.jsonl` and reads
 `~/.claude/sessions/.json` for live presence. Classes: `Source`. Functions:
 `_is_duplicate_turn_event`, `_pid_alive`.
 
-[`services/cowork_agent/adapters/claude_code/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/visualizer_source.py) · code · 21522 bytes
+[`services/cowork_agent/adapters/claude_code/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/visualizer_source.py) · code · 21391 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

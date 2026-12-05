@@ -12,4 +12,4 @@ The project README (“test-pipelines”). euler.
 
 [`Chat/quirq-ai-wiki/test-pipelines/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/test-pipelines/README.md) · code · 313 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

@@ -12,7 +12,7 @@ Routes of the coworker add-ons (`services/coworker`): views that exist only for 
 coworker UI, under `/api/coworker/`, kept apart from Space's core routes so the core stays
 small.
 
-[`routers/cowork_agent/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/__init__.py) · code · 581 bytes
+[`routers/cowork_agent/coworker/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/__init__.py) · code · 643 bytes
 
 ### finder.py
 
@@ -33,6 +33,16 @@ projects/{project_id}/github/pulls/{number}`.
 
 [`routers/cowork_agent/coworker/github.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/github.py) · code · 2078 bytes
 
+### updates.py
+
+Settings > Updates (`services/coworker/updates`): check the installed xo-space and xo-
+coworker against a branch, update both, and follow the update. Defines the `router`
+application object. HTTP routes: `GET /api/coworker/updates/status`, `POST
+/api/coworker/updates/apply`, `GET /api/coworker/updates/runs/latest`. Classes: `ApplyBody`.
+Functions: `update_status`, `update_apply`, `update_latest_run`.
+
+[`routers/cowork_agent/coworker/updates.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/updates.py) · code · 2707 bytes
+
 ### versions.py
 
 GET /api/coworker/xo-projects/{project_id}/version: one project file's bytes at a commit
@@ -41,4 +51,4 @@ GET /api/coworker/xo-projects/{project_id}/version: one project file's bytes at 
 
 [`routers/cowork_agent/coworker/versions.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/versions.py) · code · 4873 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

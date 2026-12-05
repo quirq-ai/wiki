@@ -86,14 +86,6 @@ consumed by the surrounding app or tooling.
 
 [`services/cowork_agent/visualizer/schema/space.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/space.schema.json) · code · 4440 bytes
 
-### stats.schema.json
-
-JSON document `stats.schema.json` whose top-level keys are `$schema`, `$id`, `title`,
-`description`, `type`, `additionalProperties`, `required`, `properties`, `definitions`.
-Structured data consumed by the surrounding app or tooling.
-
-[`services/cowork_agent/visualizer/schema/stats.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/stats.schema.json) · code · 10215 bytes
-
 ### sync.schema.json
 
 JSON document `sync.schema.json` whose top-level keys are `$schema`, `$id`, `title`,
@@ -126,4 +118,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`services/cowork_agent/visualizer/schema/workitems.schema.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/schema/workitems.schema.json) · code · 10095 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

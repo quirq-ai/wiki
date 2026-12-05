@@ -39,7 +39,7 @@ Whether each runtime is usable now: one view the routes, the chats and the runti
 read (mixed-runtime plan, step 3). Classes: `Health`. Functions: `check`, `described`,
 `known`, `check_all`, `slow`, `slow_error`.
 
-[`services/cowork_agent/storm/health.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/health.py) · code · 8081 bytes
+[`services/cowork_agent/storm/health.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/health.py) · code · 9097 bytes
 
 ### made.py
 
@@ -80,7 +80,7 @@ Plain chat on storm: what `POST /api/chat/prompt, /api/chat/abort` and `GET
 `_AdoptedMeanwhile`. Functions: `running`, `route`, `prompt`, `abort`, `active`, `find`,
 `request_digest`.
 
-[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 27854 bytes
+[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 28221 bytes
 
 ### redact.py
 
@@ -105,4 +105,4 @@ W6). Classes: `TimerLoop`. Functions: `_release`, `_processes`.
 
 [`services/cowork_agent/storm/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/timers.py) · code · 17806 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

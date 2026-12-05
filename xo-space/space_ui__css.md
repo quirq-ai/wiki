@@ -135,7 +135,7 @@ shadcn/ui for Space: hand-ported styles, no React or Tailwind. Leading class sel
 include `ui-btn`, `text-right`, `sr-only`. Defines or consumes CSS custom properties (design
 tokens).
 
-[`space_ui/css/shadcn.css`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/css/shadcn.css) · code · 29092 bytes
+[`space_ui/css/shadcn.css`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/css/shadcn.css) · code · 29026 bytes
 
 ### sharing.css
 
@@ -174,4 +174,4 @@ Wiki — one compact directory, with full guides in xo-docs. Leading class selec
 
 [`space_ui/css/wiki.css`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/css/wiki.css) · code · 4464 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

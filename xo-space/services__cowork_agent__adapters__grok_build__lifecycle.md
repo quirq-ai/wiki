@@ -12,6 +12,6 @@ grok's lifecycle (the `lifecycle` capability): where its CLI is, its login check
 sign-in. Functions: `find_binary`, `authenticated`, `decided`, `login_files`, `own_login`,
 `auth_url`.
 
-[`services/cowork_agent/adapters/grok_build/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/lifecycle/__init__.py) · code · 4600 bytes
+[`services/cowork_agent/adapters/grok_build/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/lifecycle/__init__.py) · code · 4542 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

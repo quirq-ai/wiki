@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Source protocol home.
 
-[`services/cowork_agent/visualizer/sources/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sources/__init__.py) · code · 473 bytes
+[`services/cowork_agent/visualizer/sources/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sources/__init__.py) · code · 449 bytes
 
 ### base.py
 
@@ -19,4 +19,4 @@ Source protocol — what every runtime source must implement. Classes: `Presence
 
 [`services/cowork_agent/visualizer/sources/base.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sources/base.py) · code · 1462 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

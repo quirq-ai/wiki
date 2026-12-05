@@ -32,12 +32,6 @@ Machine-local live-presence snapshot sink, one file per project. Functions: `res
 
 [`services/cowork_agent/visualizer/sinks/sessions_augment.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sinks/sessions_augment.py) · code · 8789 bytes
 
-### stats.py
-
-`stats.json` sink — rolling 7d/30d + by_runtime + by_session. Functions: `apply`.
-
-[`services/cowork_agent/visualizer/sinks/stats.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sinks/stats.py) · code · 12352 bytes
-
 ### timeline.py
 
 `timeline.jsonl` sink — append-only event log with rotation. Functions: `apply`,
@@ -45,4 +39,4 @@ Machine-local live-presence snapshot sink, one file per project. Functions: `res
 
 [`services/cowork_agent/visualizer/sinks/timeline.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sinks/timeline.py) · code · 6935 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

@@ -10,7 +10,24 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 BFF (Backend-for-Frontend) layer.
 
-[`routers/cowork_agent/bff/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/__init__.py) · code · 1542 bytes
+[`routers/cowork_agent/bff/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/__init__.py) · code · 1479 bytes
+
+### _native_usage_views.py
+
+On-demand project and Space presentation for runtimes with native usage views. Functions:
+`date_from_ms`, `rolling_key_for`, `provider_for_model`, `row_total_tokens`,
+`by_day_from_stats`, `tokens_from_stats`, `model_call_counts_from_by_day`,
+`model_usage_entries`, and 13 more.
+
+[`routers/cowork_agent/bff/_native_usage_views.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_native_usage_views.py) · code · 23349 bytes
+
+### _usage_views.py
+
+Project and Space usage from stored telemetry and native adapter observations. Classes:
+`Scope`. Functions: `summary_card`, `analytics`, `sessions`, `summary`, `one_session`,
+`dashboard`.
+
+[`routers/cowork_agent/bff/_usage_views.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_usage_views.py) · code · 10904 bytes
 
 ### _visualizer_models.py
 
@@ -18,15 +35,15 @@ Pydantic response models for the visualizer BFF endpoints. Classes: `_ForbidExtr
 `AnalyticsStats`, `CostAndTokensEntry`, `MessagesEntry`, `PerformanceEntry`,
 `ToolUsageEntry`, `ToolUsage`, `ModelUsageEntry`, and 45 more.
 
-[`routers/cowork_agent/bff/_visualizer_models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_models.py) · code · 21631 bytes
+[`routers/cowork_agent/bff/_visualizer_models.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_models.py) · code · 21584 bytes
 
 ### _visualizer_presenter.py
 
-Shared presentation helpers for the visualizer BFF routers. Functions: `bad_query`,
-`date_from_ms`, `zero_filled_dates`, `rolling_key_for`, `provider_for_model`,
-`row_total_tokens`, `by_day_from_stats`, `tokens_from_stats`, and 10 more.
+Shared presentation helpers for the visualizer BFF routers (project and workspace scope):
+query errors, the UTC day list, and the timeline's event types. Functions: `bad_query`,
+`check_dates`, `zero_filled_dates`, `parse_types_param`.
 
-[`routers/cowork_agent/bff/_visualizer_presenter.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_presenter.py) · code · 13235 bytes
+[`routers/cowork_agent/bff/_visualizer_presenter.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/_visualizer_presenter.py) · code · 2864 bytes
 
 ### connections.py
 
@@ -37,16 +54,6 @@ Polling drawer). Defines the `router` application object. HTTP routes: `GET
 /api/connections/{toolkit}/account`, and 1 more. Classes: `ConfigureBody`.
 
 [`routers/cowork_agent/bff/connections.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/connections.py) · code · 4186 bytes
-
-### deploy.py
-
-Deploying a project to XO Launchpad: the Deploy panel's routes. Defines the `router`
-application object. HTTP routes: `GET /api/deploy/flow`, `GET /api/deploy/sizes`, `GET
-/api/deploy/{project}/check`, `GET /api/deploy/{project}/preflight`, `POST
-/api/deploy/{project}`, `DELETE /api/deploy/{project}`, and 5 more. Classes:
-`DeployRequest`, `LinkRequest`, `AgentRequest`.
-
-[`routers/cowork_agent/bff/deploy.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/deploy.py) · code · 10372 bytes
 
 ### errors.py
 
@@ -130,7 +137,7 @@ and Sec-Fetch-Site. Functions: `check_ui_writer`, `require_ui_writer`.
 Project-scope BFF endpoints over one project's state. Defines the `router` application
 object.
 
-[`routers/cowork_agent/bff/visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/visualizer.py) · code · 72888 bytes
+[`routers/cowork_agent/bff/visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/visualizer.py) · code · 54348 bytes
 
 ### workspace_visualizer.py
 
@@ -140,7 +147,7 @@ routes: `GET /api/xo-projects/usage`, `GET /api/xo-projects/usage/summary/card`,
 projects/usage/summary`, `GET /api/xo-projects/usage/sessions/{session_id}`, and 3 more.
 Classes: `WorkspaceWorkitem`, `SkippedProject`, `WorkspaceWorkitemsResponse`.
 
-[`routers/cowork_agent/bff/workspace_visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/workspace_visualizer.py) · code · 34339 bytes
+[`routers/cowork_agent/bff/workspace_visualizer.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/workspace_visualizer.py) · code · 15449 bytes
 
 ### xo_project_files.py
 
@@ -158,4 +165,4 @@ projects/{project_id}/download`, `GET /api/xo-projects/{project_id}/file-history
 
 [`routers/cowork_agent/bff/xo_projects.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_projects.py) · code · 26016 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

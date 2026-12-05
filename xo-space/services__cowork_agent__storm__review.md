@@ -56,7 +56,7 @@ The review item, one model for every kind; its risk is computed by policy, never
 the agent. Classes: `ItemSpec`. Functions: `fixed_options`, `expiry`, `permission_options`,
 `render_rule`, `suggested`, `risk_groups`, `risk_line`, `view`.
 
-[`services/cowork_agent/storm/review/items.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/items.py) · code · 12506 bytes
+[`services/cowork_agent/storm/review/items.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/items.py) · code · 12577 bytes
 
 ### loops.py
 
@@ -86,7 +86,7 @@ The policy engine: what happens to an action a CLI asked about (design ch 15 §2
 §0.61, §0.62, §0.75, §0.80). Classes: `SessionRef`, `Action`, `Grant`, `PolicyContext`,
 `Verdict`. Functions: `action_sha256`, `request_sha256`, `decide`, `assess`.
 
-[`services/cowork_agent/storm/review/policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/policy.py) · code · 12552 bytes
+[`services/cowork_agent/storm/review/policy.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/policy.py) · code · 12549 bytes
 
 ### queue.py
 
@@ -94,7 +94,7 @@ The review queue: everything only the person can settle (design ch 15 §5–§9;
 ch 11 §10). Classes: `Conversation`, `ReviewQueue`. Functions: `boot`, `shutdown`,
 `current`.
 
-[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 41421 bytes
+[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 41530 bytes
 
 ### rule_store.py
 
@@ -127,4 +127,4 @@ A small shell parser for the policy engine (design ch 15 §2.1; decision §0.61)
 
 [`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92984 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

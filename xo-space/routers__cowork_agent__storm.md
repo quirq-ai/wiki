@@ -27,7 +27,7 @@ Routes for workspace and project chats: messages, threads (with delete and resto
 events and memory, and Try once (`POST /api/chat/try`: one read-only run of a saved agent,
 an unsaved form or an open card). Defines the `router` application object.
 
-[`routers/cowork_agent/storm/chats.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/chats.py) · code · 11837 bytes
+[`routers/cowork_agent/storm/chats.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/chats.py) · code · 12104 bytes
 
 ### comms.py
 
@@ -167,4 +167,4 @@ routes: `GET /api/chat/worktrees`, `POST /api/chat/worktrees/{chat_id}/{thread_t
 
 [`routers/cowork_agent/storm/worktrees.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/worktrees.py) · code · 3295 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

@@ -20,4 +20,4 @@ The project README (“environment”).
 
 [`README.md`](https://github.com/quirq-ai/environment/blob/main/README.md) · code · 13 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

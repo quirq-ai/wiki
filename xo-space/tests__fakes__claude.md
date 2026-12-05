@@ -12,6 +12,6 @@ Claude Code's stream-json control protocol, as the fake speaks it. Functions: `v
 `auth_status`, `init`, `user_message`, `text_turn`, `streamed`, `result`, `idle`, and 15
 more.
 
-[`tests/fakes/claude/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/claude/__init__.py) · code · 16410 bytes
+[`tests/fakes/claude/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/claude/__init__.py) · code · 16415 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

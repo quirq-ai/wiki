@@ -39,4 +39,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`components/shell/view-only.tsx`](https://github.com/quirq-ai/instants/blob/main/components/shell/view-only.tsx) · code · 475 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

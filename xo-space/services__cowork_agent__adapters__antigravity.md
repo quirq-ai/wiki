@@ -67,13 +67,6 @@ Antigravity (agy) providers-status adapter. Functions: `get_providers_status`.
 
 [`services/cowork_agent/adapters/antigravity/providers_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/providers_status.py) · code · 2190 bytes
 
-### session_telemetry.py
-
-Read-only Space session telemetry for local agy (Antigravity CLI) conversations. Functions:
-`collect_session_telemetry`.
-
-[`services/cowork_agent/adapters/antigravity/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/session_telemetry.py) · code · 8015 bytes
-
 ### sessions.py
 
 Antigravity (agy) sessions capability. Functions: `resolve_native_file`,
@@ -82,13 +75,12 @@ Antigravity (agy) sessions capability. Functions: `resolve_native_file`,
 
 [`services/cowork_agent/adapters/antigravity/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/sessions.py) · code · 11432 bytes
 
-### tokens.py
+### skill_roots.py
 
-Antigravity (agy) token accounting: agy's own per-call usage records, read from its SQLite
-trajectory store. Classes: `Call`, `Conversation`. Functions: `store_stamp`,
-`read_conversation`, `conversation_usage`.
+antigravity's `skill_roots` capability: the folders agy loads skills from, `/SKILL.md in
+each (contract: claude_code/skill_roots.py`). Functions: `roots`.
 
-[`services/cowork_agent/adapters/antigravity/tokens.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/tokens.py) · code · 11488 bytes
+[`services/cowork_agent/adapters/antigravity/skill_roots.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/skill_roots.py) · code · 943 bytes
 
 ### transcript.py
 
@@ -99,19 +91,11 @@ visualizer. Functions: `conversation_id_from_log`, `conversation_id_for_cwd`,
 
 [`services/cowork_agent/adapters/antigravity/transcript.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/transcript.py) · code · 11794 bytes
 
-### usage.py
-
-Antigravity (agy) usage — discovery + parser + dashboard aggregator. Classes: `_Parsed`,
-`_Digests`. Functions: `get_session_files`, `session_of`, `parse_file`,
-`aggregate_for_dashboard`, `dashboard`, `build_summary`, `analytics`, `summary`, and 4 more.
-
-[`services/cowork_agent/adapters/antigravity/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/usage.py) · code · 13871 bytes
-
 ### visualizer_source.py
 
 Antigravity (agy) visualizer source — tails the agy transcripts of xo-project sessions and
 emits normalised activity events. Classes: `Source`.
 
-[`services/cowork_agent/adapters/antigravity/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/visualizer_source.py) · code · 7338 bytes
+[`services/cowork_agent/adapters/antigravity/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/visualizer_source.py) · code · 7203 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

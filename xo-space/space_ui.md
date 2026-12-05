@@ -13,12 +13,12 @@ default ~). Four primary sections share the same navigation structure: Projects,
 Inbox, and Setup. Primary links open a section's default page; the secondary links open its
 pages and can be copied, opened in another tab, or revisited with Back/Forward.
 
-[`space_ui/README.md`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/README.md) · code · 54807 bytes
+[`space_ui/README.md`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/README.md) · code · 54753 bytes
 
 ### index.html
 
 HTML document `index.html` titled “XO Space”. XO Space.
 
-[`space_ui/index.html`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/index.html) · code · 11614 bytes
+[`space_ui/index.html`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/index.html) · code · 11616 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

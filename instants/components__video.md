@@ -52,4 +52,4 @@ status: VideoStatus; title: string; maxVh?: number; autoPlay?: boolean; classNam
 
 [`components/video/video-player.tsx`](https://github.com/quirq-ai/instants/blob/main/components/video/video-player.tsx) · code · 1007 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

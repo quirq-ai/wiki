@@ -15,4 +15,4 @@ have the commits: node scripts/check-guide.mjs [DOCS_CLONE [XO_CLONE]].
 
 [`scripts/check-guide.mjs`](https://github.com/quirq-ai/setup/blob/main/scripts/check-guide.mjs) · code · 2351 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

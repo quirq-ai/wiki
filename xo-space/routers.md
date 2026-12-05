@@ -40,7 +40,7 @@ Which browser requests may change things in Space. Classes: `RecordTransportClie
 The per-runtime prefix `/api/chat/runtimes/{name} and the checks of its {name}`. Functions:
 `known_runtime`, `installed_runtime`, `unsupported`.
 
-[`routers/runtime_scope.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/runtime_scope.py) · code · 1312 bytes
+[`routers/runtime_scope.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/runtime_scope.py) · code · 1360 bytes
 
 ### schedules.py
 
@@ -84,4 +84,4 @@ application object. HTTP routes: `GET /space.json`, `GET /dashboard.json`, `GET
 
 [`routers/xo_data.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/xo_data.py) · code · 2720 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

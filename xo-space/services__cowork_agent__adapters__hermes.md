@@ -128,14 +128,6 @@ SSE stream parser for Hermes's OpenAI-compatible /v1/chat/completions. Functions
 
 [`services/cowork_agent/adapters/hermes/streaming.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/streaming.py) · code · 7632 bytes
 
-### usage.py
-
-Hermes usage — SQLite reader, dashboard aggregator, and sync aggregator. Functions:
-`get_session_files`, `parse_file`, `build_summary`, `aggregate_for_dashboard`,
-`aggregate_for_sync`, `dashboard`, `analytics`, `summary`, and 3 more.
-
-[`services/cowork_agent/adapters/hermes/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/usage.py) · code · 29171 bytes
-
 ### visualizer_source.py
 
 Hermes visualizer source — polls every hermes profile's SQLite state.db and emits message-
@@ -143,6 +135,6 @@ level events into the watcher. Classes: `Source`. Functions: `_profile_state_dbs
 `_fetch_session_models`, `_build_session_to_project_map`, `_tool_names_from_json`,
 `_epoch_to_iso`, `_load_offsets`, `_save_offsets`.
 
-[`services/cowork_agent/adapters/hermes/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/visualizer_source.py) · code · 13462 bytes
+[`services/cowork_agent/adapters/hermes/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/visualizer_source.py) · code · 14082 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

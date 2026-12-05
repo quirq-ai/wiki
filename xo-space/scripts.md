@@ -26,30 +26,29 @@ Route-parity guard for the agent-modular broker. Runnable as a script via `if __
 Expand a command log's "output unchanged" references back to the log written in full, byte
 for byte. Runnable as a script via `if __name__ == '__main__'`. Functions: `expand`, `main`.
 
-[`scripts/command_log_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/command_log_expand.py) · code · 4261 bytes
+[`scripts/command_log_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/command_log_expand.py) · code · 4587 bytes
 
 ### install_shared_deps.sh
 
 scripts/install_shared_deps.sh — install shared system deps once at boot. Shebang
 `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log_error`,
-`apt_update_once`, `install_rclone`, `install_gh`, `install_gnupg`, `start_argus_daemon`.
+`apt_update_once`, `install_rclone`, `install_gh`, `install_gnupg`, `stop_argus_daemon`.
 
-[`scripts/install_shared_deps.sh`](https://github.com/quirq-ai/xo-space/blob/main/scripts/install_shared_deps.sh) · code · 5915 bytes
+[`scripts/install_shared_deps.sh`](https://github.com/quirq-ai/xo-space/blob/main/scripts/install_shared_deps.sh) · code · 5513 bytes
 
 ### list_runtime_mounts.py
 
 Print host directories the Docker installer should expose to the runtime. Runnable as a
 script via `if __name__ == '__main__'`. Functions: `runtime_mounts`.
 
-[`scripts/list_runtime_mounts.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/list_runtime_mounts.py) · code · 2160 bytes
+[`scripts/list_runtime_mounts.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/list_runtime_mounts.py) · code · 1367 bytes
 
 ### raw_turn_expand.py
 
 Restore a raw turn log's split lines to the (redacted) lines storm wrote, byte for byte.
-Runnable as a script via `if __name__ == '__main__'`. Functions: `expand_lines`, `expand`,
-`main`.
+Runnable as a script via `if __name__ == '__main__'`. Functions: `expand`, `main`.
 
-[`scripts/raw_turn_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/raw_turn_expand.py) · code · 3345 bytes
+[`scripts/raw_turn_expand.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/raw_turn_expand.py) · code · 1822 bytes
 
 ### storm_audit.py
 
@@ -75,4 +74,4 @@ __name__ == '__main__'`. Functions: `backup`, `facts`, `checks`, `open_copy`, `r
 
 [`scripts/storm_rehearse_upgrade.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/storm_rehearse_upgrade.py) · code · 7501 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

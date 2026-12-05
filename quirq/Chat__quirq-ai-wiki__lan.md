@@ -12,4 +12,4 @@ The project README (“lan”). euler.
 
 [`Chat/quirq-ai-wiki/lan/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/lan/README.md) · code · 280 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

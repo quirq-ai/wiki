@@ -81,7 +81,7 @@ Machine-local Quirq state explorer. Provides a default export as the module's pu
 Agents tab — multi-runtime telemetry dashboard (data: GET Notable exports:
 `createAgentViews`.
 
-[`space_ui/js/views/sessions.js`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/js/views/sessions.js) · code · 52475 bytes
+[`space_ui/js/views/sessions.js`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/js/views/sessions.js) · code · 52077 bytes
 
 ### setup-branding.js
 
@@ -164,4 +164,4 @@ module's public entry.
 
 [`space_ui/js/views/wiki.js`](https://github.com/quirq-ai/xo-space/blob/main/space_ui/js/views/wiki.js) · code · 8251 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

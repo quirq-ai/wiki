@@ -33,4 +33,4 @@ into a Next.js app (App Router or Next APIs).
 
 [`components/research/index-view.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/components/research/index-view.tsx) · code · 11326 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

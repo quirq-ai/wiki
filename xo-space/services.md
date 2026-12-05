@@ -30,19 +30,19 @@ The typed failure the Space services raise. Classes: `ServiceError`. Built with 
 ### git_clone.py
 
 Run `git clone --progress` and say what it is doing, and why it failed. Classes:
-`CloneProgress`, `GitCloneResult`. Functions: `run_git_clone`, `scrub`, `classify_failure`,
-`failure_detail`.
+`CloneProgress`, `GitCloneResult`. Functions: `run_git_clone`, `clone_options`, `scrub`,
+`classify_failure`, `failure_detail`.
 
-[`services/git_clone.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_clone.py) · code · 13544 bytes
+[`services/git_clone.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_clone.py) · code · 15419 bytes
 
 ### git_safe.py
 
 XO's own git commands, through the one executor (`utils.commands.run`), and the parsers for
 what they print. Classes: `GitFailed`, `Entry`, `Change`. Functions: `git`, `git_sync`,
 `git_streaming`, `git_bytes`, `git_out`, `version`, `relative_paths`, `default_branch`, and
-2 more.
+6 more.
 
-[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 9674 bytes
+[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 14464 bytes
 
 ### loop_watchdog.py
 
@@ -77,7 +77,7 @@ Clone and remove local projects. Classes: `CloneError`, `CloneRequest`. Function
 `removal_status`, `on_removed`, `remove_project`, `prepare_clone`, `clone_project`,
 `run_clone`.
 
-[`services/project_management.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_management.py) · code · 30098 bytes
+[`services/project_management.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_management.py) · code · 28941 bytes
 
 ### setup_status.py
 
@@ -89,10 +89,10 @@ Read-only identity checks for Setup, using the existing auth transports. Functio
 ### telemetry_sources.py
 
 Telemetry source configuration behind the Agents tab's Configure page. Classes:
-`UnknownTelemetrySource`, `InvalidTelemetryPath`. Functions: `disabled_source_ids`,
-`describe_source`, `list_sources`, `save_source`.
+`UnknownTelemetrySource`, `InvalidTelemetryPath`, `_Source`. Functions:
+`disabled_source_ids`, `describe_source`, `list_sources`, `save_source`.
 
-[`services/telemetry_sources.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry_sources.py) · code · 6433 bytes
+[`services/telemetry_sources.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry_sources.py) · code · 5940 bytes
 
 ### theme.py
 
@@ -113,7 +113,7 @@ Timestamp helpers shared by the Space packages. Functions: `now_iso`, `parse_ts`
 usage_sync.py: Daily usage sync to xo-swarm-api. Functions: `usage_reporting_status`,
 `start_usage_sync_scheduler`. Built with FastAPI.
 
-[`services/usage_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/services/usage_sync.py) · code · 18614 bytes
+[`services/usage_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/services/usage_sync.py) · code · 19994 bytes
 
 ### xo_manifest.py
 
@@ -129,4 +129,4 @@ The canonical `.xo/` directory every xo-project carries. Classes: `EnsureReport`
 
 [`services/xo_structure.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_structure.py) · code · 11642 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

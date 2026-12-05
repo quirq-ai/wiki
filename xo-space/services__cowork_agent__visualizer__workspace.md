@@ -35,23 +35,16 @@ augment file. Functions: `reset_caches`, `apply`.
 ### sessionslist.py
 
 `~/.quirq/cache/sessions/sessionslist.json` — union of every project's adapter-written
-session index. Functions: `reset_caches`, `apply`.
+session index. Functions: `usage_rows`, `reset_caches`, `apply`.
 
-[`services/cowork_agent/visualizer/workspace/sessionslist.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/sessionslist.py) · code · 1567 bytes
+[`services/cowork_agent/visualizer/workspace/sessionslist.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/sessionslist.py) · code · 3046 bytes
 
 ### space_json.py
 
 `/.xo/space.json`: the Space record (syncplan §5.3). Functions: `refresh_seconds`,
 `agent_touch_seconds`, `path`, `space_id`, `build`, `apply`.
 
-[`services/cowork_agent/visualizer/workspace/space_json.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/space_json.py) · code · 8536 bytes
-
-### stats.py
-
-`~/.quirq/cache/stats.json` — workspace stats = sum of every project's runtime `stats.json`.
-Functions: `reset_caches`, `apply`.
-
-[`services/cowork_agent/visualizer/workspace/stats.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/stats.py) · code · 7762 bytes
+[`services/cowork_agent/visualizer/workspace/space_json.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/space_json.py) · code · 8566 bytes
 
 ### timeline.py
 
@@ -65,6 +58,6 @@ The Space data files — the three payloads `/xo/*.json` serves. Classes: `_Flig
 Functions: `refresh_seconds`, `view_path`, `graph_path`, `sweep_abandoned`, `scaffold`,
 `build`, `apply`, `age_seconds`, and 2 more.
 
-[`services/cowork_agent/visualizer/workspace/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/views.py) · code · 11597 bytes
+[`services/cowork_agent/visualizer/workspace/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/views.py) · code · 11613 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

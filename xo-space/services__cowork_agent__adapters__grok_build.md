@@ -30,32 +30,23 @@ Python module `session_prompts.py`. Functions: `collect_session_prompts`.
 
 [`services/cowork_agent/adapters/grok_build/session_prompts.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/session_prompts.py) · code · 150 bytes
 
-### session_telemetry.py
-
-Read-only Space session telemetry for local Grok Build sessions. Functions:
-`collect_session_telemetry`.
-
-[`services/cowork_agent/adapters/grok_build/session_telemetry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/session_telemetry.py) · code · 5626 bytes
-
 ### sessions.py
 
 Python module `sessions.py`.
 
-[`services/cowork_agent/adapters/grok_build/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/sessions.py) · code · 304 bytes
+[`services/cowork_agent/adapters/grok_build/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/sessions.py) · code · 291 bytes
 
-### usage.py
+### skill_roots.py
 
-Grok Build usage: discovery + parser + dashboard, over Grok's own usage ledger. Classes:
-`_Parsed`, `_Digests`. Functions: `sessions`, `get_session_files`, `session_of`,
-`parse_file`, `aggregate_for_dashboard`, `dashboard`, `build_summary`, `analytics`, and 5
-more.
+grok_build's `skill_roots` capability: the folders Grok Build loads skills from, `/SKILL.md`
+in each (contract: `claude_code/skill_roots.py`). Functions: `roots`.
 
-[`services/cowork_agent/adapters/grok_build/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/usage.py) · code · 15187 bytes
+[`services/cowork_agent/adapters/grok_build/skill_roots.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/skill_roots.py) · code · 770 bytes
 
 ### visualizer_source.py
 
 Python module `visualizer_source.py`. Classes: `Source`.
 
-[`services/cowork_agent/adapters/grok_build/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/visualizer_source.py) · code · 240 bytes
+[`services/cowork_agent/adapters/grok_build/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/visualizer_source.py) · code · 221 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

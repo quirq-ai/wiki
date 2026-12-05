@@ -21,4 +21,4 @@ image listens on port 3000 and stores requests and availability under /app/data.
 
 [`docs/deployment.md`](https://github.com/quirq-ai/book/blob/main/docs/deployment.md) · code · 3467 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

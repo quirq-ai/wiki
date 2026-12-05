@@ -12,4 +12,4 @@ Markdown page “environment”. Empty since its first commit.
 
 [`Chat/quirq-ai-wiki/environment/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/environment/output/one-pager.md) · code · 959 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

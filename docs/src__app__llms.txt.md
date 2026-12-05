@@ -12,4 +12,4 @@ export const revalidate = false Notable exports: `GET`, `revalidate`.
 
 [`src/app/llms.txt/route.ts`](https://github.com/quirq-ai/docs/blob/main/src/app/llms.txt/route.ts) · code · 190 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

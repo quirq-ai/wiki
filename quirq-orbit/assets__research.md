@@ -142,4 +142,4 @@ blobs.
 
 [`assets/research/validation.jpg`](https://github.com/quirq-ai/quirq-orbit/blob/main/assets/research/validation.jpg) · binary · 31536 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

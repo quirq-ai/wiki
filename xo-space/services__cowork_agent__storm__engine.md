@@ -19,7 +19,7 @@ Admission: which ready session goes next, and whether its pool lets a new turn s
 §5; w2-w3 design §3.4, §5). Classes: `Wait`, `Seen`, `Pool`, `Candidate`. Functions:
 `window_state`, `windows_now`, `standing`, `effective_rank`, `fair_order`.
 
-[`services/cowork_agent/storm/engine/admission.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/admission.py) · code · 19967 bytes
+[`services/cowork_agent/storm/engine/admission.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/admission.py) · code · 17362 bytes
 
 ### catalog.py
 
@@ -32,7 +32,7 @@ runtime. Classes: `Catalog`.
 
 """The session engine: runs every storm session end to end (design ch 07).
 
-[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 137819 bytes
+[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 136362 bytes
 
 ### model.py
 
@@ -63,9 +63,9 @@ without editing the engine. Classes: `Timer`, `Clock`, `LoopClock`, `Listener`, 
 
 Each turn's raw CLI stdout, redacted, appended to a kept per-turn file for debugging;
 repeated blocks stored once. Classes: `RawTurnLog`, `Blocks`, `TeedProcess`. Functions:
-`agent_split`.
+`splitting_enabled`, `agent_split`.
 
-[`services/cowork_agent/storm/engine/raw_turns.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/raw_turns.py) · code · 9977 bytes
+[`services/cowork_agent/storm/engine/raw_turns.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/raw_turns.py) · code · 10831 bytes
 
 ### records.py
 
@@ -82,7 +82,7 @@ What the engine writes, as SQL run inside one store transaction each (ch 08 §3)
 events, the running turn, the calls held for the person and the live sub-agents (ch 07 §2,
 §4, §6).
 
-[`services/cowork_agent/storm/engine/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/session.py) · code · 71929 bytes
+[`services/cowork_agent/storm/engine/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/session.py) · code · 70946 bytes
 
 ### specs.py
 
@@ -92,4 +92,4 @@ A `SessionSpec as the store keeps it (sessions.spec`), and back. Functions:
 
 [`services/cowork_agent/storm/engine/specs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/specs.py) · code · 2857 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

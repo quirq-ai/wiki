@@ -32,7 +32,7 @@ The runtime contract: the one interface storm's core runs any session through. C
 `SystemPrompt`, `ToolPolicy`, `PermissionPolicy`, `CliLimits`, `McpServer`, `HostTool`,
 `AgentDef`, `SessionSpec`, and 59 more.
 
-[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 35480 bytes
+[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 35517 bytes
 
 ### describe_once.py
 
@@ -54,14 +54,14 @@ The shared part of every storm runtime's process environment (storm ch 16 §1). 
 A CLI check kept until what it reads changes. Classes: `KeptCheck`, `KeptProbe`,
 `KeptLogin`. Functions: `stamp`.
 
-[`services/cowork_agent/adapters/kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/kept_check.py) · code · 11908 bytes
+[`services/cowork_agent/adapters/kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/kept_check.py) · code · 11688 bytes
 
 ### loader.py
 
 Dynamic capability resolver — the single seam every agent-specific module is reached
 through. Functions: `load_capability`, `try_load_capability`, `list_capability_providers`.
 
-[`services/cowork_agent/adapters/loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/loader.py) · code · 4015 bytes
+[`services/cowork_agent/adapters/loader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/loader.py) · code · 4396 bytes
 
 ### questions.py
 
@@ -72,11 +72,10 @@ back to its labels. Functions: `options`, `native_answer`.
 
 ### usage_common.py
 
-Shared usage aggregation over normalized usage entries. Classes: `Source`, `_CardCache`,
-`Digest`, `DigestBuilder`, `Digests`, `_DigestFile`, `_Days`. Functions: `resolve_tz`,
-`empty_tokens`, `date_from_ms`, `window_zone`, `window_to_ms`, `counted_once`,
-`parsed_files`, `collect_entries`, and 9 more.
+Shared usage aggregation over normalized usage entries. Classes: `Source`, `_Days`.
+Functions: `resolve_tz`, `empty_tokens`, `date_from_ms`, `window_zone`, `window_to_ms`,
+`counted_once`, `parsed_files`, `collect_entries`, and 8 more.
 
-[`services/cowork_agent/adapters/usage_common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/usage_common.py) · code · 56111 bytes
+[`services/cowork_agent/adapters/usage_common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/usage_common.py) · code · 35499 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._

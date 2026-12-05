@@ -19,7 +19,7 @@ Storm's store: one SQLite file, one writer, one global sequence (ch 08). Classes
 `StoreRefused`, `StoreFailed`, `StoredEvent`, `Tx`, `Store`, `_Table`, `_Structure`.
 Functions: `store_path`, `event_from_row`.
 
-[`services/cowork_agent/storm/store/db.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/db.py) · code · 27397 bytes
+[`services/cowork_agent/storm/store/db.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/db.py) · code · 27398 bytes
 
 ### lock.py
 
@@ -33,7 +33,7 @@ Classes: `EngineElsewhere`, `EngineLock`. Functions: `lock_path`.
 Bringing an older store to this build's schema, in place (ch 08 §2). Classes:
 `MigrationMismatch`. Functions: `steps_from`, `rehearse`, `migrate`.
 
-[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 16910 bytes
+[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 18501 bytes
 
 ### recovery.py
 
@@ -41,7 +41,7 @@ Boot recovery: put the store back in order after the server stopped without warn
 §9.3). Classes: `RecoveryReport`. Functions: `recover`, `own_work`, `cut_turns_usage`,
 `hand_back`, `scrub`, `dropped_message`, `last_step`.
 
-[`services/cowork_agent/storm/store/recovery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/recovery.py) · code · 19708 bytes
+[`services/cowork_agent/storm/store/recovery.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/recovery.py) · code · 19779 bytes
 
 ### retention.py
 
@@ -58,6 +58,6 @@ thread's git state and summary, a chat's seen mark, and what it made; v3 -- adds
 founder's intents, the ledger, a review item's subject, and the -- goals, tasks, results,
 timers and leases, per the record design v2, and -- drops the pools' own copies of usage.
 
-[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 34643 bytes
+[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 36287 bytes
 
-_Generated 2026-12-04 06:27 UTC from `main`._
+_Generated 2026-12-05 14:47 UTC from `main`._
