@@ -135,4 +135,4 @@ What the form shows for a file: plain, serialisable values only. Notable exports
 
 [`lib/editor/view.ts`](https://github.com/quirq-ai/monitoring/blob/main/lib/editor/view.ts) · code · 2223 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

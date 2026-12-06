@@ -104,4 +104,4 @@ The UI writer key: proof that a save came through the coworker UI's proxy. Funct
 
 [`services/project_files/writer_key.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_files/writer_key.py) · code · 4039 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

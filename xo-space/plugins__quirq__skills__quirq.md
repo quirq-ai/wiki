@@ -14,4 +14,4 @@ Codex, browse their Space projects or check the local Space server.
 
 [`plugins/quirq/skills/quirq/SKILL.md`](https://github.com/quirq-ai/xo-space/blob/main/plugins/quirq/skills/quirq/SKILL.md) · code · 5469 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

@@ -257,4 +257,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/docs` | 15 | [src__docs.md](src__docs.md) |
 | `src/registry` | 3 | [src__registry.md](src__registry.md) |
 
-_Generated 2026-12-05 14:47 UTC._
+_Generated 2026-12-06 14:46 UTC._

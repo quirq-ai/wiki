@@ -13,4 +13,4 @@ renders its Markdown into a static site in dist/. CLI bins: `present`.
 
 [`packages/present/package.json`](https://github.com/quirq-ai/research/blob/main/packages/present/package.json) · code · 355 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

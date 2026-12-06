@@ -12,4 +12,4 @@ Markdown page “test-pipelines”. Test results, verdicts and failure records.
 
 [`Chat/quirq-ai-wiki/test-pipelines/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/test-pipelines/output/one-pager.md) · code · 1986 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

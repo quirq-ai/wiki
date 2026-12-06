@@ -12,4 +12,4 @@ The project README (“report”). A long-form write-up of the research.
 
 [`product/output/report/README.md`](https://github.com/quirq-ai/research/blob/main/product/output/report/README.md) · code · 335 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

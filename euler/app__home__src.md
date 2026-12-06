@@ -14,4 +14,4 @@ must retain their exact response bytes and cache metadata. Notable exports:
 
 [`app/home/src/dock.mjs`](https://github.com/quirq-ai/euler/blob/main/app/home/src/dock.mjs) · code · 9698 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:45 UTC from `main`._

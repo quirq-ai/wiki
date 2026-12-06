@@ -14,4 +14,4 @@ blobs.
 
 [`public/assets/machinespeed/hero.jpg`](https://github.com/quirq-ai/quirq_ai/blob/main/public/assets/machinespeed/hero.jpg) · binary · 57446 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

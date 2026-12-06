@@ -348,4 +348,4 @@ generated blobs.
 
 [`public/assets/home-v9/workflow-visual.png`](https://github.com/quirq-ai/quirq_ai/blob/main/public/assets/home-v9/workflow-visual.png) · binary · 143811 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

@@ -46,4 +46,4 @@ progress bar. Notable exports: `readingLayout`.
 
 [`packages/present/lib/reading.js`](https://github.com/quirq-ai/research/blob/main/packages/present/lib/reading.js) · code · 5800 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

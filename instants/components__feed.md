@@ -33,4 +33,4 @@ Feed ordering. Pure functions, used by the server page. Notable exports: `parseT
 
 [`components/feed/order.ts`](https://github.com/quirq-ai/instants/blob/main/components/feed/order.ts) · code · 2626 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

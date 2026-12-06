@@ -46,4 +46,4 @@ generated blobs.
 
 [`docs/media/motion-lab.png`](https://github.com/quirq-ai/instants/blob/main/docs/media/motion-lab.png) · binary · 583715 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

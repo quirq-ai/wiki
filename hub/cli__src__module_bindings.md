@@ -438,4 +438,4 @@ public entry.
 
 [`cli/src/module_bindings/worker_update_reducer.ts`](https://github.com/quirq-ai/hub/blob/main/cli/src/module_bindings/worker_update_reducer.ts) · code · 458 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

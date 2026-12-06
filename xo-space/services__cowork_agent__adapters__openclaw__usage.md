@@ -27,4 +27,4 @@ OpenClaw usage — discovery + parser + dashboard aggregator. Functions: `get_se
 
 [`services/cowork_agent/adapters/openclaw/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/usage/reader.py) · code · 20193 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

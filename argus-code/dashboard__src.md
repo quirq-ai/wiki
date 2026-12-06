@@ -33,4 +33,4 @@ CSS custom properties (design tokens).
 
 [`dashboard/src/styles.css`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/styles.css) · code · 2264 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:45 UTC from `main`._

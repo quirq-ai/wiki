@@ -20,4 +20,4 @@ data consumed by the surrounding app or tooling.
 
 [`tests/fixtures/storm/policy-corpus.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/storm/policy-corpus.json) · code · 50667 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

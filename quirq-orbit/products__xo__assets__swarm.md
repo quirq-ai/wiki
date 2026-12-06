@@ -46,4 +46,4 @@ blobs.
 
 [`products/xo/assets/swarm/usage.jpg`](https://github.com/quirq-ai/quirq-orbit/blob/main/products/xo/assets/swarm/usage.jpg) · binary · 27086 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

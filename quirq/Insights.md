@@ -21,4 +21,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`Insights/index.json`](https://github.com/quirq-ai/quirq/blob/main/Insights/index.json) · code · 465 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

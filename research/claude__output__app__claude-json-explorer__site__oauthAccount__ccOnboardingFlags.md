@@ -13,4 +13,4 @@ oauthAccount.ccOnboardingFlags · XO Research.
 
 [`claude/output/app/claude-json-explorer/site/oauthAccount/ccOnboardingFlags/index.html`](https://github.com/quirq-ai/research/blob/main/claude/output/app/claude-json-explorer/site/oauthAccount/ccOnboardingFlags/index.html) · code · 15959 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

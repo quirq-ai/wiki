@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`tests/fixtures/raw/gardener/tree-status/groups/groups.json`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gardener/tree-status/groups/groups.json) · code · 55 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

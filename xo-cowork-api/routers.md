@@ -21,4 +21,4 @@ routes: `GET /server/status`, `POST /server/stop`, `GET /data/space.json`, `GET
 
 [`routers/space.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/routers/space.py) · code · 5057 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

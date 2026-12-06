@@ -27,4 +27,4 @@ structural rules. One claim per line. No narrative.
 
 [`memory/semantic/project-facts.md`](https://github.com/quirq-ai/lan/blob/main/memory/semantic/project-facts.md) · code · 763 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

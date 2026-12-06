@@ -12,4 +12,4 @@ The project README (“perf”). euler.
 
 [`Chat/quirq-ai-wiki/perf/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/perf/README.md) · code · 283 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

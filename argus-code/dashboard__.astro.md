@@ -34,4 +34,4 @@ import('astro').MarkdownHeading[]; remarkPluginFrontmatter: Record; } interface 
 
 [`dashboard/.astro/types.d.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/.astro/types.d.ts) · code · 76 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:45 UTC from `main`._

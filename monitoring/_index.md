@@ -109,4 +109,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests/model` | 7 | [tests__model.md](tests__model.md) |
 | `tests/sources` | 20 | [tests__sources.md](tests__sources.md) |
 
-_Generated 2026-12-05 14:47 UTC._
+_Generated 2026-12-06 14:46 UTC._

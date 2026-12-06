@@ -32,4 +32,4 @@ quirqConfig, type QuirqApp } from Notable exports: `HomeBase`.
 
 [`src/components/HomeBase/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/HomeBase/index.tsx) · code · 23194 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

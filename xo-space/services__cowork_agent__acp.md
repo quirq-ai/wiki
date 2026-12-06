@@ -56,4 +56,4 @@ Python module `transport.py`. Classes: `AcpResponseError`, `AcpConnection`.
 
 [`services/cowork_agent/acp/transport.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/transport.py) · code · 4939 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

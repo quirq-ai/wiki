@@ -14,4 +14,4 @@ TODO(expert): let rollers move these pins. Sections: `release`, `infra-config`, 
 
 [`tests/fixtures/raw/installer/main/pins.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/installer/main/pins.toml) · code · 1162 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:46 UTC from `main`._

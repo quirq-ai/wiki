@@ -68,4 +68,4 @@ with month and week calendars and a dependency-free scheduling API. Scripts: `st
 
 [`package.json`](https://github.com/quirq-ai/book/blob/main/package.json) · code · 578 bytes
 
-_Generated 2026-12-05 14:47 UTC from `main`._
+_Generated 2026-12-06 14:45 UTC from `main`._
