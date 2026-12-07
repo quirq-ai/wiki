@@ -19,4 +19,4 @@ Grok Build's usage: where it lives and how it counts. Functions: `source_identit
 
 [`services/cowork_agent/adapters/grok_build/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/usage/reader.py) · code · 8713 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

@@ -46,4 +46,4 @@ configuration.
 
 [`pyproject.toml`](https://github.com/quirq-ai/perf/blob/main/pyproject.toml) · code · 1374 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

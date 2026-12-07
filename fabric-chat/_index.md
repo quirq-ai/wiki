@@ -8,7 +8,7 @@ A Slack-style team chat where every message is a transaction on a Hyperledger Fa
 - [Activity history](../_activity/repos/fabric-chat.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-11-13T16:15:12Z`
+- Last push: `2026-12-07T15:37:38Z`
 - Snapshot SHA: `f73414bc2f41`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -37,4 +37,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `web` | 1 | [web.md](web.md) |
 | `web/src` | 17 | [web__src.md](web__src.md) |
 
-_Generated 2026-12-06 14:45 UTC._
+_Generated 2026-12-07 17:40 UTC._

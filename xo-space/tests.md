@@ -1176,7 +1176,7 @@ via `if __name__ == '__main__'`. Classes: `Fake`, `SignInTest`, `AttachTest`,
 `PasteCodeTest`, `JobTest`, `StateTest`, `GuardTest`. Functions: `_url`, `_next`, `_frame`,
 `_event`, `_imports`. Contains tests.
 
-[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 25478 bytes
+[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 26895 bytes
 
 ### test_runtime_surfaces.py
 
@@ -1185,7 +1185,7 @@ agents set up at boot. Runnable as a script via `if __name__ == '__main__'`. Cla
 `RemoteControlTests`, `UsageTests`, `OauthTests`, `LocalAgentsTests`. Functions:
 `_installed`, `_client`. Built with FastAPI. Contains tests.
 
-[`tests/test_runtime_surfaces.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_surfaces.py) · code · 11709 bytes
+[`tests/test_runtime_surfaces.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_surfaces.py) · code · 13104 bytes
 
 ### test_safe_read.py
 
@@ -2385,4 +2385,4 @@ fabricated managed install. Shebang `#!/usr/bin/env bash`. Functions: `ok`, `bad
 
 [`tests/uninstall_sh_harness.sh`](https://github.com/quirq-ai/xo-space/blob/main/tests/uninstall_sh_harness.sh) · code · 9689 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

@@ -94,4 +94,4 @@ module's public entry.
 
 [`vite.config.ts`](https://github.com/quirq-ai/fabric-chat/blob/main/vite.config.ts) · code · 512 bytes
 
-_Generated 2026-12-06 14:45 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

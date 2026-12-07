@@ -15,4 +15,4 @@ follows. robots: { index: false }, } Notable exports: `JourneyLoader`, `metadata
 
 [`app/journey/load/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/journey/load/page.tsx) · code · 1069 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

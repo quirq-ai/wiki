@@ -70,4 +70,4 @@ blobs.
 
 [`film/assets/captures/search-linear@2x.png`](https://github.com/quirq-ai/innernet/blob/main/film/assets/captures/search-linear@2x.png) · binary · 2586361 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

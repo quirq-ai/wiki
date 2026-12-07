@@ -30,4 +30,4 @@ tooling.
 
 [`tests/fixtures/quirq-state/connections/gmail/state.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/connections/gmail/state.json) · code · 233 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

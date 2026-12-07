@@ -28,10 +28,10 @@ Helpers for the active agent's `.env` file. Functions: `parse_env_file`,
 ### agent_registry.py
 
 Agent manifest registry. Classes: `AgentManifest`, `UnknownRuntime`. Functions:
-`preferred_runtime`, `set_preferred_runtime`, `runtimes`, `runtime`, `installed`,
-`installed_runtimes`, `default_runtime`, `resolve_runtime`, and 6 more.
+`listed_agents`, `preferred_runtime`, `set_preferred_runtime`, `runtimes`, `runtime`,
+`installed`, `installed_runtimes`, `default_runtime`, and 7 more.
 
-[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 12880 bytes
+[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 13890 bytes
 
 ### agent_settings.py
 
@@ -47,4 +47,4 @@ Environment, paths, and constants for the cowork_agent subsystem. Functions:
 
 [`services/cowork_agent/registry/settings.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/settings.py) · code · 3267 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

@@ -14,4 +14,4 @@ engineers. Any harness, any model, any cloud." Notable exports: `Page`, `metadat
 
 [`app/products/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/products/page.tsx) · code · 793 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

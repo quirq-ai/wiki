@@ -23,4 +23,4 @@ Home base). Notable exports: `QuirqyWindow`, `useOpenQuirqy`.
 
 [`src/components/Quirqy/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/Quirqy/index.tsx) · code · 2824 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

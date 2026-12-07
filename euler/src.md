@@ -54,4 +54,4 @@ object = (valu Notable exports: `validateManifest`, `loadWorkspace`, `manifestNa
 
 [`src/workspace.mjs`](https://github.com/quirq-ai/euler/blob/main/src/workspace.mjs) · code · 7128 bytes
 
-_Generated 2026-12-06 14:45 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

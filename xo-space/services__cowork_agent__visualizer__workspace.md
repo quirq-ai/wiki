@@ -60,4 +60,4 @@ Functions: `refresh_seconds`, `view_path`, `graph_path`, `sweep_abandoned`, `sca
 
 [`services/cowork_agent/visualizer/workspace/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/workspace/views.py) · code · 11613 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

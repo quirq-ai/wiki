@@ -58,4 +58,4 @@ tools/qqtc.py. Sections: `github`.
 
 [`toolchains.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains.toml) · code · 309 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

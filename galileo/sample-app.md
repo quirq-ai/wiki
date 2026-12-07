@@ -15,4 +15,4 @@ Team price), to stand in for a second version of the app. Notable exports:
 
 [`sample-app/server.mjs`](https://github.com/quirq-ai/galileo/blob/main/sample-app/server.mjs) · code · 3700 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

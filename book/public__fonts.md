@@ -21,4 +21,4 @@ Txt file `LICENSE.txt`. Copyright (c) 2016 The Inter Project Authors
 
 [`public/fonts/LICENSE.txt`](https://github.com/quirq-ai/book/blob/main/public/fonts/LICENSE.txt) · code · 4380 bytes
 
-_Generated 2026-12-06 14:45 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

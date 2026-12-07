@@ -11,9 +11,9 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 OpenClaw OneClick Setup & Gateway Manager Combined setup + gateway management in a single
 script. Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`,
 `log_error`, `load_env`, `setup_runtime_path`, `rotate_log`, `log_gateway`, `caller_chain`,
-`log_request`, and 28 more.
+`log_request`, and 30 more.
 
-[`config/agents/openclaw/agent.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/agent.sh) · code · 42847 bytes
+[`config/agents/openclaw/agent.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/agent.sh) · code · 41824 bytes
 
 ### capabilities.json
 
@@ -57,4 +57,4 @@ Cross-check xo-project intent against the live OpenClaw install. Runnable as a s
 
 [`config/agents/openclaw/troubleshoot.py`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/openclaw/troubleshoot.py) · code · 9135 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._

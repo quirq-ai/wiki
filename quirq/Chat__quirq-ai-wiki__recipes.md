@@ -12,4 +12,4 @@ The project README (“recipes”). euler.
 
 [`Chat/quirq-ai-wiki/recipes/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/recipes/README.md) · code · 292 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:40 UTC from `main`._

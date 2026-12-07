@@ -20,4 +20,4 @@ quirq.ai/install | sh.
 
 [`docs/quirq-kit.md`](https://github.com/quirq-ai/quirq_ai/blob/main/docs/quirq-kit.md) · code · 9038 bytes
 
-_Generated 2026-12-06 14:46 UTC from `main`._
+_Generated 2026-12-07 17:41 UTC from `main`._
