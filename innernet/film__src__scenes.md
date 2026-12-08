@@ -194,4 +194,4 @@ more.
 
 [`film/src/scenes/_tree.mjs`](https://github.com/quirq-ai/innernet/blob/main/film/src/scenes/_tree.mjs) · code · 5432 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

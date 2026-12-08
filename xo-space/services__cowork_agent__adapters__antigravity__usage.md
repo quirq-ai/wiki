@@ -27,4 +27,4 @@ trajectory store. Classes: `Call`, `Conversation`. Functions: `store_stamp`,
 
 [`services/cowork_agent/adapters/antigravity/usage/tokens.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/usage/tokens.py) · code · 10621 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

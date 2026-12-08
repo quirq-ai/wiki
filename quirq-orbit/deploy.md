@@ -13,4 +13,4 @@ of the container.
 
 [`deploy/Caddyfile`](https://github.com/quirq-ai/quirq-orbit/blob/main/deploy/Caddyfile) · other · 433 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

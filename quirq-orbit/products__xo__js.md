@@ -41,4 +41,4 @@ pattern globes, starfield, camera fly-to.
 
 [`products/xo/js/scene.js`](https://github.com/quirq-ai/quirq-orbit/blob/main/products/xo/js/scene.js) · code · 17504 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

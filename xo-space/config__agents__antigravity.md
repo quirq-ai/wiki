@@ -45,4 +45,4 @@ Shebang `#!/usr/bin/env bash`. Functions: `log`, `log_success`, `log_warn`, `log
 
 [`config/agents/antigravity/setup.sh`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/antigravity/setup.sh) · code · 11353 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

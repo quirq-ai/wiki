@@ -19,7 +19,7 @@ these patterns are not in the clone the wiki summarizes.
 The agent/workspace instructions (“Agent guide”). This file tells an agent how to create and
 work a research topic in this repository. Read it in full before changing anything.
 
-[`AGENTS.md`](https://github.com/quirq-ai/research/blob/main/AGENTS.md) · code · 5648 bytes
+[`AGENTS.md`](https://github.com/quirq-ai/research/blob/main/AGENTS.md) · code · 5654 bytes
 
 ### LICENSE
 
@@ -33,16 +33,16 @@ redistribution.
 
 The project README (“research”). Verified, shareable research outcomes from quirq.
 
-[`README.md`](https://github.com/quirq-ai/research/blob/main/README.md) · code · 7951 bytes
+[`README.md`](https://github.com/quirq-ai/research/blob/main/README.md) · code · 7501 bytes
 
 ### package-lock.json
 
-Package-manager lockfile (package-lock.json, 146.3 KB). It pins the exact dependency tree
-for reproducible installs. Treat this as a generated blob: read the companion manifest
+Package-manager lockfile (package-lock.json, 15.3 KB). It pins the exact dependency tree for
+reproducible installs. Treat this as a generated blob: read the companion manifest
 (`package.json`, `pyproject.toml`, or `requirements.txt`) for declared dependencies instead
 of this file.
 
-[`package-lock.json`](https://github.com/quirq-ai/research/blob/main/package-lock.json) · lockfile · 149849 bytes
+[`package-lock.json`](https://github.com/quirq-ai/research/blob/main/package-lock.json) · lockfile · 15646 bytes
 
 ### package.json
 
@@ -65,4 +65,4 @@ consumed by the surrounding app or tooling.
 
 [`vercel.json`](https://github.com/quirq-ai/research/blob/main/vercel.json) · code · 197 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

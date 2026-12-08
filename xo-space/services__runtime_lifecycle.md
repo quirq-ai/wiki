@@ -78,4 +78,4 @@ The sign-in's events as the engine's own frames (`standard`), and the pieces a r
 
 [`services/runtime_lifecycle/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/views.py) · code · 1619 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

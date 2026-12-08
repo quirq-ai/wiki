@@ -74,4 +74,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`skills/explainer-film/template/src/script.mjs`](https://github.com/quirq-ai/agent-skills/blob/main/skills/explainer-film/template/src/script.mjs) · code · 1614 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

@@ -14,4 +14,4 @@ as a script via `if __name__ == '__main__'`. Functions: `normalized`, `pretty`, 
 
 [`tools/junit_compare.py`](https://github.com/quirq-ai/qq/blob/main/tools/junit_compare.py) · code · 2239 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

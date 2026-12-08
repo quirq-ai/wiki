@@ -113,4 +113,4 @@ owner && } Notable exports: `SettingsPage`.
 
 [`app/src/pages/settings.tsx`](https://github.com/quirq-ai/hub/blob/main/app/src/pages/settings.tsx) · code · 4127 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

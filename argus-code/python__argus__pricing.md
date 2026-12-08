@@ -40,4 +40,4 @@ Pricing-table model — direct port of src/pricing/types.ts. Classes: `ModelPric
 
 [`python/argus/pricing/types.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/pricing/types.py) · code · 531 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

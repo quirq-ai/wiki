@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-07T17:41:13.171091+00:00",
+  "generated_at": "2026-12-08T17:18:55.488747+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -260,6 +260,15 @@
       "sha": "4f2c068a7fa3cc01d028dbe470818cfc8eecebf9"
     },
     {
+      "name": "llm-benchmark-dashboard",
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/quirq-ai/llm-benchmark-dashboard",
+      "pushed_at": "2026-12-08T13:17:06Z",
+      "sha": "e170f2c13500e814b44a63e551a4c4c7337f1f9b"
+    },
+    {
       "name": "marketing",
       "fork": false,
       "archived": false,
@@ -283,7 +292,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-12-07T09:04:05Z",
+      "pushed_at": "2026-12-07T23:00:52Z",
       "sha": "d2d594b6464ffbf0802f66f88265e916975c554c"
     },
     {
@@ -355,7 +364,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-07T16:15:36Z",
+      "pushed_at": "2026-12-08T03:42:26Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -373,8 +382,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/research",
-      "pushed_at": "2026-10-15T20:57:40Z",
-      "sha": "35dc835e47440d797e409152f97aafc3f38bcf87"
+      "pushed_at": "2026-12-08T13:16:20Z",
+      "sha": "f7991fcca1d7386a21c69101280865cbed133dcf"
     },
     {
       "name": "rollers",
@@ -418,7 +427,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-07T08:33:37Z",
+      "pushed_at": "2026-12-08T02:18:27Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -499,7 +508,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-07T16:15:33Z",
+      "pushed_at": "2026-12-08T03:41:47Z",
       "sha": "1d902511201b73f0a1dcd87587945c182107abe3"
     }
   ]

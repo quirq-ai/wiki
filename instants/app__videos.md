@@ -14,4 +14,4 @@ APIs).
 
 [`app/videos/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/videos/page.tsx) · code · 2487 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

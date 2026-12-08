@@ -87,4 +87,4 @@ scripts/voice.mjs all lines whose text changed since the last run node scripts/v
 
 [`film/scripts/voice.mjs`](https://github.com/quirq-ai/innernet/blob/main/film/scripts/voice.mjs) · code · 3426 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

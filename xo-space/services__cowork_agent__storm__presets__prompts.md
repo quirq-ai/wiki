@@ -29,4 +29,4 @@ per project.
 
 [`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 6176 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

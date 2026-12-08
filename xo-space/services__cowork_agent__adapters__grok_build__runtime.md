@@ -14,4 +14,4 @@ declared here. Classes: `GrokRuntime`. Functions: `runtime`.
 
 [`services/cowork_agent/adapters/grok_build/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/runtime/__init__.py) · code · 6122 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

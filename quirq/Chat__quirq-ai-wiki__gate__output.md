@@ -12,4 +12,4 @@ Markdown page “gate”. Required checks and the merge queue.
 
 [`Chat/quirq-ai-wiki/gate/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/gate/output/one-pager.md) · code · 2118 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

@@ -22,4 +22,4 @@ a file to make it yours."}.
 
 [`Activity/example.jsonl`](https://github.com/quirq-ai/quirq/blob/main/Activity/example.jsonl) · code · 177 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

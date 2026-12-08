@@ -20,4 +20,4 @@ by the surrounding app or tooling.
 
 [`tests/fixtures/every-commit.json`](https://github.com/quirq-ai/gardener/blob/main/tests/fixtures/every-commit.json) · code · 5109 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

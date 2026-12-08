@@ -29,4 +29,4 @@ landing page's full URL) from stdin. Functions: `auth_url`, `code`.
 
 [`services/cowork_agent/adapters/antigravity/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/lifecycle/signin.py) · code · 1750 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

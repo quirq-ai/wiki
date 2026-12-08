@@ -12,4 +12,4 @@ TOML config `github.toml`. Sections: `main`, `[repo`.
 
 [`tests/fixtures/quirq/gate/settings/github.toml`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/quirq/gate/settings/github.toml) · code · 273 bytes
 
-_Generated 2026-12-07 17:41 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

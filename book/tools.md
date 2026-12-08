@@ -22,4 +22,4 @@ fs.writeFileSync(tokenFile, crypto.randomBytes(32).toString('base64url') + '\n',
 
 [`tools/setup.mjs`](https://github.com/quirq-ai/book/blob/main/tools/setup.mjs) · code · 1021 bytes
 
-_Generated 2026-12-07 17:40 UTC from `main`._
+_Generated 2026-12-08 17:18 UTC from `main`._

@@ -36,6 +36,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **launchpad** | public | [`launchpad/`](launchpad/_index.md) | [launchpad](https://github.com/quirq-ai/launchpad) |
 | **library** | public | [`library/`](library/_index.md) | [library](https://github.com/quirq-ai/library) |
 | **liftoff**<br>Local deploy console for XO Launchpad docker apps | public | [`liftoff/`](liftoff/_index.md) | [liftoff](https://github.com/quirq-ai/liftoff) |
+| **llm-benchmark-dashboard**<br>Speed, latency and capacity of Qwen4-35B-A3B served with vLLM on one RTX PRO 6000 | public | [`llm-benchmark-dashboard/`](llm-benchmark-dashboard/_index.md) | [llm-benchmark-dashboard](https://github.com/quirq-ai/llm-benchmark-dashboard) |
 | **marketing**<br>marketing: campaign copy, launch posts and brand assets | public | [`marketing/`](marketing/_index.md) | [marketing](https://github.com/quirq-ai/marketing) |
 | **monitoring** | public | [`monitoring/`](monitoring/_index.md) | [monitoring](https://github.com/quirq-ai/monitoring) |
 | **perf** | public | [`perf/`](perf/_index.md) | [perf](https://github.com/quirq-ai/perf) |
@@ -70,4 +71,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-07 17:41 UTC._
+_Generated 2026-12-08 17:18 UTC._
