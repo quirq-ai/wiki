@@ -2,10 +2,39 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-324 observed records. commit: 18, issue: 1, pull request: 4, release: 1, workflow: 300.
+353 observed records. commit: 27, issue: 1, pull request: 6, release: 1, workflow: 318.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
+| 23:58:16 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47948697120) | failure |
+| 23:53:42 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47947992974) | failure |
+| 23:49:13 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47947284534) | failure |
+| 23:45:19 | [research](../../../repos/research.md) | workflow | quirq-gates | [llm-serving: add gpt-oss-120b benchmark, report and comparison (#80)](https://github.com/quirq-ai/research/actions/runs/47947358789) | success |
+| 23:45:06 | [research](../../../repos/research.md) | pull request | quirq-gates | [llm-serving: add gpt-oss-120b benchmark, report and comparison](https://github.com/quirq-ai/research/pull/80) | merged |
+| 23:45:03 | [research](../../../repos/research.md) | commit | quirq-gates | [llm-serving: add gpt-oss-120b benchmark, report and comparison (#80)](https://github.com/quirq-ai/research/commit/c07769e0057db986c83703ae232800508c62c706) |  |
+| 23:44:53 | [research](../../../repos/research.md) | workflow | quirq-gates | [llm-serving: add gpt-oss-120b benchmark, report and comparison](https://github.com/quirq-ai/research/actions/runs/47947296354) | success |
+| 23:44:41 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47946573326) | failure |
+| 23:42:14 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Name both models in the page title and description](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/a115deb455746c4a006690dd220ef890d2eecd8e) |  |
+| 23:42:08 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Compare Qwen4-35B-A3B with gpt-oss-120b](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/7f09cb0450de46f9b2404f5c2baf7e3e4eeb511e) |  |
+| 23:40:08 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47945855612) | failure |
+| 23:35:37 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47945114471) | failure |
+| 23:31:07 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47944392132) | failure |
+| 23:26:35 | [gardener](../../../repos/gardener.md) | workflow | quirq-gates | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47943643852) | failure |
+| 23:18:42 | [release](../../../repos/release.md) | workflow | quirq-gates | [canary-watchdog](https://github.com/quirq-ai/release/actions/runs/47943023607) | success |
+| 23:01:14 | [perf](../../../repos/perf.md) | workflow | quirq-gates | [perf-publish](https://github.com/quirq-ai/perf/actions/runs/47940070368) | success |
+| 23:00:56 | [perf](../../../repos/perf.md) | workflow | quirq-gates | [perf](https://github.com/quirq-ai/perf/actions/runs/47939790534) | success |
+| 23:00:49 | [perf](../../../repos/perf.md) | commit | github-actions\[bot\] | [perf: records from run 47939790534](https://github.com/quirq-ai/perf/commit/36a8e3fc0f24c23eddc3c30a68ae2283b1fa2cf2) |  |
+| 22:38:39 | [research](../../../repos/research.md) | workflow | quirq-gates | [llm-serving: replace all topics with the LLM serving benchmark (#79)](https://github.com/quirq-ai/research/actions/runs/47936207297) | success |
+| 22:38:27 | [research](../../../repos/research.md) | pull request | quirq-gates | [llm-serving: replace all topics with the LLM serving benchmark](https://github.com/quirq-ai/research/pull/79) | merged |
+| 22:38:23 | [research](../../../repos/research.md) | commit | quirq-gates | [llm-serving: replace all topics with the LLM serving benchmark (#79)](https://github.com/quirq-ai/research/commit/c0573451d69b8dc166d4e58fb4b119f59832559a) |  |
+| 22:38:07 | [research](../../../repos/research.md) | workflow | quirq-gates | [llm-serving: replace all topics with the LLM serving benchmark](https://github.com/quirq-ai/research/actions/runs/47936116102) | success |
+| 22:34:28 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Back the concurrency-cap note with sourced numbers](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/4a4056d33610bcfa7b777cb5ad2d2c4894c806ee) |  |
+| 22:32:05 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Initial dashboard: Qwen4-35B-A3B on one RTX PRO 6000](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/2683248c1135131d2087892b166df3fff11925bf) |  |
+| 20:15:21 | [wiki](../../../repos/wiki.md) | workflow | quirq-gates | [Daily repository sizes](https://github.com/quirq-ai/wiki/actions/runs/47909044923) | success |
+| 20:15:16 | [wiki](../../../repos/wiki.md) | commit | github-actions\[bot\] | [\[wiki-bot\] record repository sizes](https://github.com/quirq-ai/wiki/commit/267ee8d80b7d1a9ffa991044f00fba608c1a2ba9) |  |
+| 19:49:12 | [wiki](../../../repos/wiki.md) | workflow | quirq-gates | [Daily activity index](https://github.com/quirq-ai/wiki/actions/runs/47901777953) | success |
+| 19:49:07 | [wiki](../../../repos/wiki.md) | commit | github-actions\[bot\] | [\[wiki-bot\] batch public repository activity](https://github.com/quirq-ai/wiki/commit/f1b7d71e684aaf01d8b25ae609ac2b875de615f7) |  |
+| 19:48:27 | [rollers](../../../repos/rollers.md) | workflow | quirq-gates | [roll-toolchains](https://github.com/quirq-ai/rollers/actions/runs/47903531716) | success |
 | 19:38:52 | [wiki](../../../repos/wiki.md) | workflow | quirq-gates | [Daily activity index](https://github.com/quirq-ai/wiki/actions/runs/47901777953) | in\_progress |
 | 19:25:19 | [release](../../../repos/release.md) | workflow | quirq-gates | [canary](https://github.com/quirq-ai/release/actions/runs/47900461788) | startup\_failure |
 | 19:13:44 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47898996209) | failure |
