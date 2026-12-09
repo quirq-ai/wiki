@@ -135,4 +135,4 @@ agy's stream-json output as contract events (storm ch 04 §7, §8). Classes: `Ou
 
 [`services/cowork_agent/adapters/antigravity/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/wire.py) · code · 21825 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

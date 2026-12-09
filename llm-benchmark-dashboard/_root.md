@@ -27,7 +27,7 @@ redistribution.
 The project README (“bench”). bench by [quirq](https://quirq.ai): an LLM serving and quality
 leaderboard.
 
-[`README.md`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/README.md) · code · 5325 bytes
+[`README.md`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/README.md) · code · 6232 bytes
 
 ### build.mjs
 
@@ -37,7 +37,7 @@ build.mjs build node build.mjs serve build, then serve dist/ on http://localhost
 from analyze.py (users, context, longdocs, timeline). They are collected into
 dist/data/runs.json, which the page loads, and copied to dist/runs/ for download.
 
-[`build.mjs`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/build.mjs) · code · 5633 bytes
+[`build.mjs`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/build.mjs) · code · 8252 bytes
 
 ### package.json
 
@@ -55,4 +55,4 @@ surrounding app or tooling.
 
 [`vercel.json`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/vercel.json) · code · 198 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._

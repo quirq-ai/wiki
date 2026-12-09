@@ -20,4 +20,4 @@ consumed by the surrounding app or tooling.
 
 [`tests/fixtures/quirq-state/scheduler/state.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/scheduler/state.json) · code · 477 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -15,4 +15,4 @@ and commands to the project; keep the final image small and free of secrets.
 
 [`plugins/xo/skills/launchpad/references/dockerfiles.md`](https://github.com/quirq-ai/xo-claude-plugin/blob/main/plugins/xo/skills/launchpad/references/dockerfiles.md) · code · 3149 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

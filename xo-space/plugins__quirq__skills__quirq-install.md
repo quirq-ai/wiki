@@ -14,4 +14,4 @@ time.
 
 [`plugins/quirq/skills/quirq-install/SKILL.md`](https://github.com/quirq-ai/xo-space/blob/main/plugins/quirq/skills/quirq-install/SKILL.md) · code · 3464 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

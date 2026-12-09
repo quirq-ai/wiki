@@ -12,4 +12,4 @@ The project README (“environment”). euler.
 
 [`Chat/quirq-ai-wiki/environment/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/environment/README.md) · code · 304 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -53,4 +53,4 @@ home page's xo commands. Runnable as a script via `if __name__ == '__main__'`. C
 
 [`scripts/journeys/xo-standin.py`](https://github.com/quirq-ai/docs/blob/main/scripts/journeys/xo-standin.py) · code · 6457 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._

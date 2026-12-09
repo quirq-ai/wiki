@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/evals/gpt-oss-20b__mmlu-pro__20261208-114221/subjects.csv`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/evals/gpt-oss-20b__mmlu-pro__20261208-114221/subjects.csv) · code · 582 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -12,4 +12,4 @@ The project README (“app”). A runnable demo that shows the findings in actio
 
 [`_template/output/app/README.md`](https://github.com/quirq-ai/research/blob/main/_template/output/app/README.md) · code · 537 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -100,4 +100,4 @@ knowledge panel. The whole apparatus sits inside one boundary: the machine it ru
 
 [`film/assets/plates/src/search.mjs`](https://github.com/quirq-ai/innernet/blob/main/film/assets/plates/src/search.mjs) · code · 23444 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._

@@ -12,4 +12,4 @@ The project README (“space-hub”). euler.
 
 [`Chat/quirq-ai-wiki/space-hub/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/space-hub/README.md) · code · 298 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -63,6 +63,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **xo**<br>product: xo, the command line for the XO Cloud API | public | [`xo/`](xo/_index.md) | [xo](https://github.com/quirq-ai/xo) |
 | **xo-claude-plugin**<br>Claude Code plugin: create, deploy and run apps on XO Launchpad (app.xo.builders) | public | [`xo-claude-plugin/`](xo-claude-plugin/_index.md) | [xo-claude-plugin](https://github.com/quirq-ai/xo-claude-plugin) |
 | **xo-cowork-api** | public | [`xo-cowork-api/`](xo-cowork-api/_index.md) | [xo-cowork-api](https://github.com/quirq-ai/xo-cowork-api) |
+| **xo-plugins**<br>Claude Code plugin: XO Launchpad MCP and Agents Hub skills | public | [`xo-plugins/`](xo-plugins/_index.md) | [xo-plugins](https://github.com/quirq-ai/xo-plugins) |
 | **xo-space** | public fork | [`xo-space/`](xo-space/_index.md) | [xo-space](https://github.com/quirq-ai/xo-space) |
 
 ## Folder convention
@@ -71,4 +72,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-08 17:18 UTC._
+_Generated 2026-12-09 19:32 UTC._

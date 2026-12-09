@@ -14,4 +14,4 @@ blobs.
 
 [`static/brand/quirq/og.jpg`](https://github.com/quirq-ai/website/blob/main/static/brand/quirq/og.jpg) · binary · 66400 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -13,4 +13,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`registry/astryx/templates/dashboard-progress/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/dashboard-progress/page.tsx) · code · 31506 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

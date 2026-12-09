@@ -33,4 +33,4 @@ Beat primit Notable exports: `StagePage`.
 
 [`components/stage-page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/components/stage-page.tsx) · code · 2218 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -13,4 +13,4 @@ hold the content and open-chat shows it, so changing a file changes what you see
 
 [`Chat/hello-world/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/hello-world/output/one-pager.md) · code · 954 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

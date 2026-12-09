@@ -78,4 +78,4 @@ Functions: `resolve_tz`, `empty_tokens`, `date_from_ms`, `window_zone`, `window_
 
 [`services/cowork_agent/adapters/usage_common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/usage_common.py) · code · 35499 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

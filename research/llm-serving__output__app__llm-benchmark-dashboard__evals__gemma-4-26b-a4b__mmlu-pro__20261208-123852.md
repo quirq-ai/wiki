@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/evals/gemma-4-26b-a4b__mmlu-pro__20261208-123852/subjects.csv`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/evals/gemma-4-26b-a4b__mmlu-pro__20261208-123852/subjects.csv) · code · 587 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

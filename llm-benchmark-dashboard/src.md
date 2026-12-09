@@ -12,14 +12,14 @@ bench (quirq). Light and dark are both selected; model colours are the validated
 class selectors include `num`, `muted`, `small`, `tiny`, `wrap`, `top`, `brand`, `nav`, and
 55 more. Defines or consumes CSS custom properties (design tokens).
 
-[`src/app.css`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.css) · code · 18668 bytes
+[`src/app.css`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.css) · code · 19269 bytes
 
 ### app.js
 
 bench (quirq): every benchmark run, scored and ranked, with model, compare, runs and method
 pages. Plain ES module + d3 (global). Routes live in the URL hash.
 
-[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 77727 bytes
+[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 90404 bytes
 
 ### index.html
 
@@ -36,4 +36,4 @@ each read straight from the run's summary CSVs. 2.
 
 [`src/scoring.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/scoring.js) · code · 10703 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._

@@ -20,4 +20,4 @@ host and key name. Functions: `systemone`.
 
 [`services/decision_models/jev/client.py`](https://github.com/quirq-ai/xo-space/blob/main/services/decision_models/jev/client.py) · code · 677 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

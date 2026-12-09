@@ -25,4 +25,4 @@ or Next APIs).
 
 [`components/add/created-preview.tsx`](https://github.com/quirq-ai/instants/blob/main/components/add/created-preview.tsx) · code · 3081 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._

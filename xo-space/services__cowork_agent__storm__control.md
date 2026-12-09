@@ -43,4 +43,4 @@ Find and stop every process that carries a session's marker (plan W3). Classes: 
 
 [`services/cowork_agent/storm/control/sweep.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/control/sweep.py) · code · 7261 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:32 UTC from `main`._

@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-08T17:18:55.488747+00:00",
+  "generated_at": "2026-12-09T19:32:25.295861+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -265,8 +265,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/llm-benchmark-dashboard",
-      "pushed_at": "2026-12-08T13:17:06Z",
-      "sha": "e170f2c13500e814b44a63e551a4c4c7337f1f9b"
+      "pushed_at": "2026-12-09T16:26:42Z",
+      "sha": "9afde224c1b5567541214a3dc12fbe70829ac36c"
     },
     {
       "name": "marketing",
@@ -364,7 +364,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-08T03:42:26Z",
+      "pushed_at": "2026-12-09T00:21:37Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -409,7 +409,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/space-hub",
-      "pushed_at": "2026-12-04T10:26:38Z",
+      "pushed_at": "2026-12-09T14:06:21Z",
       "sha": "ed23432486117eb950d85c3993a93b241171a528"
     },
     {
@@ -427,7 +427,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-08T02:18:27Z",
+      "pushed_at": "2026-12-09T11:41:27Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -503,12 +503,21 @@
       "sha": "70d288d2a14a52c58e638f87d40ab9163c0724d3"
     },
     {
+      "name": "xo-plugins",
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/quirq-ai/xo-plugins",
+      "pushed_at": "2026-12-09T08:35:32Z",
+      "sha": "361fd4828d4bef505fc468b11b63188c9753cf2e"
+    },
+    {
       "name": "xo-space",
       "fork": true,
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-08T03:41:47Z",
+      "pushed_at": "2026-12-08T18:27:50Z",
       "sha": "1d902511201b73f0a1dcd87587945c182107abe3"
     }
   ]

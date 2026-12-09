@@ -53,4 +53,4 @@ file.
 
 [`dashboard/src/lib/api/timezone.test.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/lib/api/timezone.test.ts) · code · 1914 bytes
 
-_Generated 2026-12-08 17:18 UTC from `main`._
+_Generated 2026-12-09 19:31 UTC from `main`._
