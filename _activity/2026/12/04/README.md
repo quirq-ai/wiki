@@ -2,7 +2,7 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-439 observed records. commit: 66, issue: 1, pull request: 5, workflow: 367.
+441 observed records. commit: 68, issue: 1, pull request: 5, workflow: 367.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
@@ -254,6 +254,7 @@
 | 12:09:48 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47330983787) | failure |
 | 12:09:38 | [xo-space](../../../repos/xo-space.md) | commit | dwivedi-ai | [storm: a permission mode change applies at the turn&#x27;s end, on the same conversation](https://github.com/quirq-ai/xo-space/commit/b87fc22856dacbb4e6584fe827022eb98c9329f9) |  |
 | 12:05:15 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47330285681) | failure |
+| 12:02:52 | [xo-plugins](../../../repos/xo-plugins.md) | commit | KrishBhimani | [xo-launchpad 0.2.1: name the plugin to the hub when it starts a device login](https://github.com/quirq-ai/xo-plugins/commit/ce856363420df5810a934a3eb5cf0d504f3749da) |  |
 | 12:00:45 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47329633480) | failure |
 | 11:59:52 | [xo-space](../../../repos/xo-space.md) | commit | dwivedi-ai | [Query usage on the thread that runs the request, not the one that built it](https://github.com/quirq-ai/xo-space/commit/7737163ea06ebba817ae1a3d7bf0667801cc0e77) |  |
 | 11:58:23 | [xo-space](../../../repos/xo-space.md) | commit | dwivedi-ai | [contract: name Auto, Auto + XO and Skip; mode changes aren&#x27;t live updates (1.3)](https://github.com/quirq-ai/xo-space/commit/37ebad976f404396852f74277400b8ba6594f81b) |  |
@@ -265,6 +266,7 @@
 | 11:42:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47326971455) | failure |
 | 11:38:08 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47326285626) | failure |
 | 11:33:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47325621310) | failure |
+| 11:29:12 | [xo-plugins](../../../repos/xo-plugins.md) | commit | KrishBhimani | [xo-launchpad 0.2.0: dev MCP address, launchpad skill for every launchpad tool](https://github.com/quirq-ai/xo-plugins/commit/b14d006e72fbdc0b938ee8d9bea297fa3c461666) |  |
 | 11:29:04 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47324951638) | failure |
 | 11:25:01 | [hub](../../../repos/hub.md) | commit | unknown | [README and ARCHITECTURE for one team per hub](https://github.com/quirq-ai/hub/commit/4090e6d96022386376f2ce0f2c69b8a182eb98de) |  |
 | 11:24:33 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/47324244998) | failure |
