@@ -42,4 +42,4 @@ its one layer. Only linux-x86_64 is built so far. Sections: `qq`, `toolchains.py
 
 [`tests/fixtures/xo-space.repo.toml`](https://github.com/quirq-ai/sync/blob/main/tests/fixtures/xo-space.repo.toml) · code · 982 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

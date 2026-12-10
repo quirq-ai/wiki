@@ -21,10 +21,10 @@ Functions: `run`.
 
 ### cli.py
 
-xo: the command line for the XO Cloud core API (dev.xo.builders/api/core/v1, through the xo
-server). Classes: `_Parser`, `_KindOrName`. Functions: `safe_error`.
+"""xo: the command line for the XO Cloud core API (dev.xo.builders/api/core/v1, through the
+xo server).
 
-[`src/xo/cli.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/cli.py) · code · 96437 bytes
+[`src/xo/cli.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/cli.py) · code · 98589 bytes
 
 ### client.py
 
@@ -91,7 +91,7 @@ as a script via `if __name__ == '__main__'`. Functions: `marker_path`, `state_pa
 """xo serve: the server half of xo, holding the Clerk credentials so the CLI never needs
 them.
 
-[`src/xo/server.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/server.py) · code · 150627 bytes
+[`src/xo/server.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/server.py) · code · 165740 bytes
 
 ### services.json
 
@@ -145,4 +145,4 @@ space recorded in your private metadata. Functions: `target`, `dest`, `resolve`,
 
 [`src/xo/workspace.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/workspace.py) · code · 22362 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -41,6 +41,21 @@ type MermaidApi = typeof import("mermaid").default Notable exports: `MermaidDiag
 
 [`app/src/components/mermaid-view.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/components/mermaid-view.tsx) · code · 3579 bytes
 
+### not-found.tsx
+
+/** Whether an error says the place is not on this hub (the module's "There is no …"). */
+export function isMissing(error: string): boolean { return /^there is no
+(project|space)\b/i.test(error.trim()); } Notable exports: `isMissing`, `NotFound`.
+
+[`app/src/components/not-found.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/components/not-found.tsx) · code · 879 bytes
+
+### share-menu.tsx
+
+/** What sharing a place offers: its link, the phone's share sheet, a README badge and its
+activity feed.
+
+[`app/src/components/share-menu.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/components/share-menu.tsx) · code · 2610 bytes
+
 ### slides.tsx
 
 /** * A post's slides as Instants draws them: 4:5 cards on a dark ground tinted * by the
@@ -68,4 +83,4 @@ more. cons Notable exports: `WorkerCard`.
 
 [`app/src/components/worker-card.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/components/worker-card.tsx) · code · 10684 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

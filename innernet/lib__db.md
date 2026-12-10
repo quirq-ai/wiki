@@ -132,4 +132,4 @@ JSON goes in as a string cast in the SQL ($1::jsonb) and comes back parsed.
 
 [`lib/db/types.ts`](https://github.com/quirq-ai/innernet/blob/main/lib/db/types.ts) · code · 2319 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

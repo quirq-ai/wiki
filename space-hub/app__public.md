@@ -6,6 +6,14 @@ Source: [app/public](https://github.com/quirq-ai/space-hub/tree/main/app/public)
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### apple-touch-icon.png
+
+Binary PNG asset (3.3 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`app/public/apple-touch-icon.png`](https://github.com/quirq-ai/space-hub/blob/main/app/public/apple-touch-icon.png) · binary · 3372 bytes
+
 ### copy.js
 
 Copy buttons for command blocks on the hub's server-rendered pages (<div
@@ -67,12 +75,42 @@ paint.
 
 [`app/public/frame.js`](https://github.com/quirq-ai/space-hub/blob/main/app/public/frame.js) · code · 3122 bytes
 
+### icon-192.png
+
+Binary PNG asset (3.5 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`app/public/icon-192.png`](https://github.com/quirq-ai/space-hub/blob/main/app/public/icon-192.png) · binary · 3608 bytes
+
+### icon-512.png
+
+Binary PNG asset (12.3 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`app/public/icon-512.png`](https://github.com/quirq-ai/space-hub/blob/main/app/public/icon-512.png) · binary · 12553 bytes
+
+### manifest.webmanifest
+
+Webmanifest file `manifest.webmanifest`.
+
+[`app/public/manifest.webmanifest`](https://github.com/quirq-ai/space-hub/blob/main/app/public/manifest.webmanifest) · code · 591 bytes
+
 ### mascot.svg
 
 SVG graphic `mascot.svg` (747 bytes). Vector artwork used by the UI, docs, or brand; not
 executable source.
 
 [`app/public/mascot.svg`](https://github.com/quirq-ai/space-hub/blob/main/app/public/mascot.svg) · code · 747 bytes
+
+### og.png
+
+Binary PNG asset (60.8 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`app/public/og.png`](https://github.com/quirq-ai/space-hub/blob/main/app/public/og.png) · binary · 62274 bytes
 
 ### quirq-icon.svg
 
@@ -88,4 +126,4 @@ chat's key.
 
 [`app/public/theme.js`](https://github.com/quirq-ai/space-hub/blob/main/app/public/theme.js) · code · 541 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

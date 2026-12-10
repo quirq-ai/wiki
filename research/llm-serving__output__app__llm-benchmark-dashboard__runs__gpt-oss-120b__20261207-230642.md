@@ -50,4 +50,4 @@ Csv file `users.csv`.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/runs/gpt-oss-120b__20261207-230642/users.csv`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/runs/gpt-oss-120b__20261207-230642/users.csv) · code · 1432 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

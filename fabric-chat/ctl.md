@@ -105,4 +105,4 @@ Functions: `fingerprint`, `own_card`, `lay_card`, `keep_card`, `probe`, `reach`,
 
 [`ctl/workspaces.sh`](https://github.com/quirq-ai/fabric-chat/blob/main/ctl/workspaces.sh) · code · 24689 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

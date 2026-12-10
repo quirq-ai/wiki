@@ -28,7 +28,7 @@ Python module `test_cli.py`. Functions: `run`, `test_no_key_is_one_actionable_li
 `test_redirects_are_never_followed`,
 `test_a_sign_in_redirect_says_the_route_wants_a_browser`, and 126 more. Contains tests.
 
-[`tests/test_cli.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_cli.py) · code · 146667 bytes
+[`tests/test_cli.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_cli.py) · code · 148673 bytes
 
 ### test_github.py
 
@@ -52,20 +52,16 @@ once a day, the update first on the next run, and never a hand-installed xo.
 
 ### test_server.py
 
-xo serve against a fake Clerk Backend API on 127.0.0.1. Classes: `FakeClerk`. Functions:
-`clerk`, `browser_on`, `xo_server`, `call`, `audits`,
-`test_health_needs_no_key_and_no_clerk_call`,
-`test_me_verifies_the_key_and_returns_the_profile`,
-`test_me_with_no_metadata_or_email_says_so`, and 93 more. Contains tests.
+"""xo serve against a fake Clerk Backend API on 127.0.0.1. Contains tests.
 
-[`tests/test_server.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_server.py) · code · 150818 bytes
+[`tests/test_server.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_server.py) · code · 156089 bytes
 
 ### test_server_hub.py
 
 xo serve with the hub on (XO_HUB_URL and XO_HUB_KEY): what xo keeps for a user lives in the
-hub's record, not in Clerk's private metadata. Classes: `FakeHub`.
+hub's record, not in Clerk's private metadata. Classes: `FakeHub`, `_OtherClerk`.
 
-[`tests/test_server_hub.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_server_hub.py) · code · 23282 bytes
+[`tests/test_server_hub.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_server_hub.py) · code · 37112 bytes
 
 ### test_services.py
 
@@ -87,4 +83,4 @@ repositories standing in for GitHub. Classes: `_Client`.
 
 [`tests/test_workspace.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_workspace.py) · code · 23418 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -55,7 +55,7 @@ The hub's app: open-chat's interface over the whole hub. The proxy sends the hub
 here; the module still renders the code views (tree, blob, raw, commits, commit, refs,
 activity) and the guide.
 
-[`cli/src/app.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/app.ts) · code · 13102 bytes
+[`cli/src/app.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/app.ts) · code · 15142 bytes
 
 ### autosync.ts
 
@@ -74,6 +74,14 @@ agent.
 
 [`cli/src/avatar.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/avatar.ts) · code · 5348 bytes
 
+### childenv.ts
+
+git runs on repositories from anywhere: it never sees the xo keys or the admin's token,
+except as SPACEHUB_TOKEN when it pushes into the hub (github.ts and refplan.ts, the web
+service's GitHub sync). Notable exports: `childEnv`.
+
+[`cli/src/childenv.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/childenv.ts) · code · 375 bytes
+
 ### cli.ts
 
 spacehub: the client for a spacehub server, shaped like gh. `auth` manages who you are on
@@ -82,7 +90,7 @@ and agents), and `project` (alias `repo`) manages the git projects inside them. 
 is plain git through git-remote-quirq, on a remote always named quirq that points at a quirq
 URL (quirq://hub.quirq.dev/<space>/<project>).
 
-[`cli/src/cli.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/cli.ts) · code · 76000 bytes
+[`cli/src/cli.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/cli.ts) · code · 78680 bytes
 
 ### compat.ts
 
@@ -129,6 +137,26 @@ passes through here. Notable exports: `deviceSignIn`.
 
 [`cli/src/devicelogin.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/devicelogin.ts) · code · 2999 bytes
 
+### discover.ts
+
+Ways to find and follow the hub's public places (discoverfmt.ts writes them): GET
+/sitemap.xml the hub, its spaces and projects, for search engines GET /-/feed/<space>.atom a
+space's activity as an Atom feed GET /-/feed/<space>/<project>.atom a project's activity GET
+/-/badge/<space>/<project>.svg a README badge: the project's goal progress Everything comes
+from the module's API asked without a session, so it says only what any visitor may read.
+
+[`cli/src/discover.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/discover.ts) · code · 4583 bytes
+
+### discoverfmt.ts
+
+What lets people and search engines find the hub's public places, as plain text: a sitemap,
+an Atom feed of a place's activity, and a README badge. Pure functions of what the module's
+API gives any visitor; discover.ts fetches and serves them. Notable exports: `xmlEscape`,
+`sitemapXml`, `feedTitle`, `atomXml`, `badgeValue`, `badgeSvg`, `SitemapProject`,
+`FeedItem`, and 1 more.
+
+[`cli/src/discoverfmt.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/discoverfmt.ts) · code · 5926 bytes
+
 ### doctor.ts
 
 spacehub doctor: is this machine set up? Where the CLI is installed, whether the shell finds
@@ -155,7 +183,7 @@ refplan's rules (work done on the hub is never thrown away); - GithubSync: keep 
 linked to a GitHub user or organization in step, as the hub admin, on request and every so
 often.
 
-[`cli/src/github.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/github.ts) · code · 14358 bytes
+[`cli/src/github.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/github.ts) · code · 14126 bytes
 
 ### githubsignin.ts
 
@@ -194,7 +222,7 @@ Private inspect configuration belongs only in the snapshot, never in its public 
 restore starts a container here. Notable exports: `captureDeployment`,
 `CaptureDeploymentOptions`, `CaptureDeploymentDeps`.
 
-[`cli/src/instancecapture.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/instancecapture.ts) · code · 17196 bytes
+[`cli/src/instancecapture.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/instancecapture.ts) · code · 17327 bytes
 
 ### instanceconnections.ts
 
@@ -240,6 +268,23 @@ layer preserves and verifies every prepared private byte. Notable exports: `back
 
 [`cli/src/instancevault.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/instancevault.ts) · code · 40364 bytes
 
+### invitelink.ts
+
+Invite links, the parts that need no connection: codes, addresses, the join page and the
+same-site check (invites.ts serves them). Notable exports: `inviteCode`, `originOf`,
+`inviteUrl`, `sessionToken`, `fromHere`, `esc`, `joinPage`, `INVITE_DAYS`, and 3 more.
+
+[`cli/src/invitelink.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/invitelink.ts) · code · 5604 bytes
+
+### invites.ts
+
+Invite links to an org: an owner makes one in the app (POST /-/api/invite), copies the link
+and sends it; whoever opens it signs in with GitHub and joins as a member (the module's
+createSpaceInvite, acceptSpaceInvite and revokeSpaceInvites decide who may and keep the
+limits).
+
+[`cli/src/invites.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/invites.ts) · code · 5581 bytes
+
 ### live.ts
 
 Live pages for the web UI, served by the web service: GET /-/live.js the page script (no
@@ -258,6 +303,16 @@ live.ts. Notable exports: `liveTopic`, `pageParts`, `LIVE_JS`.
 
 [`cli/src/livepage.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/livepage.ts) · code · 2997 bytes
 
+### pagemeta.ts
+
+What a link to the hub shows when it is pasted into Slack, X, WhatsApp, iMessage or a search
+result: a title, one line about the place and a picture. The app's pages are an empty shell
+filled in by script, and link previewers do not run script, so the server writes these tags
+itself. The line comes from what any visitor may read: the module's API asked without a
+session, so a private project or space says nothing about itself.
+
+[`cli/src/pagemeta.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/pagemeta.ts) · code · 6978 bytes
+
 ### permission.ts
 
 The hub refuses with "permission denied: only owners of "quirq" can do this". The CLI adds
@@ -266,12 +321,22 @@ Notable exports: `spacesNamed`, `permissionHelp`, `SpaceOwners`.
 
 [`cli/src/permission.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/permission.ts) · code · 1370 bytes
 
+### reach.ts
+
+Reach: how many people open the hub's pages, which places, from which sites, and how often a
+link to a place is unfurled (a link previewer such as Slack's or WhatsApp's fetching it,
+which means someone just shared it). Counted per day for the last REACH_DAYS days; no
+cookies, no addresses, nothing about who. Hub operators read it at GET /-/api/reach. Kept in
+memory, and in SPACEHUB_REACH_FILE when set, so a restart keeps it.
+
+[`cli/src/reach.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/reach.ts) · code · 4962 bytes
+
 ### refplan.ts
 
 What a GitHub sync changes in one project. Each ref is seen three ways: GitHub's value now
 (G), the hub's value now (H), and GitHub's value at the last sync (L, from ref_sync).
 
-[`cli/src/refplan.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/refplan.ts) · code · 5291 bytes
+[`cli/src/refplan.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/refplan.ts) · code · 5332 bytes
 
 ### remote.ts
 
@@ -280,7 +345,7 @@ quirq://hub.quirq.dev/alice/notes git push quirq main git fetch quirq git starts
 program for any quirq:// URL (and, as git-remote-spacehub, for spacehub:// URLs of older
 clones) and speaks the remote helper protocol on stdin/stdout (see `man gitremote-helpers`).
 
-[`cli/src/remote.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/remote.ts) · code · 11561 bytes
+[`cli/src/remote.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/remote.ts) · code · 11829 bytes
 
 ### rooms.ts
 
@@ -340,22 +405,23 @@ quirq://hub.quirq.dev/alice/notes a project on a named hub quirq://alice/notes a
 the hub you are logged in to (hub.quirq.dev unless you chose another) URLs we write always
 name the host, so a clone keeps working whatever server the CLI is logged in to later.
 
-[`cli/src/url.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/url.ts) · code · 3125 bytes
+[`cli/src/url.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/url.ts) · code · 3570 bytes
 
 ### visitor.ts
 
-Where a visitor who is not signed in lands from the hub's own address (/): the space or
-project SPACEHUB_VISITOR_HOME names, by default quirq/quirq, once it is on this hub; "off"
-keeps the hub's home page for everyone. Signed in, / is the hub's home page as before.
-Notable exports: `visitorHome`, `forgetVisitorLanding`, `visitorLanding`.
+The hub's showcase: the space or project SPACEHUB_VISITOR_HOME names, by default
+quirq/quirq, once it is on this hub ("off": none). A visitor who is not signed in sees the
+hub's welcome page at / with a link to it (the app's home page, told by /-/api/me). With
+SPACEHUB_VISITOR_REDIRECT=1 the visitor is sent straight there instead, as hubs did before
+the welcome page. Signed in, / is the hub's home page as before.
 
-[`cli/src/visitor.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/visitor.ts) · code · 1941 bytes
+[`cli/src/visitor.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/visitor.ts) · code · 2536 bytes
 
 ### web.ts
 
 spacehub web service: the write side of the web UI.
 
-[`cli/src/web.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/web.ts) · code · 44698 bytes
+[`cli/src/web.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/web.ts) · code · 44942 bytes
 
 ### workerclient.ts
 
@@ -378,7 +444,7 @@ everyone in the space follows the worker there.
 
 xo.quirq.dev's door to the hub, served by the web service at /-/api/xo/v1/.
 
-[`cli/src/xo.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/xo.ts) · code · 10301 bytes
+[`cli/src/xo.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/xo.ts) · code · 11732 bytes
 
 ### xosignin.ts
 
@@ -390,4 +456,4 @@ this hub's xo key, answers the Clerk user id and their builder: the builder of t
 
 [`cli/src/xosignin.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/xosignin.ts) · code · 10445 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -2,14 +2,14 @@
 
 # quirq
 
-A small, filesystem-first workspace for quirqy, viewed with [open-chat](https://github.com/sharmasuraj0123/open-chat). This repository contains content, not the Next.js application.
+The quirq team's workspace, run in the open by people and AI agents together. Every workstream is a channel with an owner, an input and one delivered output, and agents such as euler pick up messages, do the work and reply in place.
 
 - GitHub: [https://github.com/quirq-ai/quirq](https://github.com/quirq-ai/quirq)
 - [Activity history](../_activity/repos/quirq.md)
 - Default branch: `main`
 - Primary language (GitHub): HTML
-- Last push: `2026-11-16T03:48:42Z`
-- Snapshot SHA: `86d29864dac3`
+- Last push: `2026-12-10T03:48:49Z`
+- Snapshot SHA: `876b5980f045`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -137,6 +137,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `Chat/quirq-ai-wiki/xo/output` | 1 | [Chat__quirq-ai-wiki__xo__output.md](Chat__quirq-ai-wiki__xo__output.md) |
 | `Chat/quirq-explainer` | 3 | [Chat__quirq-explainer.md](Chat__quirq-explainer.md) |
 | `Chat/quirq-explainer/inputs` | 1 | [Chat__quirq-explainer__inputs.md](Chat__quirq-explainer__inputs.md) |
+| `Chat/quirq-explainer/output` | 1 | [Chat__quirq-explainer__output.md](Chat__quirq-explainer__output.md) |
 | `Chat/sharmasuraj0123` | 2 | [Chat__sharmasuraj0123.md](Chat__sharmasuraj0123.md) |
 | `Chat/tanker-mooring-simulator` | 3 | [Chat__tanker-mooring-simulator.md](Chat__tanker-mooring-simulator.md) |
 | `Chat/tanker-mooring-simulator/output` | 1 | [Chat__tanker-mooring-simulator__output.md](Chat__tanker-mooring-simulator__output.md) |
@@ -146,4 +147,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `Library` | 2 | [Library.md](Library.md) |
 | `Vision` | 2 | [Vision.md](Vision.md) |
 
-_Generated 2026-12-09 19:32 UTC._
+_Generated 2026-12-10 21:30 UTC._

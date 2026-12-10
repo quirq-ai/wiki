@@ -45,7 +45,7 @@ else. Automated test file.
 
 The CLI and hub protocol check (npm test). Automated test file.
 
-[`cli/test/compat.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/compat.test.ts) · code · 4939 bytes
+[`cli/test/compat.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/compat.test.ts) · code · 5359 bytes
 
 ### device.test.ts
 
@@ -59,6 +59,12 @@ Automated test file.
 The CLI's device sign-in against a stand-in hub (npm test). Automated test file.
 
 [`cli/test/devicelogin.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/devicelogin.test.ts) · code · 4163 bytes
+
+### discoverfmt.test.ts
+
+Sitemap, activity feeds and README badges (npm test). Automated test file.
+
+[`cli/test/discoverfmt.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/discoverfmt.test.ts) · code · 3314 bytes
 
 ### dockerfile.test.ts
 
@@ -103,7 +109,7 @@ MAIN_IMAGE = 'sha256:' + '1'.repeat(64), TLS_IMAGE = 'sha256:' + '2'.repeat(64);
 PRIVATE_KEY = 'private-hub-signing-key'; const OAUTH = 'oauth-secret-kept-private'; const
 SERVICES = ['main', 'tls', 'stopped'] Automated test file.
 
-[`cli/test/instancecapture.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/instancecapture.test.ts) · code · 21984 bytes
+[`cli/test/instancecapture.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/instancecapture.test.ts) · code · 22100 bytes
 
 ### instanceconnections.test.ts
 
@@ -152,11 +158,30 @@ InstanceVaultError Automated test file.
 
 [`cli/test/instancevault.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/instancevault.test.ts) · code · 23412 bytes
 
+### invitelink.test.ts
+
+Invite links: codes, addresses, the join page and the same-site check (npm test). Automated
+test file.
+
+[`cli/test/invitelink.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/invitelink.test.ts) · code · 3539 bytes
+
 ### livepage.test.ts
 
 Which pages are live and what the live stream carries (npm test). Automated test file.
 
 [`cli/test/livepage.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/livepage.test.ts) · code · 3451 bytes
+
+### pagemeta.test.ts
+
+Link previews: the tags a pasted link to the hub shows (npm test). Automated test file.
+
+[`cli/test/pagemeta.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/pagemeta.test.ts) · code · 6719 bytes
+
+### reach.test.ts
+
+Reach: page views, unfurls and referring sites per day (npm test). Automated test file.
+
+[`cli/test/reach.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/reach.test.ts) · code · 2976 bytes
 
 ### refplan.test.ts
 
@@ -203,14 +228,13 @@ an operator through the hub to a running machine (npm test). Automated test file
 
 quirq:// URLs and which token goes where (npm test). Automated test file.
 
-[`cli/test/url.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/url.test.ts) · code · 3171 bytes
+[`cli/test/url.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/url.test.ts) · code · 3610 bytes
 
 ### visitor.test.ts
 
-A visitor who is not signed in lands on the hub's front project (npm test). Automated test
-file.
+The hub's showcase, and the old redirect to it, now opt-in (npm test). Automated test file.
 
-[`cli/test/visitor.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/visitor.test.ts) · code · 2625 bytes
+[`cli/test/visitor.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/visitor.test.ts) · code · 3154 bytes
 
 ### workerclient.test.ts
 
@@ -231,7 +255,7 @@ worker/1 and scope tokens like the Agents Hub (npm test). Automated test file.
 The xo API in front of a stand-in for SpacetimeDB's HTTP API (npm test). Automated test
 file.
 
-[`cli/test/xo.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/xo.test.ts) · code · 10229 bytes
+[`cli/test/xo.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/xo.test.ts) · code · 11433 bytes
 
 ### xosignin.test.ts
 
@@ -240,4 +264,4 @@ and for SpacetimeDB's HTTP API (npm test). Automated test file.
 
 [`cli/test/xosignin.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/test/xosignin.test.ts) · code · 12921 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

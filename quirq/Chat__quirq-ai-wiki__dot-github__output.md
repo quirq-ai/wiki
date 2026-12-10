@@ -12,4 +12,4 @@ Markdown page “.github”. The org profile and shared community files.
 
 [`Chat/quirq-ai-wiki/dot-github/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/dot-github/output/one-pager.md) · code · 1930 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

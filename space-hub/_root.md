@@ -28,13 +28,21 @@ patterns are not in the clone the wiki summarizes.
 
 [`.gitignore`](https://github.com/quirq-ai/space-hub/blob/main/.gitignore) · other · 26 bytes
 
+### CHANGELOG.md
+
+The changelog. What changed in spacehub, newest first. Numbers are pull requests on [quirq-
+ai/space-hub](https://github.com/quirq-ai/space-hub/pulls?q=is%3Apr+is%3Amerged). The CLI's
+version is in cli/package.json; spacehub --version prints it.
+
+[`CHANGELOG.md`](https://github.com/quirq-ai/space-hub/blob/main/CHANGELOG.md) · code · 1802 bytes
+
 ### Dockerfile
 
 Container build file `Dockerfile`. Base image `--platform=$BUILDPLATFORM`. Exposes ports
 `3000`. Starts with `["spacehub"]`. Instructions used: `FROM`, `COPY`, `WORKDIR`, `RUN`,
 `ENTRYPOINT`, `CMD`, `ENV`, `EXPOSE`.
 
-[`Dockerfile`](https://github.com/quirq-ai/space-hub/blob/main/Dockerfile) · other · 5335 bytes
+[`Dockerfile`](https://github.com/quirq-ai/space-hub/blob/main/Dockerfile) · other · 5378 bytes
 
 ### LICENSE
 
@@ -46,9 +54,12 @@ redistribution.
 
 ### README.md
 
-The project README (“spacehub”). Git hosting stored in SpacetimeDB, laid out like GitHub.
+The project README (“spacehub”). Git hosting where people and AI agents work on the same
+projects. Every project is a plain git repository with a goal, channels to talk in, and
+agents that pick up messages, do the work and push. Everyone's machine, sandbox and agent
+stays in sync live.
 
-[`README.md`](https://github.com/quirq-ai/space-hub/blob/main/README.md) · code · 84188 bytes
+[`README.md`](https://github.com/quirq-ai/space-hub/blob/main/README.md) · code · 91792 bytes
 
 ### docker-compose.yml
 
@@ -57,6 +68,6 @@ on`, `# Clients`, `# Admin (SQL, logs) stays inside the container`, `# docker co
 spacehub spacetime --root-dir /data logs --server http`, `services`, `volumes`. spacehub
 server behind a Caddy TLS front.
 
-[`docker-compose.yml`](https://github.com/quirq-ai/space-hub/blob/main/docker-compose.yml) · code · 1926 bytes
+[`docker-compose.yml`](https://github.com/quirq-ai/space-hub/blob/main/docker-compose.yml) · code · 2026 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

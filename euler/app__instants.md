@@ -13,4 +13,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`app/instants/project.json`](https://github.com/quirq-ai/euler/blob/main/app/instants/project.json) · code · 584 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

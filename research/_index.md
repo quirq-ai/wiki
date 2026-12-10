@@ -68,4 +68,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `scripts` | 4 | [scripts.md](scripts.md) |
 | `scripts/lib` | 1 | [scripts__lib.md](scripts__lib.md) |
 
-_Generated 2026-12-09 19:32 UTC._
+_Generated 2026-12-10 21:30 UTC._

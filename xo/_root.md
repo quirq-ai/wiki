@@ -40,7 +40,7 @@ Extensionless file `.vercelignore`. Never upload local secrets or build leftover
 
 The agent/workspace instructions (“Agent guide”). Read README.md first.
 
-[`AGENTS.md`](https://github.com/quirq-ai/xo/blob/main/AGENTS.md) · code · 2233 bytes
+[`AGENTS.md`](https://github.com/quirq-ai/xo/blob/main/AGENTS.md) · code · 2573 bytes
 
 ### Dockerfile
 
@@ -60,11 +60,11 @@ product or redistribution.
 
 ### README.md
 
-The project README (“xo”). xo is the command line for the [XO
-Cloud](https://dev.xo.builders) core API. Every endpoint is a command, and xo sends your XO
-API key on each request without ever printing it.
+The project README (“xo”). xo makes spaces you can share. Log in once, make a space, put
+GitHub projects in it, and invite someone to install them. It also creates agent spaces on
+[XO Cloud](https://dev.xo.builders) (Claude Code, Codex, OpenClaw, ...) and wraps gh.
 
-[`README.md`](https://github.com/quirq-ai/xo/blob/main/README.md) · code · 19518 bytes
+[`README.md`](https://github.com/quirq-ai/xo/blob/main/README.md) · code · 2492 bytes
 
 ### app.py
 
@@ -75,11 +75,11 @@ object.
 
 ### pyproject.toml
 
-TOML config `pyproject.toml`. Sections: `build-system`, `project`, `project.optional-
-dependencies`, `project.scripts`, `tool.setuptools.dynamic`,
+TOML config `pyproject.toml`. Sections: `build-system`, `project`, `project.urls`,
+`project.optional-dependencies`, `project.scripts`, `tool.setuptools.dynamic`,
 `tool.setuptools.packages.find`, `tool.setuptools.package-data`, `tool.pytest.ini_options`.
 Python project metadata and tool configuration.
 
-[`pyproject.toml`](https://github.com/quirq-ai/xo/blob/main/pyproject.toml) · code · 880 bytes
+[`pyproject.toml`](https://github.com/quirq-ai/xo/blob/main/pyproject.toml) · code · 1011 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

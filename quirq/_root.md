@@ -54,11 +54,11 @@ redistribution.
 
 ### README.md
 
-The project README (“quirq”). A small, filesystem-first workspace for quirqy, viewed with
-[open-chat](https://github.com/sharmasuraj0123/open-chat). This repository contains content,
-not the Next.js application.
+The project README (“quirq”). The quirq team's workspace, run in the open by people and AI
+agents together. Every workstream is a channel with an owner, an input and one delivered
+output, and agents such as euler pick up messages, do the work and reply in place.
 
-[`README.md`](https://github.com/quirq-ai/quirq/blob/main/README.md) · code · 2741 bytes
+[`README.md`](https://github.com/quirq-ai/quirq/blob/main/README.md) · code · 3597 bytes
 
 ### SPACE.md
 
@@ -66,6 +66,6 @@ Markdown page “quirq”. Run the quirq team's work in the open: every workstre
 with an owner, an input and one delivered output, moved forward by people and agents
 together.
 
-[`SPACE.md`](https://github.com/quirq-ai/quirq/blob/main/SPACE.md) · code · 1839 bytes
+[`SPACE.md`](https://github.com/quirq-ai/quirq/blob/main/SPACE.md) · code · 1869 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

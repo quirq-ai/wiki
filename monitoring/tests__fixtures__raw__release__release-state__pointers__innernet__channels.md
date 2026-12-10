@@ -14,4 +14,4 @@ JSON document `canary.json` whose top-level keys are `commit`, `digest`, `genera
 
 [`tests/fixtures/raw/release/release-state/pointers/innernet/channels/canary.json`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/release/release-state/pointers/innernet/channels/canary.json) · code · 403 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

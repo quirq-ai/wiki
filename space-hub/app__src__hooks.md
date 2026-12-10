@@ -64,7 +64,7 @@ function useMe() { const [me, setMe] = useState(); useEffect(() => { void fetch(
 })).then(setMe).catch(() => setMe({ name: null })); }, []); const profile = useLive>(me?.
 Notable exports: `useMe`, `recentProjects`, `rememberProject`.
 
-[`app/src/hooks/use-me.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/hooks/use-me.ts) · code · 1689 bytes
+[`app/src/hooks/use-me.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/hooks/use-me.ts) · code · 1747 bytes
 
 ### use-workers.ts
 
@@ -76,4 +76,4 @@ Notable exports: `useTaskEvents`.
 
 [`app/src/hooks/use-workers.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/hooks/use-workers.ts) · code · 2392 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

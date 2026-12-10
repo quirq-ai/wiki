@@ -13,4 +13,4 @@ export const revalidate = false Notable exports: `GET`, `generateStaticParams`,
 
 [`src/app/og/docs/[...slug]/route.tsx`](https://github.com/quirq-ai/docs/blob/main/src/app/og/docs/[...slug]/route.tsx) · code · 1335 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

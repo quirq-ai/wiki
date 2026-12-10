@@ -10,10 +10,10 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 /** What someone connected is doing, by presence mode. */ export const MODES: Record = {
 watch: "watching", sync: "syncing", autosync: "editing", agent: "running", app: "in the app"
-} Notable exports: `dayOf`, `keepActivity`, `liveRows`, `mergeActivity`, `MODES`, `FILTERS`,
-`ActivityFilter`, `LiveRow`.
+} Notable exports: `dayOf`, `keepActivity`, `liveRows`, `mergeActivity`, `joinsPush`,
+`groupActivity`, `MODES`, `FILTERS`, and 2 more.
 
-[`app/src/lib/activity.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/lib/activity.ts) · code · 3686 bytes
+[`app/src/lib/activity.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/lib/activity.ts) · code · 5001 bytes
 
 ### agentshub.ts
 
@@ -180,4 +180,4 @@ is a chat turn that ends with the task's marker.
 
 [`app/src/lib/workers.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/lib/workers.ts) · code · 17437 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -40,6 +40,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **marketing**<br>marketing: campaign copy, launch posts and brand assets | public | [`marketing/`](marketing/_index.md) | [marketing](https://github.com/quirq-ai/marketing) |
 | **monitoring** | public | [`monitoring/`](monitoring/_index.md) | [monitoring](https://github.com/quirq-ai/monitoring) |
 | **perf** | public | [`perf/`](perf/_index.md) | [perf](https://github.com/quirq-ai/perf) |
+| **project-films**<br>Sources of the narrated quirq project films on qtube: one folder per film, with script, storyboard, plates, captures and narration. | public | [`project-films/`](project-films/_index.md) | [project-films](https://github.com/quirq-ai/project-films) |
 | **qq** | public | [`qq/`](qq/_index.md) | [qq](https://github.com/quirq-ai/qq) |
 | **quirq** | public | [`quirq/`](quirq/_index.md) | [quirq](https://github.com/quirq-ai/quirq) |
 | **quirq-orbit**<br>The quirq site as an orbit of globes: work, solutions, process, research and notes, with live playable showcases of every public quirq-ai repo. | public | [`quirq-orbit/`](quirq-orbit/_index.md) | [quirq-orbit](https://github.com/quirq-ai/quirq-orbit) |
@@ -72,4 +73,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-09 19:32 UTC._
+_Generated 2026-12-10 21:30 UTC._

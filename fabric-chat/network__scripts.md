@@ -56,4 +56,4 @@ from /work/net.env, which network/generate.mjs writes. Shebang `#!/bin/bash`. Fu
 
 [`network/scripts/lib.sh`](https://github.com/quirq-ai/fabric-chat/blob/main/network/scripts/lib.sh) · code · 1574 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

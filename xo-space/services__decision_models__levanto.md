@@ -20,4 +20,4 @@ Functions: `decide`.
 
 [`services/decision_models/levanto/client.py`](https://github.com/quirq-ai/xo-space/blob/main/services/decision_models/levanto/client.py) · code · 695 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

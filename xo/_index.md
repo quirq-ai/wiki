@@ -8,8 +8,8 @@ product: xo, the command line for the XO Cloud API
 - [Activity history](../_activity/repos/xo.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-10-31T18:08:25Z`
-- Snapshot SHA: `14ae1bd3ba10`
+- Last push: `2026-12-10T00:52:27Z`
+- Snapshot SHA: `e01146c7c6f5`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -17,12 +17,12 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | --- | ---: | --- |
 | (repository root) | 10 | [_root.md](_root.md) |
 | `.github` | 1 | [.github.md](.github.md) |
-| `.github/workflows` | 3 | [.github__workflows.md](.github__workflows.md) |
-| `docs` | 7 | [docs.md](docs.md) |
+| `.github/workflows` | 4 | [.github__workflows.md](.github__workflows.md) |
+| `docs` | 8 | [docs.md](docs.md) |
 | `infra` | 1 | [infra.md](infra.md) |
 | `src` | 0 | [src.md](src.md) |
 | `src/xo` | 19 | [src__xo.md](src__xo.md) |
 | `tests` | 11 | [tests.md](tests.md) |
 | `tests/fixtures` | 2 | [tests__fixtures.md](tests__fixtures.md) |
 
-_Generated 2026-12-09 19:32 UTC._
+_Generated 2026-12-10 21:30 UTC._

@@ -94,7 +94,7 @@ const SPACE_FILE = "SPACE.md"; const SHOWN = 6 Notable exports: `Meter`, `GoalPa
 const kindOf = (detail = "") => detail.startsWith("org") ? "org" :
 detail.startsWith("agent") ? "agent" : "personal" Notable exports: `HomePage`.
 
-[`app/src/pages/home.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/home.tsx) · code · 9120 bytes
+[`app/src/pages/home.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/home.tsx) · code · 9454 bytes
 
 ### instance-recovery.tsx
 
@@ -110,7 +110,7 @@ numbe Notable exports: `InstanceRecoveryPage`, `SubhubConnectionCard`
 
 type ProjectRoute = Extract Notable exports: `ProjectPage`.
 
-[`app/src/pages/project.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/project.tsx) · code · 7952 bytes
+[`app/src/pages/project.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/project.tsx) · code · 8234 bytes
 
 ### runners.tsx
 
@@ -136,7 +136,7 @@ Notable exports: `SettingsPage`.
 const KIND_ICON = { personal: , org: , agent: } as Record Notable exports: `SpacePage`,
 `AgentList`.
 
-[`app/src/pages/space.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/space.tsx) · code · 17640 bytes
+[`app/src/pages/space.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/space.tsx) · code · 19663 bytes
 
 ### subhub.tsx
 
@@ -148,4 +148,11 @@ In Notable exports: `SubhubPage`.
 
 [`app/src/pages/subhub.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/subhub.tsx) · code · 6253 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+### welcome.tsx
+
+const INSTALL = 'd="$(mktemp -d)" && git clone -q --depth 1 https://github.com/quirq-
+ai/space-hub "$d" && "$d/scripts/install-cli.sh"' Notable exports: `Welcome`.
+
+[`app/src/pages/welcome.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/welcome.tsx) · code · 5061 bytes
+
+_Generated 2026-12-10 21:30 UTC from `main`._

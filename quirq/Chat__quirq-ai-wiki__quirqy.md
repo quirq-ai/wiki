@@ -12,4 +12,4 @@ The project README (“quirqy”). euler.
 
 [`Chat/quirq-ai-wiki/quirqy/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/quirqy/README.md) · code · 289 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

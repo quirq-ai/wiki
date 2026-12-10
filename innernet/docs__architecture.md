@@ -42,4 +42,4 @@ document](architecture.md).*.
 
 [`docs/architecture/data.md`](https://github.com/quirq-ai/innernet/blob/main/docs/architecture/data.md) · code · 34618 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

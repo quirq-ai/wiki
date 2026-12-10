@@ -84,4 +84,4 @@ more. Classes: `TokenBody`, `ExchangeBody`.
 
 [`routers/cowork_agent/connectors/vercel.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/connectors/vercel.py) · code · 8729 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

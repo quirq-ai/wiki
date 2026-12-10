@@ -46,4 +46,4 @@ Csv file `users.csv`.
 
 [`runs/phonellm-mini-alpha-2__20261208-081304/users.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/runs/phonellm-mini-alpha-2__20261208-081304/users.csv) · code · 1787 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

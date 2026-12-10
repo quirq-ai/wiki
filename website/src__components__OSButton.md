@@ -12,4 +12,4 @@ Basic usage <OSButton>Click me</OSButton> Notable exports: `OSButton`.
 
 [`src/components/OSButton/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/OSButton/index.tsx) · code · 12205 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

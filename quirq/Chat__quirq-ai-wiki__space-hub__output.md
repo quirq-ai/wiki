@@ -12,4 +12,4 @@ Markdown page “space-hub”. spacehub: git hosting on SpacetimeDB at hub.quirq
 
 [`Chat/quirq-ai-wiki/space-hub/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/space-hub/output/one-pager.md) · code · 2262 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -37,6 +37,13 @@ npm test. Automated test file.
 
 [`module/test/explain.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/explain.test.ts) · code · 9769 bytes
 
+### invite.test.ts
+
+Invite links to an org (createSpaceInvite, acceptSpaceInvite, revokeSpaceInvites), in
+SpacetimeDB's in-process module harness: npm test. Automated test file.
+
+[`module/test/invite.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/invite.test.ts) · code · 4476 bytes
+
 ### runners.test.ts
 
 Runners and workers (private, admin-only): run in SpacetimeDB's in-process module harness:
@@ -72,4 +79,4 @@ needed): npm test. Automated test file.
 
 [`module/test/xo.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/xo.test.ts) · code · 7898 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

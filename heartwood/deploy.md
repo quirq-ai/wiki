@@ -13,4 +13,4 @@ front of the container.
 
 [`deploy/Caddyfile`](https://github.com/quirq-ai/heartwood/blob/main/deploy/Caddyfile) · other · 536 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

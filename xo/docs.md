@@ -21,6 +21,13 @@ the Clerk Secret Key so the CLI never needs it. Standard library only. Setup is 
 
 [`docs/architecture.md`](https://github.com/quirq-ai/xo/blob/main/docs/architecture.md) · code · 48457 bytes
 
+### demo.svg
+
+SVG graphic `demo.svg` (3.0 KB). Vector artwork used by the UI, docs, or brand; not
+executable source.
+
+[`docs/demo.svg`](https://github.com/quirq-ai/xo/blob/main/docs/demo.svg) · code · 3108 bytes
+
 ### deploy-vercel.md
 
 Markdown page “Deploy the xo server on Vercel and test it”. The xo server (xo serve, see
@@ -29,14 +36,14 @@ app.py, which serves the same routes as a Python function, on Python 3.12 (pinne
 .python-version). Vercel's GitHub integration deploys it: every commit on main goes to
 production by itself, so every merge to main ships xo.quirq.dev.
 
-[`docs/deploy-vercel.md`](https://github.com/quirq-ai/xo/blob/main/docs/deploy-vercel.md) · code · 24161 bytes
+[`docs/deploy-vercel.md`](https://github.com/quirq-ai/xo/blob/main/docs/deploy-vercel.md) · code · 27278 bytes
 
 ### guide.md
 
 Markdown page “xo user guide”. xo is one command line for two XO services and GitHub. One xo
 login logs you in to all of them.
 
-[`docs/guide.md`](https://github.com/quirq-ai/xo/blob/main/docs/guide.md) · code · 25740 bytes
+[`docs/guide.md`](https://github.com/quirq-ai/xo/blob/main/docs/guide.md) · code · 44694 bytes
 
 ### quickstart.md
 
@@ -50,7 +57,7 @@ guide](guide.md) lists the commands.
 
 Markdown page “xo server mode”. One package, two deployments.
 
-[`docs/server.md`](https://github.com/quirq-ai/xo/blob/main/docs/server.md) · code · 44835 bytes
+[`docs/server.md`](https://github.com/quirq-ai/xo/blob/main/docs/server.md) · code · 51166 bytes
 
 ### test-xo-server.sh
 
@@ -59,4 +66,4 @@ deployed Shebang `#!/usr/bin/env bash`. Functions: `pass`, `fail`, `xo`, `expect
 
 [`docs/test-xo-server.sh`](https://github.com/quirq-ai/xo/blob/main/docs/test-xo-server.sh) · code · 8229 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

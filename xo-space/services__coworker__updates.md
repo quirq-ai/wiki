@@ -24,4 +24,4 @@ hand Shebang `#!/usr/bin/env bash`. Functions: `state`, `finish`, `before`, `aft
 
 [`services/coworker/updates/runner.sh`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/runner.sh) · code · 7427 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

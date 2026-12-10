@@ -16,4 +16,4 @@ consumed by the surrounding app or tooling.
 
 [`tests/golden/connect.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/golden/connect.json) · code · 9636 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

@@ -16,4 +16,4 @@ exports: `POST`, `dynamic`.
 
 [`app/api/journeys/[slug]/recording/route.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/api/journeys/[slug]/recording/route.ts) · code · 2881 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

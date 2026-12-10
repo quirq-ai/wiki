@@ -20,4 +20,4 @@ a Next.js app (App Router or Next APIs).
 
 [`app/p/[slug]/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/p/[slug]/page.tsx) · code · 8094 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

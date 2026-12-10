@@ -13,7 +13,7 @@ h).toISOString(); let nextId = 1; const item = (kind: string, agent: string, id 
 String(nextId++)) => ({ id, at: at(2026, 11, 2), agent, kind, path: "quirq/quirq", subject:
 "refs/heads/main", text: "", count: 1, oid: "" }) Automated test file.
 
-[`app/test/activity.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/test/activity.test.ts) · code · 3707 bytes
+[`app/test/activity.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/test/activity.test.ts) · code · 4906 bytes
 
 ### agentshub.test.ts
 
@@ -34,7 +34,7 @@ path.split("/").pop()!, path, kind, extension: kind === "file" ? path.split(".")
 
 const id = "ab".repeat(16) Automated test file.
 
-[`app/test/instance-recovery.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/test/instance-recovery.test.ts) · code · 5770 bytes
+[`app/test/instance-recovery.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/test/instance-recovery.test.ts) · code · 6431 bytes
 
 ### instants.test.ts
 
@@ -104,4 +104,4 @@ assert.deepEq Automated test file.
 
 [`app/test/workers.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/test/workers.test.ts) · code · 11702 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

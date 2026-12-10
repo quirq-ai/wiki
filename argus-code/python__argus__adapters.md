@@ -32,4 +32,4 @@ Adapter registry. Functions: `register`, `available_adapters`, `registered_adapt
 
 [`python/argus/adapters/registry.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/adapters/registry.py) · code · 804 bytes
 
-_Generated 2026-12-09 19:31 UTC from `main`._
+_Generated 2026-12-10 21:29 UTC from `main`._

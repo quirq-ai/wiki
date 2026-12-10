@@ -19,4 +19,4 @@ Subprocess command-runner utility. Classes: `CommandResult`. Functions: `run`, `
 
 [`utils/commands.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/utils/commands.py) · code · 10291 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

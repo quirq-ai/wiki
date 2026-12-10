@@ -20,4 +20,4 @@ export const metadata: Metadata = { title: "Introduction" } Notable exports: `Pa
 
 [`src/app/docs/page.tsx`](https://github.com/quirq-ai/ui/blob/main/src/app/docs/page.tsx) · code · 301 bytes
 
-_Generated 2026-12-09 19:32 UTC from `main`._
+_Generated 2026-12-10 21:30 UTC from `main`._

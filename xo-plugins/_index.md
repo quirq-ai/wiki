@@ -8,8 +8,8 @@ Claude Code plugin: XO Launchpad MCP and Agents Hub skills
 - [Activity history](../_activity/repos/xo-plugins.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-09T08:35:32Z`
-- Snapshot SHA: `361fd4828d4b`
+- Last push: `2026-12-10T16:40:50Z`
+- Snapshot SHA: `3950305078cf`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -18,10 +18,15 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | (repository root) | 2 | [_root.md](_root.md) |
 | `.claude-plugin` | 1 | [.claude-plugin.md](.claude-plugin.md) |
 | `plugins` | 0 | [plugins.md](plugins.md) |
-| `plugins/xo-launchpad-dev` | 1 | [plugins__xo-launchpad-dev.md](plugins__xo-launchpad-dev.md) |
-| `plugins/xo-launchpad-dev/.claude-plugin` | 1 | [plugins__xo-launchpad-dev__.claude-plugin.md](plugins__xo-launchpad-dev__.claude-plugin.md) |
-| `plugins/xo-launchpad-dev/skills` | 0 | [plugins__xo-launchpad-dev__skills.md](plugins__xo-launchpad-dev__skills.md) |
-| `plugins/xo-launchpad-dev/skills/agents-hub` | 2 | [plugins__xo-launchpad-dev__skills__agents-hub.md](plugins__xo-launchpad-dev__skills__agents-hub.md) |
-| `plugins/xo-launchpad-dev/skills/launchpad` | 1 | [plugins__xo-launchpad-dev__skills__launchpad.md](plugins__xo-launchpad-dev__skills__launchpad.md) |
+| `plugins/xo` | 1 | [plugins__xo.md](plugins__xo.md) |
+| `plugins/xo-dev` | 1 | [plugins__xo-dev.md](plugins__xo-dev.md) |
+| `plugins/xo-dev/.claude-plugin` | 1 | [plugins__xo-dev__.claude-plugin.md](plugins__xo-dev__.claude-plugin.md) |
+| `plugins/xo-dev/skills` | 0 | [plugins__xo-dev__skills.md](plugins__xo-dev__skills.md) |
+| `plugins/xo-dev/skills/agents-hub` | 2 | [plugins__xo-dev__skills__agents-hub.md](plugins__xo-dev__skills__agents-hub.md) |
+| `plugins/xo-dev/skills/launchpad` | 1 | [plugins__xo-dev__skills__launchpad.md](plugins__xo-dev__skills__launchpad.md) |
+| `plugins/xo/.claude-plugin` | 1 | [plugins__xo__.claude-plugin.md](plugins__xo__.claude-plugin.md) |
+| `plugins/xo/skills` | 0 | [plugins__xo__skills.md](plugins__xo__skills.md) |
+| `plugins/xo/skills/agents-hub` | 2 | [plugins__xo__skills__agents-hub.md](plugins__xo__skills__agents-hub.md) |
+| `plugins/xo/skills/launchpad` | 1 | [plugins__xo__skills__launchpad.md](plugins__xo__skills__launchpad.md) |
 
-_Generated 2026-12-09 19:32 UTC._
+_Generated 2026-12-10 21:30 UTC._
