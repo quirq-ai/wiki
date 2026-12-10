@@ -2,10 +2,135 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-340 observed records. commit: 23, issue: 8, pull request: 5, workflow: 304.
+476 observed records. commit: 76, issue: 8, pull request: 16, workflow: 376.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
+| 23:59:52 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48434984779) | failure |
+| 23:55:20 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48434285632) | failure |
+| 23:52:42 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48434255739) | success |
+| 23:52:31 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48434255728) | success |
+| 23:50:48 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48433591547) | failure |
+| 23:50:25 | [space-hub](../../../repos/space-hub.md) | commit | quirq-gates | [Redact SPACEHUB\_XO\_EXTRA\_KEYS, each key alone, from instance capture errors](https://github.com/quirq-ai/space-hub/commit/47886785e4e7151cc01b96e149b2e7dc0d018533) |  |
+| 23:46:17 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48432887586) | failure |
+| 23:45:03 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48433044571) | success |
+| 23:44:54 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48433044530) | success |
+| 23:44:44 | [space-hub](../../../repos/space-hub.md) | commit | quirq-gates | [Keep the xo keys out of the GitHub sync&#x27;s git; say what an extra key can do](https://github.com/quirq-ai/space-hub/commit/d9d5e444d26837f0a94d935515b4250252232026) |  |
+| 23:41:53 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48432185785) | failure |
+| 23:37:15 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48431467497) | failure |
+| 23:32:43 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48430743719) | failure |
+| 23:32:20 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48431063093) | success |
+| 23:32:08 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Cap cloud spaces per account before open sign-up](https://github.com/quirq-ai/xo/actions/runs/48431063125) | success |
+| 23:28:13 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48430019295) | failure |
+| 23:23:42 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48429283711) | failure |
+| 23:22:47 | [space-hub](../../../repos/space-hub.md) | commit | quirq-gates | [xo API: let a second xo server in with its own key (SPACEHUB\_XO\_EXTRA\_KEYS)](https://github.com/quirq-ai/space-hub/commit/62ab50946d56e3e52ad59af0be61d2bfebfb24d2) |  |
+| 23:19:11 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48428526746) | failure |
+| 23:14:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48427761620) | failure |
+| 23:10:09 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48427000282) | failure |
+| 23:05:38 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48426225354) | failure |
+| 23:05:13 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [inkling-2-mini MMLU-Pro: say thinking cannot be switched off and 130 answers ran out in reasoning](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/48e6d3b00c32cf6c8d062d825bbbcc2113121eb7) |  |
+| 23:04:59 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add inkling-2-mini MMLU-Pro result: 80.1%](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/98370e1422129fbf537082866adaf29b0016fc18) |  |
+| 23:01:06 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48425464956) | failure |
+| 22:56:34 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48424703075) | failure |
+| 22:52:01 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48423925938) | failure |
+| 22:50:37 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add inkling-2-mini serving run: 1M-token context, 3,924 tok/s peak output](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/5ebcce5f4dcd95fa1104aedf9691d01035ff08d4) |  |
+| 22:47:30 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48423145136) | failure |
+| 22:42:59 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48422354065) | failure |
+| 22:41:18 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Make the CLI an npm package: npm install --global spacehub](https://github.com/quirq-ai/space-hub/pull/88) | merged |
+| 22:41:18 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Make the CLI an npm package: npm install --global spacehub (#88)](https://github.com/quirq-ai/space-hub/commit/1b62920ba288bfcb7b89828a447312378741ea33) |  |
+| 22:38:27 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48421559739) | failure |
+| 22:33:57 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48420745637) | failure |
+| 22:29:24 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48419938403) | failure |
+| 22:26:17 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Invite links: an org owner shares a link, whoever opens it joins with GitHub](https://github.com/quirq-ai/space-hub/pull/87) | merged |
+| 22:26:16 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Invite links: an org owner shares a link, whoever opens it joins with GitHub (#87)](https://github.com/quirq-ai/space-hub/commit/1851276ea4f07cc7d4eea0a47129236856b5a6c9) |  |
+| 22:25:32 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Welcome page for signed-out visitors at /](https://github.com/quirq-ai/space-hub/pull/85) | merged |
+| 22:25:31 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Welcome page for signed-out visitors at / (#85)](https://github.com/quirq-ai/space-hub/commit/9be0bf5f5fbd72b2384b4eab730a0a4b9e5ff058) |  |
+| 22:25:09 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Files and folders get their own shareable address](https://github.com/quirq-ai/space-hub/pull/86) | merged |
+| 22:25:09 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Files and folders get their own shareable address (#86)](https://github.com/quirq-ai/space-hub/commit/e9ce9c1ab3e1ea69ddbeb0627a94a235e5bc9a7e) |  |
+| 22:24:54 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48419105096) | failure |
+| 22:20:23 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48418277754) | failure |
+| 22:15:51 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48417391320) | failure |
+| 22:12:09 | [space-hub](../../../repos/space-hub.md) | commit | claude | [Keep the invite link styles beside the other space styles](https://github.com/quirq-ai/space-hub/commit/567e07f1055cb9fabc5870d1dc3ccabc44a560a9) |  |
+| 22:12:00 | [space-hub](../../../repos/space-hub.md) | commit | claude | [Note the files address on its own line in app.ts&#x27;s route list](https://github.com/quirq-ai/space-hub/commit/7abcf6b72cfbb65f1cfc914aabdc9f0f06c25afc) |  |
+| 22:12:00 | [space-hub](../../../repos/space-hub.md) | commit | claude | [Merge remote-tracking branch &#x27;origin/main&#x27; into claude/invite-links](https://github.com/quirq-ai/space-hub/commit/3ca39e66607d94d7099ac8d73c28729499709fd6) |  |
+| 22:11:19 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48416617062) | failure |
+| 22:09:51 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Show models 8 at a time on every list, with rings for models 9-16](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/b5c122c128b5c35cec254cfcb9f381c859a64cb9) |  |
+| 22:09:49 | [space-hub](../../../repos/space-hub.md) | commit | claude | [Merge remote-tracking branch &#x27;origin/main&#x27; into claude/visitor-landing](https://github.com/quirq-ai/space-hub/commit/605d8c61eb188ca92a008b31b2e4d63deab65fd0) |  |
+| 22:09:08 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Activity: fold an agent&#x27;s routine pushes into one line](https://github.com/quirq-ai/space-hub/pull/84) | merged |
+| 22:09:07 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Activity: fold an agent&#x27;s routine pushes into one line (#84)](https://github.com/quirq-ai/space-hub/commit/30d4eab78cebb87a1d2fa99fbd5d2d14e5e052f8) |  |
+| 22:08:58 | [space-hub](../../../repos/space-hub.md) | commit | claude | [Merge remote-tracking branch &#x27;origin/main&#x27; into claude/file-links](https://github.com/quirq-ai/space-hub/commit/4958f1298522e379f89b2b22b527e51cad2df4d1) |  |
+| 22:08:44 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [README: pitch, screenshot and quickstart first](https://github.com/quirq-ai/space-hub/pull/83) | merged |
+| 22:08:43 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [README: open with what spacehub is, a screenshot, a 3-command quickstart and what you get (#83)](https://github.com/quirq-ai/space-hub/commit/29baad9e57205b5984d82054916c46e2e4dac1d8) |  |
+| 22:08:13 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Link previews: description, Open Graph and X card tags on every page, plus robots.txt](https://github.com/quirq-ai/space-hub/pull/82) | merged |
+| 22:08:12 | [space-hub](../../../repos/space-hub.md) | commit | sharmasuraj0123 | [Link previews: description, Open Graph and X card tags on every app page, plus robots.txt (#82)](https://github.com/quirq-ai/space-hub/commit/6544f77eb5331fc93b54e3ad826eee43fed4964b) |  |
+| 22:06:48 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48415775682) | failure |
+| 22:02:15 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48414934544) | failure |
+| 21:57:43 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48414115073) | failure |
+| 21:53:12 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48413300743) | failure |
+| 21:48:42 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48412458216) | failure |
+| 21:45:53 | [wiki](../../../repos/wiki.md) | workflow | quirq-gates | [Daily repository sizes](https://github.com/quirq-ai/wiki/actions/runs/48412562731) | success |
+| 21:45:48 | [wiki](../../../repos/wiki.md) | commit | github-actions\[bot\] | [\[wiki-bot\] record repository sizes](https://github.com/quirq-ai/wiki/commit/ecf8a468938c14b20acf68eba884561efbe02ffc) |  |
+| 21:44:28 | [gardener](../../../repos/gardener.md) | commit | github-actions\[bot\] | [tree-status: innernet open, website open, xo-space open, xo open](https://github.com/quirq-ai/gardener/commit/e12a9e94cd7540e13f421013d49bd64d7a271a16) |  |
+| 21:44:09 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48411613075) | failure |
+| 21:42:22 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo-postsubmit c5c4fce5f87f64c42e9ffe316cc0c87e79a91af2](https://github.com/quirq-ai/xo/actions/runs/48411761494) | success |
+| 21:40:21 | [xo](../../../repos/xo.md) | pull request | sharmasuraj0123 | [xo share: print a message to send the person you invited](https://github.com/quirq-ai/xo/pull/100) | merged |
+| 21:40:18 | [xo](../../../repos/xo.md) | commit | sharmasuraj0123 | [xo share: print a message to send the person you invited (#100)](https://github.com/quirq-ai/xo/commit/c5c4fce5f87f64c42e9ffe316cc0c87e79a91af2) |  |
+| 21:39:38 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48410773447) | failure |
+| 21:38:46 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo share: print a message to send the person you invited](https://github.com/quirq-ai/xo/actions/runs/48411044371) | success |
+| 21:38:39 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo share: print a message to send the person you invited](https://github.com/quirq-ai/xo/actions/runs/48411044363) | success |
+| 21:35:08 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48409915897) | failure |
+| 21:32:08 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo share: print a message to send the person you invited](https://github.com/quirq-ai/xo/actions/runs/48409783663) | success |
+| 21:31:53 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo share: print a message to send the person you invited](https://github.com/quirq-ai/xo/actions/runs/48409783617) | success |
+| 21:31:17 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48407039140) | success |
+| 21:30:49 | [gardener](../../../repos/gardener.md) | commit | github-actions\[bot\] | [tree-status: innernet open, website open, xo-space open, xo open](https://github.com/quirq-ai/gardener/commit/9fbde656b5e845e10676106904cff1343dd7d099) |  |
+| 21:30:35 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48409056614) | failure |
+| 21:29:18 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo-postsubmit 9d29bf793b818c720ca29a891d9bba0d1d94e737](https://github.com/quirq-ai/xo/actions/runs/48409254314) | success |
+| 21:28:35 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48407039186) | success |
+| 21:27:01 | [xo](../../../repos/xo.md) | pull request | sharmasuraj0123 | [README: start, make a space and share it on the first screen](https://github.com/quirq-ai/xo/pull/99) | merged |
+| 21:26:58 | [xo](../../../repos/xo.md) | commit | sharmasuraj0123 | [README: start, make a space and share it on the first screen (#99)](https://github.com/quirq-ai/xo/commit/9d29bf793b818c720ca29a891d9bba0d1d94e737) |  |
+| 21:26:08 | [quirq](../../../repos/quirq.md) | workflow | sharmasuraj0123 | [quirq-explainer: build the interactive explainer and tick its outcome](https://github.com/quirq-ai/quirq/actions/runs/48409045306) | success |
+| 21:26:04 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48408186428) | failure |
+| 21:25:53 | [quirq](../../../repos/quirq.md) | commit | unknown | [quirq-explainer: build the interactive explainer and tick its outcome](https://github.com/quirq-ai/quirq/commit/271717bb977233fe548311cf4226315f636652ff) |  |
+| 21:25:05 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [README: start, make a space and share it on the first screen](https://github.com/quirq-ai/xo/actions/runs/48408486119) | success |
+| 21:24:59 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [README: start, make a space and share it on the first screen](https://github.com/quirq-ai/xo/actions/runs/48408486157) | success |
+| 21:22:36 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Make the CLI an npm package: npm install --global spacehub](https://github.com/quirq-ai/space-hub/commit/f2668cc135607cb8ab91578147cb5e2160782f72) |  |
+| 21:21:34 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48407319201) | failure |
+| 21:21:03 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [PR screenshots (removed in the next commit)](https://github.com/quirq-ai/space-hub/commit/cb3e6f0a2e7cbc6ac59d14f54f95a44c62b56057) |  |
+| 21:21:03 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Remove PR screenshots](https://github.com/quirq-ai/space-hub/commit/c0516f1c2fac09788df3e237d5895808f98e498b) |  |
+| 21:21:00 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Invite links: an org owner shares a link, whoever opens it joins with GitHub](https://github.com/quirq-ai/space-hub/commit/c029d640a5fa1c2c69cc55f9cc4685b19fde562b) |  |
+| 21:20:40 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [README: start, make a space and share it on the first screen](https://github.com/quirq-ai/xo/actions/runs/48407622194) | success |
+| 21:20:34 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [README: start, make a space and share it on the first screen](https://github.com/quirq-ai/xo/actions/runs/48407622159) | success |
+| 21:19:42 | [perf](../../../repos/perf.md) | workflow | quirq-gates | [perf-publish](https://github.com/quirq-ai/perf/actions/runs/48407776778) | success |
+| 21:19:18 | [perf](../../../repos/perf.md) | workflow | quirq-gates | [perf](https://github.com/quirq-ai/perf/actions/runs/48407583978) | success |
+| 21:17:31 | [xo-space](../../../repos/xo-space.md) | pull request | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/pull/308) | open |
+| 21:17:27 | [gardener](../../../repos/gardener.md) | commit | github-actions\[bot\] | [tree-status: innernet open, website open, xo-space open, xo open](https://github.com/quirq-ai/gardener/commit/157da8d05e856a5fa672b61da8deeb3904284faf) |  |
+| 21:17:02 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48406440868) | failure |
+| 21:15:50 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48405424239) | cancelled |
+| 21:15:49 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48405424256) | cancelled |
+| 21:15:33 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48407038977) | skipped |
+| 21:15:21 | [xo-space](../../../repos/xo-space.md) | commit | claude | [docs(readme): trim the demo GIF to 4.0 MB](https://github.com/quirq-ai/xo-space/commit/e59b86492960a73fc03bc431fc92df9e0816248e) |  |
+| 21:14:58 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [xo-postsubmit 78306ae2982581aaafb5be173e39648d10d9e711](https://github.com/quirq-ai/xo/actions/runs/48406486808) | success |
+| 21:14:38 | [wiki](../../../repos/wiki.md) | workflow | quirq-gates | [Daily activity index](https://github.com/quirq-ai/wiki/actions/runs/48405127306) | failure |
+| 21:14:32 | [wiki](../../../repos/wiki.md) | commit | github-actions\[bot\] | [\[wiki-bot\] batch public repository activity](https://github.com/quirq-ai/wiki/commit/e93160cf28e4951814eb9c5b3e28f68a02c964b6) |  |
+| 21:14:17 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [PR screenshots (removed in the next commit)](https://github.com/quirq-ai/space-hub/commit/d24cc702702b5fe3ee150386b718b32b2c528dfb) |  |
+| 21:14:17 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Remove PR screenshots](https://github.com/quirq-ai/space-hub/commit/c7f4f088ffdbeaba2ddc8699416a966e716fe307) |  |
+| 21:14:15 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Files and folders get their own address: /&lt;space&gt;/&lt;project&gt;/files/&lt;path&gt;](https://github.com/quirq-ai/space-hub/commit/6a663e0bf0d60d2632962624e607285dfabfb9ef) |  |
+| 21:12:53 | [gardener](../../../repos/gardener.md) | commit | github-actions\[bot\] | [tree-status: innernet open, website open, xo-space open, xo open](https://github.com/quirq-ai/gardener/commit/1ab548f7209cefda1f0a5291d20db9ee0af5d63c) |  |
+| 21:12:41 | [xo](../../../repos/xo.md) | pull request | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag](https://github.com/quirq-ai/xo/pull/98) | merged |
+| 21:12:39 | [xo](../../../repos/xo.md) | commit | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag (#98)](https://github.com/quirq-ai/xo/commit/78306ae2982581aaafb5be173e39648d10d9e711) |  |
+| 21:12:32 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48405570453) | failure |
+| 21:11:19 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag](https://github.com/quirq-ai/xo/actions/runs/48405828061) | success |
+| 21:11:14 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag](https://github.com/quirq-ai/xo/actions/runs/48405827993) | success |
+| 21:09:18 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Remove PR screenshots](https://github.com/quirq-ai/space-hub/commit/a6baf179ccc692eac7b160f180c242f6ac985159) |  |
+| 21:09:18 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [PR screenshots (removed in the next commit)](https://github.com/quirq-ai/space-hub/commit/3d5e0aa7f0cdc235442e621e8d2eec02a44ae103) |  |
+| 21:09:14 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Welcome page for signed-out visitors at /](https://github.com/quirq-ai/space-hub/commit/5bbba2ec6a327cd44c4375d90aae2f5df33ccc6b) |  |
+| 21:08:01 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48404699259) | failure |
+| 21:07:35 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag](https://github.com/quirq-ai/xo/actions/runs/48405056345) | success |
+| 21:07:30 | [xo](../../../repos/xo.md) | workflow | sharmasuraj0123 | [Publish quirq-xo to PyPI on a v\* tag](https://github.com/quirq-ai/xo/actions/runs/48405056405) | success |
+| 21:07:12 | [xo-space](../../../repos/xo-space.md) | workflow | sharmasuraj0123 | [docs(readme): open with a demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/actions/runs/48405424432) | skipped |
+| 21:06:52 | [xo-space](../../../repos/xo-space.md) | commit | claude | [docs(readme): open with a 25-second demo GIF; add a social preview image](https://github.com/quirq-ai/xo-space/commit/94b12cd0c76c49dca30179c8b079cf9b9c810a9e) |  |
+| 21:06:23 | [quirq](../../../repos/quirq.md) | workflow | sharmasuraj0123 | [SPACE.md: shorter simulator outcome line (the public link is in README)](https://github.com/quirq-ai/quirq/actions/runs/48405242785) | success |
+| 21:06:09 | [quirq](../../../repos/quirq.md) | commit | unknown | [SPACE.md: shorter simulator outcome line (the public link is in README)](https://github.com/quirq-ai/quirq/commit/52c4d407428e29a20c5055f2958722f783392861) |  |
 | 21:06:02 | [space-hub](../../../repos/space-hub.md) | pull request | sharmasuraj0123 | [Activity: fold an agent&#x27;s routine pushes into one line](https://github.com/quirq-ai/space-hub/pull/84) | open |
 | 21:05:49 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [Remove PR screenshots](https://github.com/quirq-ai/space-hub/commit/9b4f7572e19b49ad6f78e72b065898f5d53843ef) |  |
 | 21:05:49 | [space-hub](../../../repos/space-hub.md) | commit | unknown | [PR screenshots (removed in the next commit)](https://github.com/quirq-ai/space-hub/commit/3399268b264ece06034ce5a08e777072700c7e20) |  |
@@ -98,6 +223,7 @@
 | 16:36:03 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48350122327) | failure |
 | 16:31:33 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48349149572) | failure |
 | 16:27:03 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48348181681) | failure |
+| 16:26:39 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add qwen3.5-4b SWE-bench Verified Mini: 17 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/9afde224c1b5567541214a3dc12fbe70829ac36c) |  |
 | 16:22:30 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48347217249) | failure |
 | 16:17:57 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48346246642) | failure |
 | 16:13:24 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48345284124) | failure |
@@ -106,6 +232,7 @@
 | 15:59:50 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48342400013) | failure |
 | 15:55:18 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48341449242) | failure |
 | 15:50:48 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48340503409) | failure |
+| 15:50:36 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add phonellm-mini-alpha-2 SWE-bench Verified Mini: 3 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/0aa77f896581217322011fb27a10412d48c01eb7) |  |
 | 15:46:15 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48339548076) | failure |
 | 15:41:43 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48338593609) | failure |
 | 15:37:16 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48337636414) | failure |
@@ -136,6 +263,7 @@
 | 14:02:13 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48318140348) | failure |
 | 13:57:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48317288592) | failure |
 | 13:53:10 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48316434375) | failure |
+| 13:51:10 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Coding tab: add stopped-on-format column and a note on reading the gap below Qwen4](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/5cfe1f24ff31f16be459711d6defd26bcd88841f) |  |
 | 13:48:37 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48315583508) | failure |
 | 13:44:06 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48314735124) | failure |
 | 13:39:34 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48313898897) | failure |
@@ -143,6 +271,7 @@
 | 13:30:34 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48312218581) | failure |
 | 13:26:04 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48311379441) | failure |
 | 13:21:30 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48310547683) | failure |
+| 13:18:31 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add qwen3.5-9b SWE-bench Verified Mini: 17 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/364090913b2d8ebabc8374be5540f1d265a46174) |  |
 | 13:17:00 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48309719825) | failure |
 | 13:12:27 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48308906312) | failure |
 | 13:07:57 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48308098039) | failure |
@@ -152,6 +281,7 @@
 | 12:49:50 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48304873380) | failure |
 | 12:45:19 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48304077456) | failure |
 | 12:40:48 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48303291445) | failure |
+| 12:36:28 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add gemma-4-26b-a4b SWE-bench Verified Mini: 17 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/fb87972cd8207c14d566d41f72266b97683fc3c7) |  |
 | 12:36:15 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48302511305) | failure |
 | 12:31:44 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48301726759) | failure |
 | 12:27:14 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48300936107) | failure |
@@ -170,10 +300,14 @@
 | 11:37:27 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48292482333) | failure |
 | 11:32:55 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48291705062) | failure |
 | 11:28:26 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48290944766) | failure |
+| 11:28:24 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add qwen3.6-35b-a3b-fp8 SWE-bench Verified Mini: 14 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/fb75ace91ea5b29cca25157e909895f69cf927bb) |  |
 | 11:23:54 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48290178310) | failure |
 | 11:19:22 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48289408823) | failure |
 | 11:14:52 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48288644650) | failure |
+| 11:12:21 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add gpt-oss-20b SWE-bench Verified Mini: 1 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/dbb0d8d9e0f8409ebd0c3ddaa89ef735e8b03822) |  |
 | 11:10:20 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48287866476) | failure |
+| 11:09:33 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Coding: show each model&#x27;s best SWE-bench mode (text or tool calls)](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/f1e689ddbd7c23573b71c6a11913a807f7711244) |  |
+| 11:08:17 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add gpt-oss-120b SWE-bench Verified Mini: 12 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/75e16ddae2feae9889cc52087969f5a4b6809bd9) |  |
 | 11:05:49 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48287080065) | failure |
 | 11:01:17 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48286309576) | failure |
 | 10:56:46 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48285548989) | failure |
@@ -323,6 +457,7 @@
 | 01:28:15 | [xo-cowork-api](../../../repos/xo-cowork-api.md) | workflow | KrishBhimani | [ci: import-parity smoke test + ruff lint workflow](https://github.com/quirq-ai/xo-cowork-api/actions/runs/28449227088) | success |
 | 01:26:58 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48204268223) | failure |
 | 01:22:25 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48203603817) | failure |
+| 01:18:12 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add qwen4-35b-a3b SWE-bench Verified Mini: 35 of 50 resolved](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/611a29fe28d52acdceb6149cfa8b4bb838c49eac) |  |
 | 01:17:55 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48202937738) | failure |
 | 01:13:23 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48202275784) | failure |
 | 01:08:52 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48201619811) | failure |
@@ -334,6 +469,7 @@
 | 00:41:44 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48197633060) | failure |
 | 00:37:13 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48196958954) | failure |
 | 00:32:42 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48196272052) | failure |
+| 00:29:57 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Add a Coding tab for SWE-bench Verified Mini (no runs yet)](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/91580eafd8276e5ffea3974726860437ccdebb2f) |  |
 | 00:28:11 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48195600548) | failure |
 | 00:23:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/48194912449) | failure |
 | 00:21:44 | [release](../../../repos/release.md) | workflow | github-actions\[bot\] | [canary](https://github.com/quirq-ai/release/actions/runs/48195024652) | success |
