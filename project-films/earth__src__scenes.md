@@ -108,4 +108,4 @@ the height follows the crop). X and Y map page pixels to screen pixels for callo
 
 [`earth/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/earth/src/scenes/_kit.mjs) · code · 3891 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

@@ -23,4 +23,4 @@ reach each other, only the hub.
 
 [`plugins/xo/skills/agents-hub/connect-hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo/skills/agents-hub/connect-hub.mjs) · code · 7445 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

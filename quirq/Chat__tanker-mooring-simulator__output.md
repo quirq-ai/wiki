@@ -13,4 +13,4 @@ dynamics.
 
 [`Chat/tanker-mooring-simulator/output/index.html`](https://github.com/quirq-ai/quirq/blob/main/Chat/tanker-mooring-simulator/output/index.html) · code · 46719 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

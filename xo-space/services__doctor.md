@@ -114,4 +114,4 @@ Are XO's own logs in the shape this version expects? Classes: `Drift`. Functions
 
 [`services/doctor/storage_shape.py`](https://github.com/quirq-ai/xo-space/blob/main/services/doctor/storage_shape.py) · code · 7203 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

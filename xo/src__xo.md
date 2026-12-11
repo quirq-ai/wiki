@@ -145,4 +145,4 @@ space recorded in your private metadata. Functions: `target`, `dest`, `resolve`,
 
 [`src/xo/workspace.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/workspace.py) · code · 22362 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

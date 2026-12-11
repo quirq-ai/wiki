@@ -167,4 +167,4 @@ routes: `GET /api/chat/worktrees`, `POST /api/chat/worktrees/{chat_id}/{thread_t
 
 [`routers/cowork_agent/storm/worktrees.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/worktrees.py) · code · 3295 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

@@ -27,4 +27,4 @@ Hermes usage — SQLite reader, dashboard aggregator, and sync aggregator. Funct
 
 [`services/cowork_agent/adapters/hermes/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/hermes/usage/reader.py) · code · 29171 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

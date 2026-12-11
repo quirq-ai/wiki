@@ -87,4 +87,4 @@ Page coordinates below are CSS pixels of those pages.
 
 [`quitter/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/quitter/src/scenes/_kit.mjs) · code · 4022 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

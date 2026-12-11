@@ -23,4 +23,4 @@ IconArrowUpRight } from '@posthog/icons' import ContextMenu, { ContextMenuItemPr
 
 [`src/components/Link/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/Link/index.tsx) · code · 4200 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

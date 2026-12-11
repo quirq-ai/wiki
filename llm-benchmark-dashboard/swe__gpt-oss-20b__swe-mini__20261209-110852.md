@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/gpt-oss-20b__swe-mini__20261209-110852/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/gpt-oss-20b__swe-mini__20261209-110852/results.csv) · code · 7569 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:32 UTC from `main`._

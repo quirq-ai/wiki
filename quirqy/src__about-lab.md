@@ -137,4 +137,4 @@ document-label`, and 15 more. Defines or consumes CSS custom properties (design 
 
 [`src/about-lab/style.css`](https://github.com/quirq-ai/quirqy/blob/quirq/src/about-lab/style.css) · code · 16582 bytes
 
-_Generated 2026-12-10 21:30 UTC from `quirq`._
+_Generated 2026-12-11 22:33 UTC from `quirq`._

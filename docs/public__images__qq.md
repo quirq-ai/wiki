@@ -14,4 +14,4 @@ generated blobs.
 
 [`public/images/qq/how-it-fits.png`](https://github.com/quirq-ai/docs/blob/main/public/images/qq/how-it-fits.png) · binary · 109188 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

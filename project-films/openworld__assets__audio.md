@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`openworld/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/audio/audio.json) · code · 4290 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

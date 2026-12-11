@@ -64,4 +64,4 @@ Python module `test_project_update.py`.
 
 [`tests/project/test_project_update.py`](https://github.com/quirq-ai/sync/blob/main/tests/project/test_project_update.py) · code · 5980 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

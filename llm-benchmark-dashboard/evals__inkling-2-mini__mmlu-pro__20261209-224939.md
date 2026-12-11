@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/inkling-2-mini__mmlu-pro__20261209-224939/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/inkling-2-mini__mmlu-pro__20261209-224939/subjects.csv) · code · 584 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:32 UTC from `main`._

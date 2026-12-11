@@ -78,4 +78,4 @@ bar and router. CLI bins: `galileo`. Scripts: `demo`, `start`, `sample`, `test`.
 
 [`package.json`](https://github.com/quirq-ai/galileo/blob/main/package.json) · code · 601 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

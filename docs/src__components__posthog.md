@@ -29,4 +29,4 @@ const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN Notable exports
 
 [`src/components/posthog/provider.tsx`](https://github.com/quirq-ai/docs/blob/main/src/components/posthog/provider.tsx) · code · 756 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

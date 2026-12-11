@@ -42,4 +42,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `module/test` | 10 | [module__test.md](module__test.md) |
 | `scripts` | 5 | [scripts.md](scripts.md) |
 
-_Generated 2026-12-10 21:30 UTC._
+_Generated 2026-12-11 22:33 UTC._

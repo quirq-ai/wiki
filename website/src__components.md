@@ -15,4 +15,4 @@ Notable exports: `LanguageAlternate`, `SEO`.
 
 [`src/components/seo.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/seo.tsx) · code · 4500 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

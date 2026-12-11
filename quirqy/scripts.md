@@ -21,4 +21,4 @@ file.
 
 [`scripts/repository-build.test.js`](https://github.com/quirq-ai/quirqy/blob/quirq/scripts/repository-build.test.js) · code · 5236 bytes
 
-_Generated 2026-12-10 21:30 UTC from `quirq`._
+_Generated 2026-12-11 22:33 UTC from `quirq`._

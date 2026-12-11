@@ -13,4 +13,4 @@ Python module `test_greet.py`. Functions: `test_greets_by_name`,
 
 [`tests/fixtures/canary_app/tests/test_greet.py`](https://github.com/quirq-ai/release/blob/main/tests/fixtures/canary_app/tests/test_greet.py) · code · 443 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

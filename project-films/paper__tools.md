@@ -23,4 +23,4 @@ run of moves, one pointer up). Coordinates are CSS px in a 1600 x 1000 viewport.
 
 [`paper/tools/steps.mjs`](https://github.com/quirq-ai/project-films/blob/main/paper/tools/steps.mjs) · code · 6407 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

@@ -28,4 +28,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `memory/working` | 1 | [memory__working.md](memory__working.md) |
 | `server` | 6 | [server.md](server.md) |
 
-_Generated 2026-12-10 21:30 UTC._
+_Generated 2026-12-11 22:32 UTC._

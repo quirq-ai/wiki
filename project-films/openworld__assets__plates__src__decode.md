@@ -39,4 +39,4 @@ Python module `rsrc.py`. Classes: `R`, `Res`.
 
 [`openworld/assets/plates/src/decode/rsrc.py`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/plates/src/decode/rsrc.py) · code · 4081 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

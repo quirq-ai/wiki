@@ -14,4 +14,4 @@ generated blobs.
 
 [`llm-serving/output/report/2026-12-07-qwen4-serving-benchmark/dashboard.png`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/report/2026-12-07-qwen4-serving-benchmark/dashboard.png) · binary · 417282 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

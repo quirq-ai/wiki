@@ -30,4 +30,4 @@ side. Notable exports: `toolCallsByDay`.
 
 [`dashboard/src/features/tools/toolsOverTime.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/tools/toolsOverTime.ts) · code · 1449 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

@@ -41,4 +41,4 @@ executable source.
 
 [`kurukshetra/assets/plates/flow.svg`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/plates/flow.svg) · code · 43398 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

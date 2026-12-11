@@ -8,7 +8,7 @@ Claude Code plugin: XO Launchpad MCP and Agents Hub skills
 - [Activity history](../_activity/repos/xo-plugins.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-10T16:40:50Z`
+- Last push: `2026-12-11T22:09:24Z`
 - Snapshot SHA: `3950305078cf`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -29,4 +29,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `plugins/xo/skills/agents-hub` | 2 | [plugins__xo__skills__agents-hub.md](plugins__xo__skills__agents-hub.md) |
 | `plugins/xo/skills/launchpad` | 1 | [plugins__xo__skills__launchpad.md](plugins__xo__skills__launchpad.md) |
 
-_Generated 2026-12-10 21:30 UTC._
+_Generated 2026-12-11 22:33 UTC._

@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/devstral-small-2-24b__swe-mini__20261210-040231/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/devstral-small-2-24b__swe-mini__20261210-040231/results.csv) · code · 6808 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:32 UTC from `main`._

@@ -93,4 +93,4 @@ machines see it).
 
 [`research/video.mjs`](https://github.com/quirq-ai/instants/blob/main/research/video.mjs) · code · 20845 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:32 UTC from `main`._

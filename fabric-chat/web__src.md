@@ -140,4 +140,4 @@ used here. Notable exports: `Org`, `Workspace`, `NetworkInfo`, `Role`, `SessionU
 
 [`web/src/types.ts`](https://github.com/quirq-ai/fabric-chat/blob/main/web/src/types.ts) · code · 4830 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

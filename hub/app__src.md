@@ -71,4 +71,4 @@ properties (design tokens).
 
 [`app/src/shell.css`](https://github.com/quirq-ai/hub/blob/main/app/src/shell.css) · code · 25465 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

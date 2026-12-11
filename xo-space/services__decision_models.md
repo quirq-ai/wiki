@@ -36,4 +36,4 @@ turn what came back into a :class:Reply. Classes: `Reply`. Functions: `post`.
 
 [`services/decision_models/transport.py`](https://github.com/quirq-ai/xo-space/blob/main/services/decision_models/transport.py) · code · 2140 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

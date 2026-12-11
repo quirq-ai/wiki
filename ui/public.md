@@ -20,4 +20,4 @@ executable source.
 
 [`public/icons.svg`](https://github.com/quirq-ai/ui/blob/main/public/icons.svg) · code · 5031 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

@@ -13,4 +13,4 @@ through the adapter in CI. Sections: `qq`, `toolchains.node`, `[targets`.
 
 [`examples/node-app/infra/repo.toml`](https://github.com/quirq-ai/recipes/blob/main/examples/node-app/infra/repo.toml) · code · 731 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

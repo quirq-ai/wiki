@@ -1,0 +1,24 @@
+<!-- quirq-wiki-generated repo=project-films dir=wildfire/assets/audio/music/library -->
+
+# project-films / wildfire/assets/audio/music/library
+
+Source: [wildfire/assets/audio/music/library](https://github.com/quirq-ai/project-films/tree/main/wildfire/assets/audio/music/library) in [project-films](https://github.com/quirq-ai/project-films).
+
+Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
+
+### innernet.json
+
+JSON document `innernet.json` whose top-level keys are `file`, `title`, `about`, `source`,
+`sections`. Structured data consumed by the surrounding app or tooling.
+
+[`wildfire/assets/audio/music/library/innernet.json`](https://github.com/quirq-ai/project-films/blob/main/wildfire/assets/audio/music/library/innernet.json) · code · 3112 bytes
+
+### innernet.mp3
+
+Binary MP3 asset (3.9 MB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`wildfire/assets/audio/music/library/innernet.mp3`](https://github.com/quirq-ai/project-films/blob/main/wildfire/assets/audio/music/library/innernet.mp3) · binary · 4051950 bytes
+
+_Generated 2026-12-11 22:33 UTC from `main`._

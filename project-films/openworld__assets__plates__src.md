@@ -79,4 +79,4 @@ up, wheels of 0.435 m on a 2.20 m wheelbase, the headlight cone (32°, 80 m).
 
 [`openworld/assets/plates/src/truck.mjs`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/plates/src/truck.mjs) · code · 6596 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

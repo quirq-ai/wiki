@@ -34,4 +34,4 @@ executable source.
 
 [`hub/assets/plates/remote.svg`](https://github.com/quirq-ai/project-films/blob/main/hub/assets/plates/remote.svg) · code · 12266 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

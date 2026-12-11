@@ -13,4 +13,4 @@ executable source.
 
 [`src/brand/quirq-mark.svg`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/brand/quirq-mark.svg) · code · 328 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:32 UTC from `main`._

@@ -15,4 +15,4 @@ Next APIs).
 
 [`src/app/docs/[[...slug]]/page.tsx`](https://github.com/quirq-ai/docs/blob/main/src/app/docs/[[...slug]]/page.tsx) · code · 2496 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

@@ -13,4 +13,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`app/quitter/project.json`](https://github.com/quirq-ai/euler/blob/main/app/quitter/project.json) · code · 580 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

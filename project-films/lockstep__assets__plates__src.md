@@ -75,4 +75,4 @@ project settings, at 60 ticks a second (sim.gd:20, scripts/net/proto.gd:37).
 
 [`lockstep/assets/plates/src/same.mjs`](https://github.com/quirq-ai/project-films/blob/main/lockstep/assets/plates/src/same.mjs) · code · 4748 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

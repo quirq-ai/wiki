@@ -106,4 +106,4 @@ never the mount's clip. Notable exports: `still`, `SHOT`, `CALLOUT_CSS`, `KEYED_
 
 [`openworld/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/openworld/src/scenes/_kit.mjs) · code · 2476 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

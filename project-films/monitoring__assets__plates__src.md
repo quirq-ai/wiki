@@ -75,4 +75,4 @@ raw.githubusercontent.com with no token, and the GitHub API with a read-only tok
 
 [`monitoring/assets/plates/src/sources.mjs`](https://github.com/quirq-ai/project-films/blob/main/monitoring/assets/plates/src/sources.mjs) · code · 5374 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

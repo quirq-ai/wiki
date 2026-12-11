@@ -26,4 +26,4 @@ return '$' + n.toFixed(3); return '$' + n.toFixed(4); } Notable exports: `usd`, 
 
 [`dashboard/src/lib/format/format.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/lib/format/format.ts) · code · 2076 bytes
 
-_Generated 2026-12-10 21:29 UTC from `main`._
+_Generated 2026-12-11 22:31 UTC from `main`._

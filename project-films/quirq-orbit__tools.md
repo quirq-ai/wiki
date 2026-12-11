@@ -32,4 +32,4 @@ Runnable as a script via `if __name__ == '__main__'`. Functions: `frames`, `hue`
 
 [`quirq-orbit/tools/track.py`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/tools/track.py) · code · 4318 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

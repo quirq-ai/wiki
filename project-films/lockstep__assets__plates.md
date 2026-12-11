@@ -34,4 +34,4 @@ executable source.
 
 [`lockstep/assets/plates/same.svg`](https://github.com/quirq-ai/project-films/blob/main/lockstep/assets/plates/same.svg) · code · 12139 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

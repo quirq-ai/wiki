@@ -14,4 +14,4 @@ Router or Next APIs).
 
 [`src/app/preview/[name]/page.tsx`](https://github.com/quirq-ai/ui/blob/main/src/app/preview/[name]/page.tsx) · code · 1293 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._

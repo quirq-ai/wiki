@@ -41,4 +41,4 @@ executable source.
 
 [`openworld/assets/plates/truck.svg`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/plates/truck.svg) · code · 14319 bytes
 
-_Generated 2026-12-10 21:30 UTC from `main`._
+_Generated 2026-12-11 22:33 UTC from `main`._
