@@ -339,14 +339,14 @@
     },
     {
       "archived": false,
-      "bytes": 5469908,
+      "bytes": 6530988,
       "default_branch": "main",
       "error": null,
-      "files": 175,
+      "files": 187,
       "fork": false,
-      "github_kb": 1372,
+      "github_kb": 1619,
       "repo": "llm-benchmark-dashboard",
-      "sha": "1eab10bc2ee073bcb7f40614b0b94bcdc49ec793",
+      "sha": "a1dabf287aedcdf324e2817cfba5ac8310919e5a",
       "truncated": false
     },
     {
@@ -387,14 +387,14 @@
     },
     {
       "archived": false,
-      "bytes": 2463268464,
+      "bytes": 2498078747,
       "default_branch": "main",
       "error": null,
-      "files": 7054,
+      "files": 7320,
       "fork": false,
-      "github_kb": 2077892,
+      "github_kb": 2103877,
       "repo": "project-films",
-      "sha": "12ef9b2b7765e678ede3b953dc7fcf697674355a",
+      "sha": "668b6940efadd2bc5032124e24486d0e590721ca",
       "truncated": false
     },
     {
@@ -488,7 +488,7 @@
       "error": null,
       "files": 55,
       "fork": false,
-      "github_kb": 452,
+      "github_kb": 458,
       "repo": "release",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
       "truncated": false
@@ -639,14 +639,14 @@
     },
     {
       "archived": false,
-      "bytes": 33715462,
+      "bytes": 37194860,
       "default_branch": "main",
       "error": null,
-      "files": 2440,
+      "files": 3137,
       "fork": false,
-      "github_kb": 16784,
+      "github_kb": 17700,
       "repo": "wiki",
-      "sha": "69bece95e17dfd0760ab46f83d58ed65d1da530a",
+      "sha": "73015e94bd6e7f072da5a13c5caf79e469d35ceb",
       "truncated": false
     },
     {
@@ -687,12 +687,24 @@
     },
     {
       "archived": false,
+      "bytes": 377615603,
+      "default_branch": "main",
+      "error": null,
+      "files": 1827,
+      "fork": false,
+      "github_kb": 87247,
+      "repo": "xo-landing",
+      "sha": "3173e4532e5c3bb37803fde5f9f3bd9c3fdc973d",
+      "truncated": false
+    },
+    {
+      "archived": false,
       "bytes": 32848,
       "default_branch": "main",
       "error": null,
       "files": 13,
       "fork": false,
-      "github_kb": 45,
+      "github_kb": 57,
       "repo": "xo-plugins",
       "sha": "3950305078cf053bedd124cb2e281523c3530a5c",
       "truncated": false
@@ -704,21 +716,21 @@
       "error": null,
       "files": 1277,
       "fork": true,
-      "github_kb": 27042,
+      "github_kb": 28067,
       "repo": "xo-space",
       "sha": "1d902511201b73f0a1dcd87587945c182107abe3",
       "truncated": false
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-10T23:34:45Z",
+  "taken_at": "2026-12-11T23:56:41Z",
   "totals": {
-    "bytes": 2768808728,
+    "bytes": 3185775092,
     "complete": true,
-    "files": 16893,
+    "files": 19695,
     "github_complete": true,
-    "github_kb": 3160950,
+    "github_kb": 3276388,
     "left_out": 0,
-    "repos": 59
+    "repos": 60
   }
 }
