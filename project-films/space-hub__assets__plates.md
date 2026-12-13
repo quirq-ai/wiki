@@ -27,4 +27,4 @@ executable source.
 
 [`space-hub/assets/plates/sync.svg`](https://github.com/quirq-ai/project-films/blob/main/space-hub/assets/plates/sync.svg) · code · 10967 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

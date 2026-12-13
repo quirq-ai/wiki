@@ -99,4 +99,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`xo-claude-plugin/package.json`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/package.json) · code · 781 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

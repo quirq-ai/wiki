@@ -27,4 +27,4 @@ executable source.
 
 [`tech-atlas/assets/plates/onefile.svg`](https://github.com/quirq-ai/project-films/blob/main/tech-atlas/assets/plates/onefile.svg) · code · 30093 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

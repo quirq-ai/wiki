@@ -70,4 +70,4 @@ generated blobs.
 
 [`xo-docs/assets/captures/space-ui-overview@2x.png`](https://github.com/quirq-ai/project-films/blob/main/xo-docs/assets/captures/space-ui-overview@2x.png) · binary · 490024 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

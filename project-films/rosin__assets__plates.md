@@ -41,4 +41,4 @@ executable source.
 
 [`rosin/assets/plates/tone.svg`](https://github.com/quirq-ai/project-films/blob/main/rosin/assets/plates/tone.svg) · code · 27040 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

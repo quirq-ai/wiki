@@ -28,4 +28,4 @@ executable source.
 
 [`public/images/logos/microsoft.svg`](https://github.com/quirq-ai/xo-landing/blob/main/public/images/logos/microsoft.svg) · code · 6252 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

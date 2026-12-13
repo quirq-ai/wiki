@@ -81,4 +81,4 @@ tests/collector/test_pipeline_codex.py:35-36).
 
 [`argus-code/assets/plates/src/transcripts.mjs`](https://github.com/quirq-ai/project-films/blob/main/argus-code/assets/plates/src/transcripts.mjs) · code · 4001 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

@@ -69,4 +69,4 @@ Control docs; README.md:23-24).
 
 [`claude-code/assets/plates/src/path.mjs`](https://github.com/quirq-ai/project-films/blob/main/claude-code/assets/plates/src/path.mjs) · code · 5862 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

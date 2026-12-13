@@ -66,4 +66,4 @@ stage: ONE CONTINUOUS SHOT.
 
 [`quirq-ai/assets/plates/src/stage.mjs`](https://github.com/quirq-ai/project-films/blob/main/quirq-ai/assets/plates/src/stage.mjs) · code · 3934 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._

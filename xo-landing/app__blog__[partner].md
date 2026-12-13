@@ -14,4 +14,4 @@ partner })); } Notable exports: `generateStaticParams`, `generateMetadata`,
 
 [`app/blog/[partner]/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/blog/[partner]/page.tsx) · code · 901 bytes
 
-_Generated 2026-12-11 22:33 UTC from `main`._
+_Generated 2026-12-13 20:30 UTC from `main`._
