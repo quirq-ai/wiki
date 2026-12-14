@@ -14,9 +14,9 @@ Extensionless file `.gitattributes`. text=auto eol=lf.
 
 ### README.md
 
-The project README (“XO plugins for Claude Code”). A Claude Code marketplace, xo, with XO's
-plugins.
+The project README (“XO plugins for Claude Code and Codex”). A marketplace, xo, with XO's
+plugins. For Codex, see [Codex](#codex).
 
-[`README.md`](https://github.com/quirq-ai/xo-plugins/blob/main/README.md) · code · 2770 bytes
+[`README.md`](https://github.com/quirq-ai/xo-plugins/blob/main/README.md) · code · 3214 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

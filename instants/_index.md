@@ -67,4 +67,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `scripts` | 4 | [scripts.md](scripts.md) |
 | `vendor` | 2 | [vendor.md](vendor.md) |
 
-_Generated 2026-12-13 20:29 UTC._
+_Generated 2026-12-14 23:40 UTC._

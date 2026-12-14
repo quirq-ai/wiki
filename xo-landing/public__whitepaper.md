@@ -36,4 +36,4 @@ JSON document `vectors.json` whose top-level keys are `source`, `canonical`, `no
 
 [`public/whitepaper/vectors.json`](https://github.com/quirq-ai/xo-landing/blob/main/public/whitepaper/vectors.json) · code · 22843 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

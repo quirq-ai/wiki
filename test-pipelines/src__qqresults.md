@@ -110,4 +110,4 @@ Verdicts, computed mechanically from Results (plan §5.4). Functions: `by_test`,
 
 [`src/qqresults/verdict.py`](https://github.com/quirq-ai/test-pipelines/blob/main/src/qqresults/verdict.py) · code · 1957 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

@@ -12,4 +12,4 @@ The project README (“web”).
 
 [`tests/fixtures/quirq/web/README.md`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/quirq/web/README.md) · code · 6 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

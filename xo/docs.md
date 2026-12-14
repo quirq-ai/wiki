@@ -36,7 +36,7 @@ app.py, which serves the same routes as a Python function, on Python 3.12 (pinne
 .python-version). Vercel's GitHub integration deploys it: every commit on main goes to
 production by itself, so every merge to main ships xo.quirq.dev.
 
-[`docs/deploy-vercel.md`](https://github.com/quirq-ai/xo/blob/main/docs/deploy-vercel.md) · code · 27278 bytes
+[`docs/deploy-vercel.md`](https://github.com/quirq-ai/xo/blob/main/docs/deploy-vercel.md) · code · 28762 bytes
 
 ### guide.md
 
@@ -57,7 +57,7 @@ guide](guide.md) lists the commands.
 
 Markdown page “xo server mode”. One package, two deployments.
 
-[`docs/server.md`](https://github.com/quirq-ai/xo/blob/main/docs/server.md) · code · 51166 bytes
+[`docs/server.md`](https://github.com/quirq-ai/xo/blob/main/docs/server.md) · code · 54493 bytes
 
 ### test-xo-server.sh
 
@@ -66,4 +66,4 @@ deployed Shebang `#!/usr/bin/env bash`. Functions: `pass`, `fail`, `xo`, `expect
 
 [`docs/test-xo-server.sh`](https://github.com/quirq-ai/xo/blob/main/docs/test-xo-server.sh) · code · 8229 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

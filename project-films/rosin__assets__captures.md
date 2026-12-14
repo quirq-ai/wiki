@@ -86,4 +86,4 @@ blobs.
 
 [`rosin/assets/captures/turn.mp4`](https://github.com/quirq-ai/project-films/blob/main/rosin/assets/captures/turn.mp4) · binary · 24235965 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

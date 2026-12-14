@@ -8,8 +8,8 @@ XO&nbsp;·&nbsp;Web
 - [Activity history](../_activity/repos/xo-landing.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-11T15:56:03Z`
-- Snapshot SHA: `3173e4532e5c`
+- Last push: `2026-12-14T07:28:33Z`
+- Snapshot SHA: `bbaedc4d8095`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -160,4 +160,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `public/whitepaper` | 4 | [public__whitepaper.md](public__whitepaper.md) |
 | `styles` | 1 | [styles.md](styles.md) |
 
-_Generated 2026-12-13 20:30 UTC._
+_Generated 2026-12-14 23:42 UTC._

@@ -68,4 +68,4 @@ remote named hub (cli/src/url.ts:11), so origin stays free for GitHub (README:37
 
 [`hub/assets/plates/src/remote.mjs`](https://github.com/quirq-ai/project-films/blob/main/hub/assets/plates/src/remote.mjs) · code · 5759 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

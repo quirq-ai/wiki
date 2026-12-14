@@ -31,4 +31,4 @@ Txt file `xo-quickstart.txt`. The xo commands in quirq-ai/xo docs/quickstart.md 
 
 [`tests/fixtures/xo-quickstart.txt`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/xo-quickstart.txt) · code · 485 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

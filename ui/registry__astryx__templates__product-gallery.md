@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports:
 
 [`registry/astryx/templates/product-gallery/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/product-gallery/page.tsx) · code · 5411 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

@@ -29,4 +29,4 @@ distributed through a shadcn registry.", icons: { icon: "/favicon.svg" }, } Nota
 
 [`src/app/layout.tsx`](https://github.com/quirq-ai/ui/blob/main/src/app/layout.tsx) · code · 596 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

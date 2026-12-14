@@ -66,4 +66,4 @@ Notable exports: `useTaskEvents`.
 
 [`app/src/hooks/use-workers.ts`](https://github.com/quirq-ai/hub/blob/main/app/src/hooks/use-workers.ts) · code · 2392 bytes
 
-_Generated 2026-12-13 20:29 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

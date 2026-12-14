@@ -30,4 +30,4 @@ https://isoglow.dev/demo/anatomy#tf.
 
 [`Chat/quirq-explainer/chat.log.jsonl`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-explainer/chat.log.jsonl) · code · 1987 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

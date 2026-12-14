@@ -13,4 +13,4 @@ JSON document `preferences.json` whose top-level keys are `version`, `preference
 
 [`film/.media/preferences.json`](https://github.com/quirq-ai/innernet/blob/main/film/.media/preferences.json) · code · 567 bytes
 
-_Generated 2026-12-13 20:29 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

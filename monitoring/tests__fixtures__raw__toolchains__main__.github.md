@@ -15,4 +15,4 @@ still merge on green CI and review alone.
 
 [`tests/fixtures/raw/toolchains/main/.github/CODEOWNERS`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/toolchains/main/.github/CODEOWNERS) · other · 472 bytes
 
-_Generated 2026-12-13 20:29 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

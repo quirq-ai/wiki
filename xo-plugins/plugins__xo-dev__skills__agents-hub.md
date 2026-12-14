@@ -13,14 +13,14 @@ user's own Agents Hub (a cloud sandbox that can work on GitHub as the user), and
 them later. Use when the user asks to run work in the background or on their hub, or asks
 about their hub tasks.
 
-[`plugins/xo-dev/skills/agents-hub/SKILL.md`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/skills/agents-hub/SKILL.md) · code · 5721 bytes
+[`plugins/xo-dev/skills/agents-hub/SKILL.md`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/skills/agents-hub/SKILL.md) · code · 4100 bytes
 
-### connect-hub.mjs
+### hub.mjs
 
-Connect Claude Code to the user's Agents Hub with the hub's device login. It works wherever
-this runs (a laptop, a cloud workspace, SSH): the browser and this script never need to
-reach each other, only the hub.
+Talk to the user's Agents Hub: connect with the hub's device login, then start and follow
+tasks. Every call goes through this script, so it runs the same in any shell (PowerShell,
+bash, zsh) and the hub token never passes through the shell or the conversation.
 
-[`plugins/xo-dev/skills/agents-hub/connect-hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/skills/agents-hub/connect-hub.mjs) · code · 7445 bytes
+[`plugins/xo-dev/skills/agents-hub/hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/skills/agents-hub/hub.mjs) · code · 12396 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

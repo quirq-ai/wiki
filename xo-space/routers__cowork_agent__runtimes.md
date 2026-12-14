@@ -22,4 +22,4 @@ Classes: `ActionBody`.
 
 [`routers/cowork_agent/runtimes/lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtimes/lifecycle.py) · code · 3601 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

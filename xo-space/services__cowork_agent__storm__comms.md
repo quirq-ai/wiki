@@ -97,4 +97,4 @@ state. Functions: `read_memory`, `update_memory`, `add_todo`, `update_todo`, `li
 
 [`services/cowork_agent/storm/comms/work.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/work.py) · code · 29363 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

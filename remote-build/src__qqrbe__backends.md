@@ -26,4 +26,4 @@ Functions: `create`.
 
 [`src/qqrbe/backends/local.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/backends/local.py) · code · 1408 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

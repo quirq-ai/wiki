@@ -50,4 +50,4 @@ a3b,24,0,39.6,0.61,170.9,174.6,174.0,0.037,0.058,0.061,5.73,5.75,1.27,3.92,184,2
 
 [`runs/nemotron-3.5-lightning-30b-a3b__20261210-214805/users.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/runs/nemotron-3.5-lightning-30b-a3b__20261210-214805/users.csv) · code · 1895 bytes
 
-_Generated 2026-12-13 20:29 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`fabric-chat-node/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/src/script.mjs) · code · 2579 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

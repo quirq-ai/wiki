@@ -21,4 +21,4 @@ tooling.
 
 [`launchpad/xo/company.json`](https://github.com/quirq-ai/fabric-chat/blob/main/launchpad/xo/company.json) · code · 388 bytes
 
-_Generated 2026-12-13 20:28 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

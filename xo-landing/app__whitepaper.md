@@ -15,4 +15,4 @@ read it as a human here, or as a machine at /ai.", } Notable exports: `Whitepape
 
 [`app/whitepaper/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/whitepaper/page.tsx) · code · 939 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

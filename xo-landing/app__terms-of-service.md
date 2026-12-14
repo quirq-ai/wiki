@@ -14,4 +14,4 @@ into a Next.js app (App Router or Next APIs).
 
 [`app/terms-of-service/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/terms-of-service/page.tsx) · code · 28963 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

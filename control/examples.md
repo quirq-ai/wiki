@@ -38,4 +38,4 @@ surrounding app or tooling.
 
 [`examples/controller.json`](https://github.com/quirq-ai/control/blob/main/examples/controller.json) · code · 340 bytes
 
-_Generated 2026-12-13 20:28 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

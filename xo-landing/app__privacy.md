@@ -12,6 +12,6 @@ import { Callout, ContactCard, KeyTerm, LegalPage, List, Section, Subheading, Te
 "@/components/legal/legal-page" Notable exports: `PrivacyPolicyPage`, `metadata`. Wired into
 a Next.js app (App Router or Next APIs).
 
-[`app/privacy/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/privacy/page.tsx) · code · 25923 bytes
+[`app/privacy/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/privacy/page.tsx) · code · 25927 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

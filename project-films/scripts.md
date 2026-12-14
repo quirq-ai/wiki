@@ -45,4 +45,4 @@ built from scripts/watch.html, that plays every film in the portfolio's order. L
 
 [`scripts/watch.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/watch.mjs) · code · 6764 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

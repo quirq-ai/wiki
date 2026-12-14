@@ -19,4 +19,4 @@ inspected.
 
 [`vendor/d3-7.9.0.min.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/vendor/d3-7.9.0.min.js) · huge · 279706 bytes
 
-_Generated 2026-12-13 20:29 UTC from `main`._
+_Generated 2026-12-14 23:40 UTC from `main`._

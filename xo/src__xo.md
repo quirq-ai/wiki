@@ -56,6 +56,14 @@ xo's. Functions: `environment`, `run`, `clone`, `set_origin`, `origin_is`, `init
 
 [`src/xo/gitops.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/gitops.py) · code · 18672 bytes
 
+### inference_page.py
+
+The page xo serve answers at /inference: sign in with xo and make, list or revoke keys for
+an inference API (an OpenAI-style gateway that accepts this Clerk instance's keys with the
+inference scope).
+
+[`src/xo/inference_page.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/inference_page.py) · code · 10381 bytes
+
 ### names.py
 
 The names and refs xo's projects and spaces may hold. Functions: `is_github`, `short`,
@@ -91,7 +99,7 @@ as a script via `if __name__ == '__main__'`. Functions: `marker_path`, `state_pa
 """xo serve: the server half of xo, holding the Clerk credentials so the CLI never needs
 them.
 
-[`src/xo/server.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/server.py) · code · 165740 bytes
+[`src/xo/server.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/server.py) · code · 178352 bytes
 
 ### services.json
 
@@ -145,4 +153,4 @@ space recorded in your private metadata. Functions: `target`, `dest`, `resolve`,
 
 [`src/xo/workspace.py`](https://github.com/quirq-ai/xo/blob/main/src/xo/workspace.py) · code · 22362 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._

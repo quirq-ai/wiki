@@ -28,4 +28,4 @@ executable source.
 
 [`public/quirq-logo.svg`](https://github.com/quirq-ai/quitter/blob/main/public/quirq-logo.svg) · code · 1875 bytes
 
-_Generated 2026-12-13 20:30 UTC from `main`._
+_Generated 2026-12-14 23:42 UTC from `main`._
