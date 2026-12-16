@@ -39,6 +39,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **liftoff**<br>Local deploy console for XO Launchpad docker apps | public | [`liftoff/`](liftoff/_index.md) | [liftoff](https://github.com/quirq-ai/liftoff) |
 | **llm-benchmark-dashboard**<br>Open LLMs benchmarked on real GPUs: a scored leaderboard of vLLM serving speed, MMLU-Pro and SWE-bench on one RTX PRO 6000, and a voice-agent A100 (speech to text, chat, text to speech) with latency, load and English/Hindi/Hinglish results | public | [`llm-benchmark-dashboard/`](llm-benchmark-dashboard/_index.md) | [llm-benchmark-dashboard](https://github.com/quirq-ai/llm-benchmark-dashboard) |
 | **marketing**<br>marketing: campaign copy, launch posts and brand assets | public | [`marketing/`](marketing/_index.md) | [marketing](https://github.com/quirq-ai/marketing) |
+| **minutes**<br>Records your calls, screens and voice notes, and writes down what was said. Runs on your own computer, with local Whisper transcripts. Windows, Mac or a server. | public | [`minutes/`](minutes/_index.md) | [minutes](https://github.com/quirq-ai/minutes) |
 | **monitoring** | public | [`monitoring/`](monitoring/_index.md) | [monitoring](https://github.com/quirq-ai/monitoring) |
 | **perf** | public | [`perf/`](perf/_index.md) | [perf](https://github.com/quirq-ai/perf) |
 | **project-films**<br>Sources of the narrated quirq project films on qtube: one folder per film, with script, storyboard, plates, captures and narration. | public | [`project-films/`](project-films/_index.md) | [project-films](https://github.com/quirq-ai/project-films) |
@@ -75,4 +76,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-16 01:41 UTC._
+_Generated 2026-12-16 16:24 UTC._

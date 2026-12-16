@@ -44,4 +44,4 @@ browser.
 
 [`components/sources/use-generate.ts`](https://github.com/quirq-ai/instants/blob/main/components/sources/use-generate.ts) · code · 4966 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

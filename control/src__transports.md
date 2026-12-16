@@ -33,4 +33,4 @@ const BACKENDS = { dir: DirTransport, git: GitTransport } Notable exports:
 
 [`src/transports/index.js`](https://github.com/quirq-ai/control/blob/main/src/transports/index.js) · code · 536 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

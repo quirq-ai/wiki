@@ -20,6 +20,6 @@ Binary MP3 asset (5.1 MB). Left unsummarized; open the file in the source reposi
 need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
 blobs.
 
-[`fabric/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/fabric/assets/audio/music/bed.mp3) · binary · 5354727 bytes
+[`fabric/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/fabric/assets/audio/music/bed.mp3) · binary · 5386074 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

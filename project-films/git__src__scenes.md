@@ -50,7 +50,7 @@ list did not change, so the accent arrow from the new list lands on the old one
 (lab/out.txt, step 2: both root lists hold the row `src 76ccf78`). Provides a default export
 as the module's public entry.
 
-[`git/src/scenes/06-three.mjs`](https://github.com/quirq-ai/project-films/blob/main/git/src/scenes/06-three.mjs) · code · 4176 bytes
+[`git/src/scenes/06-three.mjs`](https://github.com/quirq-ai/project-films/blob/main/git/src/scenes/06-three.mjs) · code · 4180 bytes
 
 ### 07-past.mjs
 
@@ -214,4 +214,4 @@ marks whole lines left out (STORYBOARD.md says which). Notable exports: `termCar
 
 [`git/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/git/src/scenes/_term.mjs) · code · 2694 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

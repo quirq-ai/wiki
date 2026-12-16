@@ -56,4 +56,4 @@ Functions: `clean`. Fails fast (`set -e`).
 
 [`pubsub/lab/run.sh`](https://github.com/quirq-ai/project-films/blob/main/pubsub/lab/run.sh) · code · 2060 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

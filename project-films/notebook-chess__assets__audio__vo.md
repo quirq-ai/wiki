@@ -93,4 +93,4 @@ JSON document `meta.json` whose top-level keys are `10`, `11`, `12`, `01`, `02`,
 
 [`notebook-chess/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/notebook-chess/assets/audio/vo/meta.json) · code · 20466 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

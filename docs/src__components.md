@@ -159,4 +159,4 @@ fd-border bg-black" Notable exports: `Video`.
 
 [`src/components/video.tsx`](https://github.com/quirq-ai/docs/blob/main/src/components/video.tsx) · code · 2342 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

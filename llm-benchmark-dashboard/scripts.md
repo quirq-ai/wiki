@@ -11,6 +11,6 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 Add one finished SWE-bench Verified Mini run to bench (local helper of the dashboard
 session). Functions: `sh`, `thinking`, `main`.
 
-[`scripts/publish_swe.py`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/scripts/publish_swe.py) · code · 5086 bytes
+[`scripts/publish_swe.py`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/scripts/publish_swe.py) · code · 5236 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

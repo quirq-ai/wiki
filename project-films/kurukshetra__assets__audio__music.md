@@ -20,6 +20,6 @@ Binary MP3 asset (2.6 MB). Left unsummarized; open the file in the source reposi
 need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
 blobs.
 
-[`kurukshetra/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/music/bed.mp3) · binary · 2758573 bytes
+[`kurukshetra/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/music/bed.mp3) · binary · 2756065 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

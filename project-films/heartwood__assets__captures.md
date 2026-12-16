@@ -70,4 +70,4 @@ blobs.
 
 [`heartwood/assets/captures/tap.mp4`](https://github.com/quirq-ai/project-films/blob/main/heartwood/assets/captures/tap.mp4) · binary · 23936167 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

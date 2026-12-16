@@ -70,7 +70,7 @@ container onto the plot, the disk goes under the ground, and the result runs dow
 row, where a time to stop appears in an empty cell. Provides a default export as the
 module's public entry.
 
-[`coder/src/scenes/09-template.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/09-template.mjs) · code · 9926 bytes
+[`coder/src/scenes/09-template.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/09-template.mjs) · code · 9930 bytes
 
 ### 10-calls-home.mjs
 
@@ -78,7 +78,7 @@ module's public entry.
 off it: no door. So its own wire goes out to the house, a small copy of the house comes back
 along it into the window, starts, and calls home. Notable exports: `wiresCss`.
 
-[`coder/src/scenes/10-calls-home.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/10-calls-home.mjs) · code · 7478 bytes
+[`coder/src/scenes/10-calls-home.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/10-calls-home.mjs) · code · 7479 bytes
 
 ### 11-straight.mjs
 
@@ -87,7 +87,7 @@ laptop and the container. It checks, introduces the two ends, and steps aside on
 of its own. One straight wire is left, and the letters you type cross it. Under the ground,
 the three tables get nothing. Provides a default export as the module's public entry.
 
-[`coder/src/scenes/11-straight.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/11-straight.mjs) · code · 9937 bytes
+[`coder/src/scenes/11-straight.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/11-straight.mjs) · code · 9939 bytes
 
 ### 13-counting.mjs
 
@@ -96,7 +96,7 @@ wire to the workspace goes dark. The camera goes over to the workspace, still li
 empty ring where a clock would hang. Then it steps back, and under the street lies the one
 cell that decides, very large.
 
-[`coder/src/scenes/13-counting.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/13-counting.mjs) · code · 13968 bytes
+[`coder/src/scenes/13-counting.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/13-counting.mjs) · code · 13966 bytes
 
 ### 14-minute.mjs
 
@@ -165,4 +165,4 @@ positions; motion() runs on its own, so it writes the numbers.
 
 [`coder/src/scenes/_world.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/_world.mjs) · code · 4527 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

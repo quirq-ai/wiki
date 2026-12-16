@@ -19,7 +19,7 @@ class selectors include `num`, `muted`, `small`, `tiny`, `wrap`, `top`, `brand`,
 bench (quirq): every benchmark run, scored and ranked, with model, compare, runs and method
 pages. Plain ES module + d3 (global). Routes live in the URL hash.
 
-[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 111197 bytes
+[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 112574 bytes
 
 ### index.html
 
@@ -36,4 +36,4 @@ each read straight from the run's summary CSVs. 2.
 
 [`src/scoring.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/scoring.js) · code · 10703 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

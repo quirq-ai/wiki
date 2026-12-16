@@ -132,4 +132,4 @@ pixels to screen pixels for callouts. clip(): a real recorded clip in a mount.
 
 [`trees/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/trees/src/scenes/_kit.mjs) · code · 3640 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

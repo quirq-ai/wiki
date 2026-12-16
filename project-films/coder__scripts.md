@@ -42,7 +42,7 @@ loudness normalised to -16 LUFS / -1.5 dBTP), WebVTT captions (from the narratio
 timings, the same phrasing the film shows) and a poster JPEG, all named after BRAND.slug in
 src/film.mjs, in renders/.
 
-[`coder/scripts/deliver.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/scripts/deliver.mjs) · code · 4431 bytes
+[`coder/scripts/deliver.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/scripts/deliver.mjs) · code · 4791 bytes
 
 ### finish.sh
 
@@ -122,4 +122,4 @@ the local transcriber hears it back, and the heard words give the word timings.
 
 [`coder/scripts/voice.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/scripts/voice.mjs) · code · 3078 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

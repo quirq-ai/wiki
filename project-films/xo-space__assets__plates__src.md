@@ -29,4 +29,4 @@ assets/plates/src/xo.mjs Each plate is 1700x680, so it sits at 1:1 in the frame'
 
 [`xo-space/assets/plates/src/xo.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-space/assets/plates/src/xo.mjs) · code · 20372 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

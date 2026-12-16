@@ -80,11 +80,11 @@ generated blobs.
 
 ### 12.mp3
 
-Binary MP3 asset (189.2 KB). Left unsummarized; open the file in the source repository if
+Binary MP3 asset (186.8 KB). Left unsummarized; open the file in the source repository if
 you need the actual bytes. Wiki pages do not copy images, fonts, archives, or other
 generated blobs.
 
-[`kurukshetra/assets/audio/vo/12.mp3`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/vo/12.mp3) · binary · 193767 bytes
+[`kurukshetra/assets/audio/vo/12.mp3`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/vo/12.mp3) · binary · 191259 bytes
 
 ### 13.mp3
 
@@ -107,6 +107,6 @@ generated blobs.
 JSON document `meta.json` whose top-level keys are `10`, `11`, `12`, `13`, `14`, `01`, `02`,
 `04`, `05`, `06`, `07`, `08`. Structured data consumed by the surrounding app or tooling.
 
-[`kurukshetra/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/vo/meta.json) · code · 24026 bytes
+[`kurukshetra/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/audio/vo/meta.json) · code · 24037 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

@@ -83,4 +83,4 @@ repositories standing in for GitHub. Classes: `_Client`.
 
 [`tests/test_workspace.py`](https://github.com/quirq-ai/xo/blob/main/tests/test_workspace.py) · code · 23418 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

@@ -8,8 +8,8 @@ Open LLMs benchmarked on real GPUs: a scored leaderboard of vLLM serving speed, 
 - [Activity history](../_activity/repos/llm-benchmark-dashboard.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-15T02:11:53Z`
-- Snapshot SHA: `1481d6d6871e`
+- Last push: `2026-12-16T11:56:16Z`
+- Snapshot SHA: `e425ba21a4e1`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -77,7 +77,8 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `swe/qwen3.5-9b__swe-mini__20261209-123935` | 2 | [swe__qwen3.5-9b__swe-mini__20261209-123935.md](swe__qwen3.5-9b__swe-mini__20261209-123935.md) |
 | `swe/qwen3.6-35b-a3b-fp8__swe-mini__20261209-111450` | 2 | [swe__qwen3.6-35b-a3b-fp8__swe-mini__20261209-111450.md](swe__qwen3.6-35b-a3b-fp8__swe-mini__20261209-111450.md) |
 | `swe/qwen4-35b-a3b__swe-mini__20261209-003133` | 2 | [swe__qwen4-35b-a3b__swe-mini__20261209-003133.md](swe__qwen4-35b-a3b__swe-mini__20261209-003133.md) |
+| `swe/qwen4-35b-a3b__swe-mini__20261215-213635` | 2 | [swe__qwen4-35b-a3b__swe-mini__20261215-213635.md](swe__qwen4-35b-a3b__swe-mini__20261215-213635.md) |
 | `test` | 1 | [test.md](test.md) |
 | `vendor` | 2 | [vendor.md](vendor.md) |
 
-_Generated 2026-12-16 01:39 UTC._
+_Generated 2026-12-16 16:23 UTC._

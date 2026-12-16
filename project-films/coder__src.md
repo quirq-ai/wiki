@@ -38,7 +38,7 @@ cards are silent. Before the voice exists every line counts as 4 seconds. node s
 print the frame table with absolute times Notable exports: `timing`, `W`, `H`, `BRAND`,
 `THEME`, `PALETTE`, `HUD`, `CHAPTERS`, and 3 more.
 
-[`coder/src/film.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/film.mjs) · code · 6100 bytes
+[`coder/src/film.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/film.mjs) · code · 6133 bytes
 
 ### geo.js
 
@@ -61,7 +61,7 @@ through the kit `k`; everything continuous (theme blend, HUD, counter, ruler, ca
 effects, grain, flicker, aurora) is a pure function of time written by a single ticker.
 Seek-safe and deterministic: no clocks, no unseeded randomness.
 
-[`coder/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/coder/src/runtime.js) · code · 22091 bytes
+[`coder/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/coder/src/runtime.js) · code · 22455 bytes
 
 ### script.mjs
 
@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`coder/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/script.mjs) · code · 3753 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

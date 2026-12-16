@@ -88,17 +88,17 @@ generated blobs.
 
 ### 13.mp3
 
-Binary MP3 asset (181.3 KB). Left unsummarized; open the file in the source repository if
+Binary MP3 asset (176.4 KB). Left unsummarized; open the file in the source repository if
 you need the actual bytes. Wiki pages do not copy images, fonts, archives, or other
 generated blobs.
 
-[`wiki/assets/audio/vo/13.mp3`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/audio/vo/13.mp3) · binary · 185616 bytes
+[`wiki/assets/audio/vo/13.mp3`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/audio/vo/13.mp3) · binary · 180601 bytes
 
 ### meta.json
 
 JSON document `meta.json` whose top-level keys are `10`, `11`, `12`, `13`, `01`, `02`, `04`,
 `05`, `06`, `07`, `09`. Structured data consumed by the surrounding app or tooling.
 
-[`wiki/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/audio/vo/meta.json) · code · 19600 bytes
+[`wiki/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/audio/vo/meta.json) · code · 19603 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

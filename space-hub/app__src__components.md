@@ -83,4 +83,4 @@ more. cons Notable exports: `WorkerCard`.
 
 [`app/src/components/worker-card.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/components/worker-card.tsx) · code · 10684 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

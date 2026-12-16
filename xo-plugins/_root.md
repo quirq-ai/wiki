@@ -27,4 +27,4 @@ or during the build rather than as library source.
 
 [`mcp_config.json`](https://github.com/quirq-ai/xo-plugins/blob/main/mcp_config.json) · code · 93 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

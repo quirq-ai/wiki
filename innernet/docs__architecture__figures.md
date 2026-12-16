@@ -41,4 +41,4 @@ executable source.
 
 [`docs/architecture/figures/data-1.svg`](https://github.com/quirq-ai/innernet/blob/main/docs/architecture/figures/data-1.svg) · code · 9160 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

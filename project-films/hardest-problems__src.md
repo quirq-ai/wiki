@@ -61,7 +61,7 @@ through the kit `k`; everything continuous (theme blend, HUD, counter, ruler, ca
 effects, grain, flicker, aurora) is a pure function of time written by a single ticker.
 Seek-safe and deterministic: no clocks, no unseeded randomness.
 
-[`hardest-problems/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/src/runtime.js) · code · 22632 bytes
+[`hardest-problems/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/src/runtime.js) · code · 22802 bytes
 
 ### script.mjs
 
@@ -69,6 +69,6 @@ The narration, one line per frame (chapter cards are silent). Every claim here i
 against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exports:
 `VOICE`, `SAY`, `ACCEPT`, `spoken`, `LINES`.
 
-[`hardest-problems/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/src/script.mjs) · code · 4335 bytes
+[`hardest-problems/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/src/script.mjs) · code · 4505 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

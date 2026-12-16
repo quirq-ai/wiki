@@ -36,4 +36,4 @@ result, expanding inline to the full chapter. */ Notable exports: `WorkResults`.
 
 [`components/blog/work-results.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/components/blog/work-results.tsx) · code · 7190 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

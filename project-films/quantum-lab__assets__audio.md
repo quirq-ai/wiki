@@ -11,6 +11,6 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 JSON document `audio.json` whose top-level keys are `bed`, `sfx`, `mix`. Structured data
 consumed by the surrounding app or tooling.
 
-[`quantum-lab/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/assets/audio/audio.json) · code · 4038 bytes
+[`quantum-lab/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/assets/audio/audio.json) · code · 4036 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

@@ -16,10 +16,10 @@ library section for each chunk of the film and pins the chunk's edges to the fil
 
 ### bed.mp3
 
-Binary MP3 asset (4.9 MB). Left unsummarized; open the file in the source repository if you
+Binary MP3 asset (5.0 MB). Left unsummarized; open the file in the source repository if you
 need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
 blobs.
 
-[`coder/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/coder/assets/audio/music/bed.mp3) · binary · 5187334 bytes
+[`coder/assets/audio/music/bed.mp3`](https://github.com/quirq-ai/project-films/blob/main/coder/assets/audio/music/bed.mp3) · binary · 5250028 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

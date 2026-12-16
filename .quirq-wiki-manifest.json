@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-16T01:41:12.161834+00:00",
+  "generated_at": "2026-12-16T16:24:51.258198+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -274,8 +274,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/llm-benchmark-dashboard",
-      "pushed_at": "2026-12-15T02:11:53Z",
-      "sha": "1481d6d6871eb48cb18ccba2c0f33627f2581df8"
+      "pushed_at": "2026-12-16T11:56:16Z",
+      "sha": "e425ba21a4e109e935ad95499d83314dd4cd72c1"
     },
     {
       "name": "marketing",
@@ -285,6 +285,15 @@
       "html_url": "https://github.com/quirq-ai/marketing",
       "pushed_at": "2026-10-06T21:33:21Z",
       "sha": "189a217aad79906af29591ee0d266a06401538c3"
+    },
+    {
+      "name": "minutes",
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "html_url": "https://github.com/quirq-ai/minutes",
+      "pushed_at": "2026-12-16T12:47:14Z",
+      "sha": "3c8ecdd730429dbe8919e5a91ce6c3ed05839f1a"
     },
     {
       "name": "monitoring",
@@ -310,8 +319,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/project-films",
-      "pushed_at": "2026-12-16T01:39:28Z",
-      "sha": "383dfd40c757a47a4555db5c5a5c7098e047bdc2"
+      "pushed_at": "2026-12-16T11:19:33Z",
+      "sha": "e5315a2cb3f7f75a0d683d210b2fbad4fdf1c742"
     },
     {
       "name": "qq",
@@ -382,7 +391,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-15T01:40:50Z",
+      "pushed_at": "2026-12-16T04:47:28Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -445,7 +454,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-15T14:09:42Z",
+      "pushed_at": "2026-12-16T08:42:54Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -544,7 +553,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-15T15:00:57Z",
+      "pushed_at": "2026-12-16T04:47:26Z",
       "sha": "66c93482047cb7080e36edf3114c69a76917b4d6"
     }
   ]

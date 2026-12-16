@@ -147,4 +147,4 @@ Notable exports: `geom`, `termCard`, `termCss`.
 
 [`lan/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/lan/src/scenes/_term.mjs) · code · 3261 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

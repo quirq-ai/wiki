@@ -110,7 +110,7 @@ finished list keeps sixteen (worked out in frame 12). It's allowed, because the 
 thousand whole numbers give the same total in any order: three fields fill at one pace in
 three orders, with totals that differ on the way and end alike.
 
-[`llvm/src/scenes/13-one-rule.mjs`](https://github.com/quirq-ai/project-films/blob/main/llvm/src/scenes/13-one-rule.mjs) · code · 11677 bytes
+[`llvm/src/scenes/13-one-rule.mjs`](https://github.com/quirq-ai/project-films/blob/main/llvm/src/scenes/13-one-rule.mjs) · code · 11716 bytes
 
 ### 14-says-no.mjs
 
@@ -120,7 +120,7 @@ the two answers are the C program's own (lab step 12). So the sixteen totals are
 the chain of frame 11 is back. Same watch, same speed: 531.4 ns is 8.86 s of film, from
 "Decimals" almost to the end. Provides a default export as the module's public entry.
 
-[`llvm/src/scenes/14-says-no.mjs`](https://github.com/quirq-ai/project-films/blob/main/llvm/src/scenes/14-says-no.mjs) · code · 15238 bytes
+[`llvm/src/scenes/14-says-no.mjs`](https://github.com/quirq-ai/project-films/blob/main/llvm/src/scenes/14-says-no.mjs) · code · 15285 bytes
 
 ### 16-real-instructions.mjs
 
@@ -248,4 +248,4 @@ Notable exports: `M`, `C`, `FIELD`, `watchCss`, `watchHtml`.
 
 [`llvm/src/scenes/_watch.mjs`](https://github.com/quirq-ai/project-films/blob/main/llvm/src/scenes/_watch.mjs) · code · 4612 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

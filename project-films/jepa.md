@@ -41,7 +41,7 @@ LAB is the film's own run on this Mac, started with lab/run.sh (Python 3.12.7, t
 2.15.0). lab/toy.py trains five seeds of every version: lab/out.txt, lab/data.json.
 lab/more.py trains seed 0 again, checks that its descriptions are those of data.json (th.
 
-[`jepa/FACTS.md`](https://github.com/quirq-ai/project-films/blob/main/jepa/FACTS.md) · code · 13595 bytes
+[`jepa/FACTS.md`](https://github.com/quirq-ai/project-films/blob/main/jepa/FACTS.md) · code · 13621 bytes
 
 ### PUBLISH.md
 
@@ -100,4 +100,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`jepa/package.json`](https://github.com/quirq-ai/project-films/blob/main/jepa/package.json) · code · 781 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

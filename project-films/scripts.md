@@ -6,6 +6,13 @@ Source: [scripts](https://github.com/quirq-ai/project-films/tree/main/scripts) i
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### flashes.py
+
+Find flashes in a finished film: a picture that jumps for one frame and jumps back.
+Functions: `tiles`, `flashes`.
+
+[`scripts/flashes.py`](https://github.com/quirq-ai/project-films/blob/main/scripts/flashes.py) · code · 2041 bytes
+
 ### new-film.mjs
 
 Sets up one film folder from the explainer-film skill's template: node scripts/new-film.mjs
@@ -40,6 +47,15 @@ Captures real screens of a live app that needs the GPU, real time or a few inter
 cannot do: it turns the GPU off and runs on virtual time.
 
 [`scripts/shoot.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/shoot.mjs) · code · 6503 bytes
+
+### sounds.mjs
+
+Does the voice say the right one of two sounds? "Read" can be reed or red, "close" can be
+near or shut, "uses" can be a noun. The hearing check cannot tell: it writes both the same
+way. This lists every sentence with such a word, with the sounds the voice was given, so the
+wrong one can be seen.
+
+[`scripts/sounds.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/sounds.mjs) · code · 4163 bytes
 
 ### text-times.mjs
 
@@ -80,6 +96,6 @@ scripts/youtube.mjs [id ...] (no ids: every film of writings.json that has been 
 out/<id>/youtube.txt holds the title, the description with its links and chapters, and the
 tags. Chapters are the frame names of src/film.mjs.
 
-[`scripts/youtube.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/youtube.mjs) · code · 3800 bytes
+[`scripts/youtube.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/youtube.mjs) · code · 4408 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

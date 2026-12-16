@@ -40,7 +40,7 @@ third at a time: your sentence, which comes in through the slot, the instruction
 tools. Every word on it was sent by the small harness of the lab (LOCAL RUN, lab/tiny.py,
 635 bytes). Provides a default export as the module's public entry.
 
-[`harnesses/src/scenes/05-letter.mjs`](https://github.com/quirq-ai/project-films/blob/main/harnesses/src/scenes/05-letter.mjs) · code · 8127 bytes
+[`harnesses/src/scenes/05-letter.mjs`](https://github.com/quirq-ai/project-films/blob/main/harnesses/src/scenes/05-letter.mjs) · code · 8130 bytes
 
 ### 06-piles.mjs
 
@@ -171,4 +171,4 @@ differs between them is drawn filled or outlined, never in red and green. Notabl
 
 [`harnesses/src/scenes/_ten.mjs`](https://github.com/quirq-ai/project-films/blob/main/harnesses/src/scenes/_ten.mjs) · code · 1988 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

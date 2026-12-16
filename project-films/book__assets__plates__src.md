@@ -69,4 +69,4 @@ land on the narrator's words; the rename arrow is the accent.
 
 [`book/assets/plates/src/small.mjs`](https://github.com/quirq-ai/project-films/blob/main/book/assets/plates/src/small.mjs) · code · 4612 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

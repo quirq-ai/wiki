@@ -35,4 +35,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `plugins/xo/skills/agents-hub` | 2 | [plugins__xo__skills__agents-hub.md](plugins__xo__skills__agents-hub.md) |
 | `plugins/xo/skills/launchpad` | 1 | [plugins__xo__skills__launchpad.md](plugins__xo__skills__launchpad.md) |
 
-_Generated 2026-12-16 01:41 UTC._
+_Generated 2026-12-16 16:24 UTC._

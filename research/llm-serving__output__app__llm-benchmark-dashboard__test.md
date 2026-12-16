@@ -15,4 +15,4 @@ balanced = PRESETS.find((p) => p.id === 'balanced') Automated test file.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/test/scoring.test.mjs`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/test/scoring.test.mjs) · code · 4211 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

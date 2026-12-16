@@ -16,11 +16,11 @@ generated blobs.
 
 ### 02.mp3
 
-Binary MP3 asset (166.6 KB). Left unsummarized; open the file in the source repository if
+Binary MP3 asset (169.0 KB). Left unsummarized; open the file in the source repository if
 you need the actual bytes. Wiki pages do not copy images, fonts, archives, or other
 generated blobs.
 
-[`flow-lab/assets/audio/vo/02.mp3`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/02.mp3) · binary · 170570 bytes
+[`flow-lab/assets/audio/vo/02.mp3`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/02.mp3) · binary · 173078 bytes
 
 ### 04.mp3
 
@@ -88,17 +88,17 @@ generated blobs.
 
 ### 13.mp3
 
-Binary MP3 asset (145.8 KB). Left unsummarized; open the file in the source repository if
+Binary MP3 asset (149.4 KB). Left unsummarized; open the file in the source repository if
 you need the actual bytes. Wiki pages do not copy images, fonts, archives, or other
 generated blobs.
 
-[`flow-lab/assets/audio/vo/13.mp3`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/13.mp3) · binary · 149254 bytes
+[`flow-lab/assets/audio/vo/13.mp3`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/13.mp3) · binary · 153016 bytes
 
 ### meta.json
 
 JSON document `meta.json` whose top-level keys are `10`, `11`, `12`, `13`, `01`, `02`, `04`,
 `05`, `06`, `07`, `09`. Structured data consumed by the surrounding app or tooling.
 
-[`flow-lab/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/meta.json) · code · 21746 bytes
+[`flow-lab/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/audio/vo/meta.json) · code · 21747 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

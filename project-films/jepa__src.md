@@ -61,7 +61,7 @@ through the kit `k`; everything continuous (theme blend, HUD, counter, ruler, ca
 effects, grain, flicker, aurora) is a pure function of time written by a single ticker.
 Seek-safe and deterministic: no clocks, no unseeded randomness.
 
-[`jepa/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/runtime.js) · code · 22455 bytes
+[`jepa/src/runtime.js`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/runtime.js) · code · 22802 bytes
 
 ### script.mjs
 
@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`jepa/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/script.mjs) · code · 3755 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

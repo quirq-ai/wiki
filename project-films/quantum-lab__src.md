@@ -38,7 +38,7 @@ cards are silent. Before the voice exists every line counts as 4 seconds. node s
 print the frame table with absolute times Notable exports: `timing`, `W`, `H`, `BRAND`,
 `THEME`, `PALETTE`, `HUD`, `CHAPTERS`, and 3 more.
 
-[`quantum-lab/src/film.mjs`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/src/film.mjs) · code · 5116 bytes
+[`quantum-lab/src/film.mjs`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/src/film.mjs) · code · 5322 bytes
 
 ### geo.js
 
@@ -69,6 +69,6 @@ The narration, one line per frame (chapter cards are silent). Every claim here i
 against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exports:
 `VOICE`, `SAY`, `ACCEPT`, `spoken`, `LINES`.
 
-[`quantum-lab/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/src/script.mjs) · code · 3123 bytes
+[`quantum-lab/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/src/script.mjs) · code · 3430 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

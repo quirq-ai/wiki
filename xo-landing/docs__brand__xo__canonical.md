@@ -37,4 +37,4 @@ executable source.
 
 [`docs/brand/xo/canonical/xo-logo.svg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/canonical/xo-logo.svg) · code · 754 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

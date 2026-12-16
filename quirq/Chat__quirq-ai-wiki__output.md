@@ -15,4 +15,4 @@ purpose, stack, structure, how to run it, status and key links.
 
 [`Chat/quirq-ai-wiki/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/output/one-pager.md) · code · 8211 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

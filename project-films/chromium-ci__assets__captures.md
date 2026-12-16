@@ -1,0 +1,57 @@
+<!-- quirq-wiki-generated repo=project-films dir=chromium-ci/assets/captures -->
+
+# project-films / chromium-ci/assets/captures
+
+Source: [chromium-ci/assets/captures](https://github.com/quirq-ai/project-films/tree/main/chromium-ci/assets/captures) in [project-films](https://github.com/quirq-ai/project-films).
+
+Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
+
+### 158-cursor.png
+
+Binary PNG asset (38.0 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/158-cursor.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/158-cursor.png) · binary · 38876 bytes
+
+### 158-quiet.png
+
+Binary PNG asset (37.9 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/158-quiet.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/158-quiet.png) · binary · 38846 bytes
+
+### 159-quiet.png
+
+Binary PNG asset (38.2 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/159-quiet.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/159-quiet.png) · binary · 39094 bytes
+
+### lens-158-cursor.png
+
+Binary PNG asset (9.0 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/lens-158-cursor.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/lens-158-cursor.png) · binary · 9186 bytes
+
+### lens-158-quiet.png
+
+Binary PNG asset (8.9 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/lens-158-quiet.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/lens-158-quiet.png) · binary · 9113 bytes
+
+### lens-159-quiet.png
+
+Binary PNG asset (9.0 KB). Left unsummarized; open the file in the source repository if you
+need the actual bytes. Wiki pages do not copy images, fonts, archives, or other generated
+blobs.
+
+[`chromium-ci/assets/captures/lens-159-quiet.png`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/captures/lens-159-quiet.png) · binary · 9176 bytes
+
+_Generated 2026-12-16 16:24 UTC from `main`._

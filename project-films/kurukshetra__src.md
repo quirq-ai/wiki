@@ -69,6 +69,6 @@ The narration, one line per frame (chapter cards are silent). Every claim here i
 against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exports:
 `VOICE`, `SAY`, `ACCEPT`, `spoken`, `LINES`.
 
-[`kurukshetra/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/src/script.mjs) · code · 3494 bytes
+[`kurukshetra/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/src/script.mjs) · code · 3604 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

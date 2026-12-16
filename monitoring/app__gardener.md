@@ -20,4 +20,4 @@ dispatches. Notable exports: `GardenerPage`.
 
 [`app/gardener/page.tsx`](https://github.com/quirq-ai/monitoring/blob/main/app/gardener/page.tsx) · code · 14086 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

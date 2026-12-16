@@ -152,7 +152,7 @@ article's own measurement, at eight times its speed and labelled so: from nothin
 first recorded transaction, 31 seconds, with the four stretches of work named as the hand
 passes them. Provides a default export as the module's public entry.
 
-[`fabric/src/scenes/19-quick.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric/src/scenes/19-quick.mjs) · code · 5570 bytes
+[`fabric/src/scenes/19-quick.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric/src/scenes/19-quick.mjs) · code · 5564 bytes
 
 ### 20-hard.mjs
 
@@ -192,4 +192,4 @@ more.
 
 [`fabric/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric/src/scenes/_mount.mjs) · code · 2190 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

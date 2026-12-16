@@ -119,7 +119,7 @@ draws the error of every guess on one straight scale. The dashed cup stands wher
 points to: the run read that out too. When the cup jumps to place 2, the guess still points
 to place 15. Provides a default export as the module's public entry.
 
-[`jepa/src/scenes/15-expects.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/scenes/15-expects.mjs) · code · 8222 bytes
+[`jepa/src/scenes/15-expects.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/scenes/15-expects.mjs) · code · 8254 bytes
 
 ### 16-push.mjs
 
@@ -228,4 +228,4 @@ lab/data.json. Notable exports: `rows`, `pic`, `DATA`, `MORE`, `inWindow`, `pixC
 
 [`jepa/src/scenes/_toy.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/scenes/_toy.mjs) · code · 2113 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

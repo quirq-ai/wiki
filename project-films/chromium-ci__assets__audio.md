@@ -1,0 +1,16 @@
+<!-- quirq-wiki-generated repo=project-films dir=chromium-ci/assets/audio -->
+
+# project-films / chromium-ci/assets/audio
+
+Source: [chromium-ci/assets/audio](https://github.com/quirq-ai/project-films/tree/main/chromium-ci/assets/audio) in [project-films](https://github.com/quirq-ai/project-films).
+
+Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
+
+### audio.json
+
+JSON document `audio.json` whose top-level keys are `bed`, `sfx`, `mix`. Structured data
+consumed by the surrounding app or tooling.
+
+[`chromium-ci/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/chromium-ci/assets/audio/audio.json) · code · 5309 bytes
+
+_Generated 2026-12-16 16:24 UTC from `main`._

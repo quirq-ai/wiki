@@ -132,4 +132,4 @@ the local transcriber hears it back, and the heard words give the word timings.
 
 [`tech-atlas/scripts/voice.mjs`](https://github.com/quirq-ai/project-films/blob/main/tech-atlas/scripts/voice.mjs) · code · 3078 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

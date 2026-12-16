@@ -20,4 +20,4 @@ Stands in for the `server-only` package under vitest, where there is no React se
 
 [`tests/helpers/server-only.ts`](https://github.com/quirq-ai/monitoring/blob/main/tests/helpers/server-only.ts) · code · 106 bytes
 
-_Generated 2026-12-16 01:39 UTC from `main`._
+_Generated 2026-12-16 16:23 UTC from `main`._

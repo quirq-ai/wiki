@@ -21,4 +21,4 @@ themes. Notable exports: `QuirqMark`, `QuirqWordmark`.
 
 [`src/components/QuirqBrand/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/QuirqBrand/index.tsx) · code · 3262 bytes
 
-_Generated 2026-12-16 01:41 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

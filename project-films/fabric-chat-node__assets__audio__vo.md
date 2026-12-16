@@ -16,11 +16,11 @@ generated blobs.
 
 ### 02.mp3
 
-Binary MP3 asset (186.2 KB). Left unsummarized; open the file in the source repository if
+Binary MP3 asset (186.8 KB). Left unsummarized; open the file in the source repository if
 you need the actual bytes. Wiki pages do not copy images, fonts, archives, or other
 generated blobs.
 
-[`fabric-chat-node/assets/audio/vo/02.mp3`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/assets/audio/vo/02.mp3) · binary · 190632 bytes
+[`fabric-chat-node/assets/audio/vo/02.mp3`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/assets/audio/vo/02.mp3) · binary · 191259 bytes
 
 ### 04.mp3
 
@@ -83,6 +83,6 @@ generated blobs.
 JSON document `meta.json` whose top-level keys are `10`, `11`, `01`, `02`, `04`, `05`, `06`,
 `08`, `09`. Structured data consumed by the surrounding app or tooling.
 
-[`fabric-chat-node/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/assets/audio/vo/meta.json) · code · 19723 bytes
+[`fabric-chat-node/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/assets/audio/vo/meta.json) · code · 19722 bytes
 
-_Generated 2026-12-16 01:40 UTC from `main`._
+_Generated 2026-12-16 16:24 UTC from `main`._

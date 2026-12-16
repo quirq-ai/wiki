@@ -8,7 +8,7 @@ Build, observe and measure agentic work — locally, across every coding agent y
 - [Activity history](../_activity/repos/xo-space.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-15T15:00:57Z`
+- Last push: `2026-12-16T04:47:26Z`
 - Snapshot SHA: `66c93482047c`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -220,4 +220,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `utils` | 6 | [utils.md](utils.md) |
 | `utils/commands` | 2 | [utils__commands.md](utils__commands.md) |
 
-_Generated 2026-12-16 01:41 UTC._
+_Generated 2026-12-16 16:24 UTC._
