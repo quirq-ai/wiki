@@ -2,7 +2,7 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-380 observed records. commit: 24, issue: 1, pull request: 4, workflow: 351.
+381 observed records. commit: 25, issue: 1, pull request: 4, workflow: 351.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | 22:46:45 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49665965246) | failure |
 | 22:42:14 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49665146517) | failure |
 | 22:37:43 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49664321075) | failure |
+| 22:37:13 | [llm-benchmark-dashboard](../../../repos/llm-benchmark-dashboard.md) | commit | quirq-gates | [Coding: show each thinking level a model was run at, not only its best run](https://github.com/quirq-ai/llm-benchmark-dashboard/commit/034c3ee066e811fb6651a62b2d4b4291f1da3d23) |  |
 | 22:33:13 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49663471959) | failure |
 | 22:28:40 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49662643023) | failure |
 | 22:24:11 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49661792854) | failure |
