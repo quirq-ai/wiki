@@ -18,7 +18,7 @@ its source and age. Functions: `current`.
 The space advisory: one live, versioned snapshot of the Space's facts. Classes: `Advisory`.
 Functions: `_never_raises`, `_no_readers`.
 
-[`services/advisory/advisory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/advisory.py) · code · 20914 bytes
+[`services/advisory/advisory.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/advisory.py) · code · 21630 bytes
 
 ### facts.py
 
@@ -72,4 +72,4 @@ plan. Classes: `WindowState`, `AccountState`, `UsageBook`. Functions: `reset_sec
 
 [`services/advisory/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/usage.py) · code · 10347 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

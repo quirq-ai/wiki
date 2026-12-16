@@ -26,7 +26,7 @@ One agy session over the Agent Client Protocol: `agy acp`, one long-lived proces
 session, JSON-RPC over its stdio (agy 1.5.15+). Classes: `AcpError`, `AcpSession`.
 Functions: `_choose`, `_item`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/acp_session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/acp_session.py) · code · 34405 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/acp_session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/acp_session.py) · code · 36459 bytes
 
 ### acp_wire.py
 
@@ -40,7 +40,7 @@ agy's ACP `session/update` notifications as contract events. Classes: `AcpWire`.
 The command line of one agy process (storm ch 04 §1): print mode's (`argv) or ACP's
 (acp_argv`). Functions: `argv`, `acp_argv`, `user_line`, `schema_text`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/argv.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/argv.py) · code · 2853 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/argv.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/argv.py) · code · 3167 bytes
 
 ### config.py
 
@@ -54,9 +54,9 @@ How XO runs agy, from `config/agents/antigravity/settings.json` Functions: `load
 The agy runtime: storm's contract (`adapters/contract.py`) on agy's headless stream-json
 (storm ch 04), or on `agy acp` (the Agent Client Protocol, agy 1.5.15+), chosen per session
 by `transport_for`. Classes: `_Executor`, `AgyRuntime`. Functions: `transport_for`,
-`models_from`, `runtime`. Built with FastAPI.
+`effort_scale`, `models_from`, `ranked`, `runtime`. Built with FastAPI.
 
-[`services/cowork_agent/adapters/antigravity/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/core.py) · code · 16420 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/core.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/core.py) · code · 21481 bytes
 
 ### env.py
 
@@ -71,7 +71,7 @@ The env one agy process runs with, built from scratch at spawn time (storm ch 04
 One session's socket: where XO's agy plugin reaches the runtime (storm ch 04 §3; ch 17
 §2.9). Classes: `Handler`, `HookServer`. Functions: `socket_folder`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/hooks.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/hooks.py) · code · 9690 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/hooks.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/hooks.py) · code · 9760 bytes
 
 ### install.py
 
@@ -102,14 +102,14 @@ One agy session: an `agy` stream-json process for its conversation, and the sock
 plugin reaches it through (storm ch 04 §1–§9). Classes: `AgySession`. Functions: `_step_of`,
 `_now`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/session.py) · code · 70773 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/session.py) · code · 72231 bytes
 
 ### support.py
 
 What the agy runtime supports: `check(spec)` (storm ch 01 §6) and the feature list (ch 01
 §4.8, ch 04 §5). Functions: `check`, `features`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/support.py) · code · 15369 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/support.py) · code · 15165 bytes
 
 ### tools.py
 
@@ -135,4 +135,4 @@ agy's stream-json output as contract events (storm ch 04 §7, §8). Classes: `Ou
 
 [`services/cowork_agent/adapters/antigravity/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/wire.py) · code · 21825 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

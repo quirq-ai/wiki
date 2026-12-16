@@ -132,4 +132,4 @@ serialised on its own and can import nothing). Notable exports: `mount`, `PLATE_
 
 [`xo-space/src/scenes/_xo.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-space/src/scenes/_xo.mjs) · code · 2803 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

@@ -27,7 +27,7 @@ surrounding app or tooling.
 JSON document `model_pricing.json` whose top-level keys are `version`, `rates_date`,
 `units`, `sources`, `models`. Structured data consumed by the surrounding app or tooling.
 
-[`config/agents/codex/model_pricing.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/model_pricing.json) · code · 2955 bytes
+[`config/agents/codex/model_pricing.json`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/model_pricing.json) · code · 3580 bytes
 
 ### settings.json
 
@@ -53,4 +53,4 @@ __name__ == '__main__'`. Classes: `Report`. Functions: `expand`, `load_json`,
 
 [`config/agents/codex/troubleshoot.py`](https://github.com/quirq-ai/xo-space/blob/main/config/agents/codex/troubleshoot.py) · code · 5749 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -14,4 +14,4 @@ autonomous agent referee is coming soon.", } Notable exports: `ValidatePage`, `m
 
 [`app/whitepaper/validate/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/whitepaper/validate/page.tsx) · code · 1891 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

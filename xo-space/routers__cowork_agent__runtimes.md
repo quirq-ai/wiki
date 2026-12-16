@@ -20,6 +20,14 @@ application object. HTTP routes: `GET /api/chat/runtimes/{name}/lifecycle`, `POS
 `DELETE /api/chat/runtimes/{name}/sign-in`, `GET /api/chat/runtimes/{name}/jobs/{job_id}`.
 Classes: `ActionBody`.
 
-[`routers/cowork_agent/runtimes/lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtimes/lifecycle.py) · code · 3601 bytes
+[`routers/cowork_agent/runtimes/lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtimes/lifecycle.py) · code · 3589 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+### model_servers.py
+
+A runtime's local model servers, from its optional `model_servers` capability. Defines the
+`router` application object. Classes: `_NoEcho`, `Address`, `Try`, `Save`. Functions:
+`list_servers`, `check`, `try_model`, `save`, `remove`.
+
+[`routers/cowork_agent/runtimes/model_servers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtimes/model_servers.py) · code · 3358 bytes
+
+_Generated 2026-12-16 01:41 UTC from `main`._

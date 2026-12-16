@@ -44,4 +44,4 @@ defaults to "spacehub"; override with SPACEHUB_DB. Shebang `#!/usr/bin/env bash`
 
 [`scripts/setup.sh`](https://github.com/quirq-ai/hub/blob/main/scripts/setup.sh) · code · 1126 bytes
 
-_Generated 2026-12-14 23:40 UTC from `main`._
+_Generated 2026-12-16 01:39 UTC from `main`._

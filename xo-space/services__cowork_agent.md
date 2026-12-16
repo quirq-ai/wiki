@@ -67,11 +67,11 @@ Canonical project layout for //. Functions: `xo_projects_root`, `workspace_xo_di
 
 ### providers_status_lib.py
 
-Shared building blocks for /providers/status. Functions: `parse_env_file`,
-`codex_oauth_connected`, `claude_auth_status`, `claude_oauth_connected`,
+Shared building blocks for /providers/status. Functions: `read_xo_models`, `leaf_enabled`,
+`parse_env_file`, `codex_oauth_connected`, `claude_auth_status`, `claude_oauth_connected`,
 `build_providers_status`.
 
-[`services/cowork_agent/providers_status_lib.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/providers_status_lib.py) · code · 8636 bytes
+[`services/cowork_agent/providers_status_lib.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/providers_status_lib.py) · code · 8669 bytes
 
 ### quirq_catalog.py
 
@@ -145,4 +145,4 @@ Quirq machine-local UI/installation state. Functions: `get_state`, `update_state
 
 [`services/cowork_agent/xo_cowork_state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/xo_cowork_state.py) · code · 2499 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

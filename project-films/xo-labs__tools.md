@@ -39,4 +39,4 @@ which shoot.mjs cannot do: find a globe where it is at that moment and press on 
 
 [`xo-labs/tools/orbit-shoot.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/tools/orbit-shoot.mjs) · code · 8613 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

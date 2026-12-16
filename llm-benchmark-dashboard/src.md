@@ -10,23 +10,23 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 bench (quirq). Light and dark are both selected; model colours are the validated Leading
 class selectors include `num`, `muted`, `small`, `tiny`, `wrap`, `top`, `brand`, `nav`, and
-56 more. Defines or consumes CSS custom properties (design tokens).
+59 more. Defines or consumes CSS custom properties (design tokens).
 
-[`src/app.css`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.css) · code · 19500 bytes
+[`src/app.css`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.css) · code · 20589 bytes
 
 ### app.js
 
 bench (quirq): every benchmark run, scored and ranked, with model, compare, runs and method
 pages. Plain ES module + d3 (global). Routes live in the URL hash.
 
-[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 94317 bytes
+[`src/app.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/app.js) · code · 111197 bytes
 
 ### index.html
 
-HTML document `index.html` titled “bench by quirq: open models on one RTX PRO 6000”. bench
-by quirq: open models on one RTX PRO 6000.
+HTML document `index.html` titled “bench by quirq: open models on an RTX PRO 6000 and a
+voice A100”. bench by quirq: open models on an RTX PRO 6000 and a voice A100.
 
-[`src/index.html`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/index.html) · code · 4005 bytes
+[`src/index.html`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/index.html) · code · 4358 bytes
 
 ### scoring.js
 
@@ -36,4 +36,4 @@ each read straight from the run's summary CSVs. 2.
 
 [`src/scoring.js`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/src/scoring.js) · code · 10703 bytes
 
-_Generated 2026-12-14 23:40 UTC from `main`._
+_Generated 2026-12-16 01:39 UTC from `main`._

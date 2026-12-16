@@ -13,7 +13,7 @@ Jobs: agent sessions started on a schedule (design ch 10 §4.5, ch 11 §14.6, ch
 `job_view`, `upcoming`, `full_view`, `record_result`, `created_by`, `arm_job`, `boot`,
 `shutdown`, and 3 more.
 
-[`services/cowork_agent/storm/jobs/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/__init__.py) · code · 34128 bytes
+[`services/cowork_agent/storm/jobs/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/__init__.py) · code · 34180 bytes
 
 ### runs.py
 
@@ -21,7 +21,7 @@ A job's fire opens a thread, once (design ch 10 §4.5, ch 11 §7.1, ch 07 §4.1)
 `JobRefused`, `_FireOpened`, `_StillWorking`. Functions: `wake_id`, `project_chat`,
 `fitting`, `resolve_persona`, `still_working`, `open_run`.
 
-[`services/cowork_agent/storm/jobs/runs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/runs.py) · code · 12691 bytes
+[`services/cowork_agent/storm/jobs/runs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/runs.py) · code · 12740 bytes
 
 ### schedule.py
 
@@ -39,4 +39,4 @@ Try once: one read-only run of an agent, before you rely on it. Classes: `TryRef
 
 [`services/cowork_agent/storm/jobs/tries.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/tries.py) · code · 9865 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

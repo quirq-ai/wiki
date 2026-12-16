@@ -20,8 +20,8 @@ Update the installed xo-space and xo-coworker to the head of a branch, then rest
 way the workspace's startup script does. Started by services/coworker/updates (Settings >
 Updates) in its own session, so it outlives the backend it restarts; it can also be run by
 hand Shebang `#!/usr/bin/env bash`. Functions: `state`, `finish`, `before`, `after`, `git_`,
-`differs`, `listener`, `stop`, `up`.
+`differs`, `listener`, `stop`, `serving`, `up`.
 
-[`services/coworker/updates/runner.sh`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/runner.sh) · code · 7427 bytes
+[`services/coworker/updates/runner.sh`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/runner.sh) · code · 8659 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

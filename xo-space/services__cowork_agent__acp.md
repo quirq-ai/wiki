@@ -22,7 +22,7 @@ Python module `guard.py`. Classes: `ToolGuard`.
 
 Python module `history.py`. Classes: `ActivitySource`. Functions: `read_page`.
 
-[`services/cowork_agent/acp/history.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/history.py) · code · 4698 bytes
+[`services/cowork_agent/acp/history.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/history.py) · code · 6480 bytes
 
 ### hook.py
 
@@ -41,14 +41,14 @@ Python module `observations.py`. Classes: `Observations`.
 
 Python module `runtime.py`. Classes: `AcpRuntime`. Functions: `_answered`.
 
-[`services/cowork_agent/acp/runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/runtime.py) · code · 14604 bytes
+[`services/cowork_agent/acp/runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/runtime.py) · code · 14738 bytes
 
 ### session.py
 
 Python module `session.py`. Classes: `_Plain`, `AcpSession`. Functions: `usage_of`,
 `mcp_servers`.
 
-[`services/cowork_agent/acp/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/session.py) · code · 24673 bytes
+[`services/cowork_agent/acp/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/session.py) · code · 25639 bytes
 
 ### transport.py
 
@@ -56,4 +56,4 @@ Python module `transport.py`. Classes: `AcpResponseError`, `AcpConnection`.
 
 [`services/cowork_agent/acp/transport.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/acp/transport.py) · code · 4939 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

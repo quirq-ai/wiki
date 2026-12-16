@@ -10,16 +10,16 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 agy's stream-json (``--input-format stream-json --output-format stream-json``), as the fake
 speaks it: agy 1.4.10's shapes, read live (`/home/coder/scratch/c2v2/live/FINDINGS.md`).
-Functions: `version`, `plugin_list`, `models`, `usage`, `probes`, `user_message`, `init`,
-`step`, and 11 more.
+Functions: `version`, `plugin_list`, `models`, `help_text`, `usage`, `probes`,
+`user_message`, `init`, and 12 more.
 
-[`tests/fakes/agy/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/__init__.py) · code · 9441 bytes
+[`tests/fakes/agy/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/__init__.py) · code · 9823 bytes
 
 ### acp.py
 
 `agy acp`: the Agent Client Protocol over stdio, as the fake speaks it. Functions: `probes`,
 `call`, `set_mode`, `refuse`, `opened`, `initialize`, `started`, `loaded`, and 12 more.
 
-[`tests/fakes/agy/acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/acp.py) · code · 9908 bytes
+[`tests/fakes/agy/acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/acp.py) · code · 9959 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

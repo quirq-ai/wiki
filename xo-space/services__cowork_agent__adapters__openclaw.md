@@ -124,4 +124,4 @@ OpenClaw visualizer source — tails `~/.openclaw/agents//sessions/.jsonl`. Clas
 
 [`services/cowork_agent/adapters/openclaw/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/openclaw/visualizer_source.py) · code · 12431 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

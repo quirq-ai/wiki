@@ -39,4 +39,4 @@ Machine-local live-presence snapshot sink, one file per project. Functions: `res
 
 [`services/cowork_agent/visualizer/sinks/timeline.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sinks/timeline.py) · code · 6935 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

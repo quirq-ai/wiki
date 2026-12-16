@@ -8,8 +8,8 @@ Build, observe and measure agentic work — locally, across every coding agent y
 - [Activity history](../_activity/repos/xo-space.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-14T16:10:47Z`
-- Snapshot SHA: `1d902511201b`
+- Last push: `2026-12-15T15:00:57Z`
+- Snapshot SHA: `66c93482047c`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -43,6 +43,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `config/agents/grokbot` | 3 | [config__agents__grokbot.md](config__agents__grokbot.md) |
 | `config/agents/hermes` | 6 | [config__agents__hermes.md](config__agents__hermes.md) |
 | `config/agents/openclaw` | 6 | [config__agents__openclaw.md](config__agents__openclaw.md) |
+| `config/agents/opencode` | 3 | [config__agents__opencode.md](config__agents__opencode.md) |
 | `config/skills` | 1 | [config__skills.md](config__skills.md) |
 | `infra` | 1 | [infra.md](infra.md) |
 | `plugin` | 1 | [plugin.md](plugin.md) |
@@ -67,10 +68,10 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `routers` | 10 | [routers.md](routers.md) |
 | `routers/auth` | 2 | [routers__auth.md](routers__auth.md) |
 | `routers/cowork_agent` | 21 | [routers__cowork_agent.md](routers__cowork_agent.md) |
-| `routers/cowork_agent/bff` | 19 | [routers__cowork_agent__bff.md](routers__cowork_agent__bff.md) |
+| `routers/cowork_agent/bff` | 20 | [routers__cowork_agent__bff.md](routers__cowork_agent__bff.md) |
 | `routers/cowork_agent/connectors` | 9 | [routers__cowork_agent__connectors.md](routers__cowork_agent__connectors.md) |
 | `routers/cowork_agent/coworker` | 5 | [routers__cowork_agent__coworker.md](routers__cowork_agent__coworker.md) |
-| `routers/cowork_agent/runtimes` | 2 | [routers__cowork_agent__runtimes.md](routers__cowork_agent__runtimes.md) |
+| `routers/cowork_agent/runtimes` | 3 | [routers__cowork_agent__runtimes.md](routers__cowork_agent__runtimes.md) |
 | `routers/cowork_agent/storm` | 18 | [routers__cowork_agent__storm.md](routers__cowork_agent__storm.md) |
 | `routers/status` | 4 | [routers__status.md](routers__status.md) |
 | `scripts` | 9 | [scripts.md](scripts.md) |
@@ -80,28 +81,33 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `services/cowork_agent` | 19 | [services__cowork_agent.md](services__cowork_agent.md) |
 | `services/cowork_agent/acp` | 8 | [services__cowork_agent__acp.md](services__cowork_agent__acp.md) |
 | `services/cowork_agent/adapters` | 10 | [services__cowork_agent__adapters.md](services__cowork_agent__adapters.md) |
-| `services/cowork_agent/adapters/antigravity` | 13 | [services__cowork_agent__adapters__antigravity.md](services__cowork_agent__adapters__antigravity.md) |
+| `services/cowork_agent/adapters/antigravity` | 12 | [services__cowork_agent__adapters__antigravity.md](services__cowork_agent__adapters__antigravity.md) |
 | `services/cowork_agent/adapters/antigravity/lifecycle` | 3 | [services__cowork_agent__adapters__antigravity__lifecycle.md](services__cowork_agent__adapters__antigravity__lifecycle.md) |
 | `services/cowork_agent/adapters/antigravity/runtime` | 17 | [services__cowork_agent__adapters__antigravity__runtime.md](services__cowork_agent__adapters__antigravity__runtime.md) |
 | `services/cowork_agent/adapters/antigravity/runtime/plugin` | 2 | [services__cowork_agent__adapters__antigravity__runtime__plugin.md](services__cowork_agent__adapters__antigravity__runtime__plugin.md) |
 | `services/cowork_agent/adapters/antigravity/usage` | 3 | [services__cowork_agent__adapters__antigravity__usage.md](services__cowork_agent__adapters__antigravity__usage.md) |
-| `services/cowork_agent/adapters/claude_code` | 16 | [services__cowork_agent__adapters__claude_code.md](services__cowork_agent__adapters__claude_code.md) |
+| `services/cowork_agent/adapters/claude_code` | 15 | [services__cowork_agent__adapters__claude_code.md](services__cowork_agent__adapters__claude_code.md) |
 | `services/cowork_agent/adapters/claude_code/lifecycle` | 3 | [services__cowork_agent__adapters__claude_code__lifecycle.md](services__cowork_agent__adapters__claude_code__lifecycle.md) |
 | `services/cowork_agent/adapters/claude_code/runtime` | 11 | [services__cowork_agent__adapters__claude_code__runtime.md](services__cowork_agent__adapters__claude_code__runtime.md) |
 | `services/cowork_agent/adapters/claude_code/usage` | 2 | [services__cowork_agent__adapters__claude_code__usage.md](services__cowork_agent__adapters__claude_code__usage.md) |
-| `services/cowork_agent/adapters/codex` | 16 | [services__cowork_agent__adapters__codex.md](services__cowork_agent__adapters__codex.md) |
+| `services/cowork_agent/adapters/codex` | 15 | [services__cowork_agent__adapters__codex.md](services__cowork_agent__adapters__codex.md) |
 | `services/cowork_agent/adapters/codex/lifecycle` | 3 | [services__cowork_agent__adapters__codex__lifecycle.md](services__cowork_agent__adapters__codex__lifecycle.md) |
 | `services/cowork_agent/adapters/codex/runtime` | 11 | [services__cowork_agent__adapters__codex__runtime.md](services__cowork_agent__adapters__codex__runtime.md) |
 | `services/cowork_agent/adapters/codex/usage` | 2 | [services__cowork_agent__adapters__codex__usage.md](services__cowork_agent__adapters__codex__usage.md) |
-| `services/cowork_agent/adapters/grok_build` | 7 | [services__cowork_agent__adapters__grok_build.md](services__cowork_agent__adapters__grok_build.md) |
-| `services/cowork_agent/adapters/grok_build/lifecycle` | 1 | [services__cowork_agent__adapters__grok_build__lifecycle.md](services__cowork_agent__adapters__grok_build__lifecycle.md) |
-| `services/cowork_agent/adapters/grok_build/runtime` | 1 | [services__cowork_agent__adapters__grok_build__runtime.md](services__cowork_agent__adapters__grok_build__runtime.md) |
+| `services/cowork_agent/adapters/grok_build` | 8 | [services__cowork_agent__adapters__grok_build.md](services__cowork_agent__adapters__grok_build.md) |
+| `services/cowork_agent/adapters/grok_build/lifecycle` | 2 | [services__cowork_agent__adapters__grok_build__lifecycle.md](services__cowork_agent__adapters__grok_build__lifecycle.md) |
+| `services/cowork_agent/adapters/grok_build/runtime` | 2 | [services__cowork_agent__adapters__grok_build__runtime.md](services__cowork_agent__adapters__grok_build__runtime.md) |
 | `services/cowork_agent/adapters/grok_build/usage` | 2 | [services__cowork_agent__adapters__grok_build__usage.md](services__cowork_agent__adapters__grok_build__usage.md) |
 | `services/cowork_agent/adapters/grokbot` | 8 | [services__cowork_agent__adapters__grokbot.md](services__cowork_agent__adapters__grokbot.md) |
 | `services/cowork_agent/adapters/hermes` | 19 | [services__cowork_agent__adapters__hermes.md](services__cowork_agent__adapters__hermes.md) |
 | `services/cowork_agent/adapters/hermes/usage` | 3 | [services__cowork_agent__adapters__hermes__usage.md](services__cowork_agent__adapters__hermes__usage.md) |
 | `services/cowork_agent/adapters/openclaw` | 17 | [services__cowork_agent__adapters__openclaw.md](services__cowork_agent__adapters__openclaw.md) |
 | `services/cowork_agent/adapters/openclaw/usage` | 3 | [services__cowork_agent__adapters__openclaw__usage.md](services__cowork_agent__adapters__openclaw__usage.md) |
+| `services/cowork_agent/adapters/opencode` | 15 | [services__cowork_agent__adapters__opencode.md](services__cowork_agent__adapters__opencode.md) |
+| `services/cowork_agent/adapters/opencode/lifecycle` | 2 | [services__cowork_agent__adapters__opencode__lifecycle.md](services__cowork_agent__adapters__opencode__lifecycle.md) |
+| `services/cowork_agent/adapters/opencode/runtime` | 9 | [services__cowork_agent__adapters__opencode__runtime.md](services__cowork_agent__adapters__opencode__runtime.md) |
+| `services/cowork_agent/adapters/opencode/runtime/plugin` | 2 | [services__cowork_agent__adapters__opencode__runtime__plugin.md](services__cowork_agent__adapters__opencode__runtime__plugin.md) |
+| `services/cowork_agent/adapters/opencode/usage` | 2 | [services__cowork_agent__adapters__opencode__usage.md](services__cowork_agent__adapters__opencode__usage.md) |
 | `services/cowork_agent/connectors` | 2 | [services__cowork_agent__connectors.md](services__cowork_agent__connectors.md) |
 | `services/cowork_agent/connectors/composio` | 10 | [services__cowork_agent__connectors__composio.md](services__cowork_agent__connectors__composio.md) |
 | `services/cowork_agent/connectors/gdrive` | 2 | [services__cowork_agent__connectors__gdrive.md](services__cowork_agent__connectors__gdrive.md) |
@@ -115,9 +121,9 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `services/cowork_agent/registry` | 6 | [services__cowork_agent__registry.md](services__cowork_agent__registry.md) |
 | `services/cowork_agent/storm` | 13 | [services__cowork_agent__storm.md](services__cowork_agent__storm.md) |
 | `services/cowork_agent/storm/chats` | 26 | [services__cowork_agent__storm__chats.md](services__cowork_agent__storm__chats.md) |
-| `services/cowork_agent/storm/comms` | 12 | [services__cowork_agent__storm__comms.md](services__cowork_agent__storm__comms.md) |
+| `services/cowork_agent/storm/comms` | 13 | [services__cowork_agent__storm__comms.md](services__cowork_agent__storm__comms.md) |
 | `services/cowork_agent/storm/control` | 5 | [services__cowork_agent__storm__control.md](services__cowork_agent__storm__control.md) |
-| `services/cowork_agent/storm/engine` | 11 | [services__cowork_agent__storm__engine.md](services__cowork_agent__storm__engine.md) |
+| `services/cowork_agent/storm/engine` | 12 | [services__cowork_agent__storm__engine.md](services__cowork_agent__storm__engine.md) |
 | `services/cowork_agent/storm/jobs` | 4 | [services__cowork_agent__storm__jobs.md](services__cowork_agent__storm__jobs.md) |
 | `services/cowork_agent/storm/presets` | 5 | [services__cowork_agent__storm__presets.md](services__cowork_agent__storm__presets.md) |
 | `services/cowork_agent/storm/presets/prompts` | 3 | [services__cowork_agent__storm__presets__prompts.md](services__cowork_agent__storm__presets__prompts.md) |
@@ -157,11 +163,12 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `space_ui/js` | 1 | [space_ui__js.md](space_ui__js.md) |
 | `space_ui/js/core` | 30 | [space_ui__js__core.md](space_ui__js__core.md) |
 | `space_ui/js/views` | 22 | [space_ui__js__views.md](space_ui__js__views.md) |
-| `tests` | 286 | [tests.md](tests.md) |
+| `tests` | 313 | [tests.md](tests.md) |
 | `tests/fakes` | 5 | [tests__fakes.md](tests__fakes.md) |
 | `tests/fakes/agy` | 2 | [tests__fakes__agy.md](tests__fakes__agy.md) |
 | `tests/fakes/claude` | 1 | [tests__fakes__claude.md](tests__fakes__claude.md) |
 | `tests/fakes/codex` | 1 | [tests__fakes__codex.md](tests__fakes__codex.md) |
+| `tests/fakes/opencode` | 7 | [tests__fakes__opencode.md](tests__fakes__opencode.md) |
 | `tests/fixtures` | 1 | [tests__fixtures.md](tests__fixtures.md) |
 | `tests/fixtures/advisory` | 3 | [tests__fixtures__advisory.md](tests__fixtures__advisory.md) |
 | `tests/fixtures/claude-home` | 0 | [tests__fixtures__claude-home.md](tests__fixtures__claude-home.md) |
@@ -213,4 +220,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `utils` | 6 | [utils.md](utils.md) |
 | `utils/commands` | 2 | [utils__commands.md](utils__commands.md) |
 
-_Generated 2026-12-14 23:42 UTC._
+_Generated 2026-12-16 01:41 UTC._

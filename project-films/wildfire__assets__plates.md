@@ -27,4 +27,4 @@ executable source.
 
 [`wildfire/assets/plates/sweep.svg`](https://github.com/quirq-ai/project-films/blob/main/wildfire/assets/plates/sweep.svg) · code · 20932 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

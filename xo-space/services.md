@@ -42,7 +42,7 @@ what they print. Classes: `GitFailed`, `Entry`, `Change`. Functions: `git`, `git
 `git_streaming`, `git_bytes`, `git_out`, `version`, `relative_paths`, `default_branch`, and
 6 more.
 
-[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 14464 bytes
+[`services/git_safe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/git_safe.py) · code · 14417 bytes
 
 ### loop_watchdog.py
 
@@ -129,4 +129,4 @@ The canonical `.xo/` directory every xo-project carries. Classes: `EnsureReport`
 
 [`services/xo_structure.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_structure.py) · code · 11642 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

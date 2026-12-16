@@ -78,4 +78,4 @@ generated blobs.
 
 [`docs/brand/xo/by-type/images/raster/gif/xo-swarm__device-activation.gif`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/images/raster/gif/xo-swarm__device-activation.gif) · binary · 362041 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

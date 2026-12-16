@@ -62,6 +62,12 @@ HTTP glue for Space BFF routes: ServiceError to HTTPException/response, and Forb
 
 [`routers/cowork_agent/bff/errors.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/errors.py) · code · 1011 bytes
 
+### fields.py
+
+Request fields the BFF routes share.
+
+[`routers/cowork_agent/bff/fields.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/fields.py) · code · 451 bytes
+
 ### filters.py
 
 Visibility and validation predicates for the BFF layer. Functions: `is_valid_key`,
@@ -165,4 +171,4 @@ projects/{project_id}/download`, `GET /api/xo-projects/{project_id}/file-history
 
 [`routers/cowork_agent/bff/xo_projects.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_projects.py) · code · 26016 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

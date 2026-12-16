@@ -33,7 +33,7 @@ Classes: `EngineElsewhere`, `EngineLock`. Functions: `lock_path`.
 Bringing an older store to this build's schema, in place (ch 08 §2). Classes:
 `MigrationMismatch`. Functions: `steps_from`, `rehearse`, `migrate`.
 
-[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 18501 bytes
+[`services/cowork_agent/storm/store/migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/migrations.py) · code · 20890 bytes
 
 ### recovery.py
 
@@ -58,6 +58,6 @@ thread's git state and summary, a chat's seen mark, and what it made; v3 -- adds
 founder's intents, the ledger, a review item's subject, and the -- goals, tasks, results,
 timers and leases, per the record design v2, and -- drops the pools' own copies of usage.
 
-[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 36287 bytes
+[`services/cowork_agent/storm/store/schema.sql`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/store/schema.sql) · code · 36409 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

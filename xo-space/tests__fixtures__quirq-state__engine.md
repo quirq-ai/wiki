@@ -14,6 +14,6 @@ worktree was removed. CREATE TABLE made ( id TEXT PRIMARY KEY, seq INTEGER NOT N
 TEXT NOT NULL REFERENCES chats (id) ON DELETE CASCADE, thread_ts TEXT, message_id TEXT,
 turn_id TEXT, kind TEXT NOT NULL CHECK (kind IN ('file', 'image', 'link', 'branch.
 
-[`tests/fixtures/quirq-state/engine/xo.db.sql`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/engine/xo.db.sql) · code · 47249 bytes
+[`tests/fixtures/quirq-state/engine/xo.db.sql`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/engine/xo.db.sql) · code · 47371 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

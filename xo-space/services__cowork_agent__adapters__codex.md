@@ -38,13 +38,6 @@ Codex channels-status view. Functions: `build_status_view`, `get_channels_status
 
 [`services/cowork_agent/adapters/codex/channels_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/channels_status.py) · code · 891 bytes
 
-### models.py
-
-codex model listing (/api/models). Functions: `model_rows`, `list_models`. Built with
-FastAPI.
-
-[`services/cowork_agent/adapters/codex/models.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/models.py) · code · 1681 bytes
-
 ### models_status.py
 
 Codex models-status view (Twin A — CLI exit-code probe). Functions: `build_status_view`,
@@ -117,4 +110,4 @@ Classes: `Source`. Functions: `_uuid_from_rollout`.
 
 [`services/cowork_agent/adapters/codex/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/visualizer_source.py) · code · 17267 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

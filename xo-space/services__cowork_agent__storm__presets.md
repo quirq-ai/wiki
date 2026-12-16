@@ -16,16 +16,16 @@ Presets: every storm surface becomes a `SessionSpec` (design ch 10). Functions: 
 
 What every preset shares (design ch 10 §2) and the rules that read a runtime's feature list
 instead of its name (ch 10 §5; §0.70, §0.90). Classes: `Intelligence`, `PresetContext`,
-`PresetResult`, `PresetRefused`. Functions: `offered`, `thread_mode`, `default_effort`,
-`intended_effort`, `role_prompt`, `fingerprint`, `with_persona`, `persona_record`.
+`PresetResult`, `PresetRefused`. Functions: `offered`, `thread_mode`, `intended_effort`,
+`role_prompt`, `fingerprint`, `with_persona`, `persona_record`.
 
-[`services/cowork_agent/storm/presets/common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/common.py) · code · 7700 bytes
+[`services/cowork_agent/storm/presets/common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/common.py) · code · 8862 bytes
 
 ### coordinators.py
 
 The workspace and project coordinators (design ch 10 §4.2, §4.3). Functions: `build`.
 
-[`services/cowork_agent/storm/presets/coordinators.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/coordinators.py) · code · 2630 bytes
+[`services/cowork_agent/storm/presets/coordinators.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/coordinators.py) · code · 2620 bytes
 
 ### plain_chat.py
 
@@ -38,6 +38,6 @@ owner decisions ch 10 §13.3–§13.5). Functions: `build`.
 
 A thread, and a job run, which is a thread (design ch 10 §4.4, §4.5). Functions: `build`.
 
-[`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 2681 bytes
+[`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 2671 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

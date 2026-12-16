@@ -12,8 +12,26 @@ Sets up one film folder from the explainer-film skill's template: node scripts/n
 <id> Copies the template into <id>/ (never over an existing folder), switches it to the
 paper look, names the HUD line and the delivered files after the project, installs the
 engine, and shallow-clones the project's repo (read only, gitignored) into <id>/.src/<repo>.
+The writings films share one clone, .sources/writings, linked as <id>/.src/writings.
 
-[`scripts/new-film.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/new-film.mjs) · code · 2737 bytes
+[`scripts/new-film.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/new-film.mjs) · code · 3901 bytes
+
+### render.sh
+
+Renders one finished film, in a queue, so that films made side by side share this Mac
+Shebang `#!/usr/bin/env bash`. Functions: `take`, `fail`.
+
+[`scripts/render.sh`](https://github.com/quirq-ai/project-films/blob/main/scripts/render.sh) · code · 2223 bytes
+
+### scene-lint.mjs
+
+What breaks a film's timeline without saying so: a word that is not in the line, or an id
+that is not in the scene. One miss stops the runtime, and every scene then shows at once.
+node scripts/scene-lint.mjs <film id> (from project-films) For every scene it checks w("x",
+n), k.word(seg, "x", n) and ctx.word("x", n) against the recorded words
+(assets/audio/vo/meta.json), and $("#sNN-...") against the ids in its html.
+
+[`scripts/scene-lint.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/scene-lint.mjs) · code · 3004 bytes
 
 ### shoot.mjs
 
@@ -23,12 +41,22 @@ cannot do: it turns the GPU off and runs on virtual time.
 
 [`scripts/shoot.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/shoot.mjs) · code · 6503 bytes
 
+### text-times.mjs
+
+Is every piece of text up long enough to read? Opens a copy of the built film, steps through
+it and lists the text that is readable (opacity 0.6 or more) for under LIMIT seconds. node
+scripts/text-times.mjs <film id> [limit = 2] (from project-films, after src/film.mjs) Only
+text with a word in it is listed, not lone numbers or bytes. Nothing in the film is changed.
+Text that moves on to another place may be listed too, and is fine.
+
+[`scripts/text-times.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/text-times.mjs) · code · 4914 bytes
+
 ### verify.sh
 
 The lead's check of a finished film: delivered files, lengths, loudness, dashes in the
 film's own files, the hearing check and the frame table. Shebang `#!/usr/bin/env bash`.
 
-[`scripts/verify.sh`](https://github.com/quirq-ai/project-films/blob/main/scripts/verify.sh) · code · 2073 bytes
+[`scripts/verify.sh`](https://github.com/quirq-ai/project-films/blob/main/scripts/verify.sh) · code · 2371 bytes
 
 ### watch.html
 
@@ -45,4 +73,13 @@ built from scripts/watch.html, that plays every film in the portfolio's order. L
 
 [`scripts/watch.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/watch.mjs) · code · 6764 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+### youtube.mjs
+
+Writes what YouTube asks for when a film is uploaded, from the film's own files: node
+scripts/youtube.mjs [id ...] (no ids: every film of writings.json that has been rendered)
+out/<id>/youtube.txt holds the title, the description with its links and chapters, and the
+tags. Chapters are the frame names of src/film.mjs.
+
+[`scripts/youtube.mjs`](https://github.com/quirq-ai/project-films/blob/main/scripts/youtube.mjs) · code · 3800 bytes
+
+_Generated 2026-12-16 01:40 UTC from `main`._

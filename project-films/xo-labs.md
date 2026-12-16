@@ -89,4 +89,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`xo-labs/package.json`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/package.json) · code · 781 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

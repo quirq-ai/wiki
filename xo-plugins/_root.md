@@ -14,9 +14,17 @@ Extensionless file `.gitattributes`. text=auto eol=lf.
 
 ### README.md
 
-The project README (“XO plugins for Claude Code and Codex”). A marketplace, xo, with XO's
-plugins. For Codex, see [Codex](#codex).
+The project README (“XO plugins for Claude Code, Codex, Antigravity and the Grok CLI”). A
+marketplace, xo, with XO's plugins. For Codex, see [Codex](#codex); for Antigravity, see
+[Antigravity](#antigravity); for the Grok CLI, see [Grok CLI](#grok-cli).
 
-[`README.md`](https://github.com/quirq-ai/xo-plugins/blob/main/README.md) · code · 3214 bytes
+[`README.md`](https://github.com/quirq-ai/xo-plugins/blob/main/README.md) · code · 5518 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+### mcp_config.json
+
+JSON configuration file `mcp_config.json` with top-level keys `mcpServers`. Used at runtime
+or during the build rather than as library source.
+
+[`mcp_config.json`](https://github.com/quirq-ai/xo-plugins/blob/main/mcp_config.json) · code · 93 bytes
+
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -31,7 +31,7 @@ Agent manifest registry. Classes: `AgentManifest`, `UnknownRuntime`. Functions:
 `listed_agents`, `preferred_runtime`, `set_preferred_runtime`, `runtimes`, `runtime`,
 `installed`, `installed_runtimes`, `default_runtime`, and 7 more.
 
-[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 13890 bytes
+[`services/cowork_agent/registry/agent_registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/agent_registry.py) · code · 14149 bytes
 
 ### agent_settings.py
 
@@ -47,4 +47,4 @@ Environment, paths, and constants for the cowork_agent subsystem. Functions:
 
 [`services/cowork_agent/registry/settings.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/registry/settings.py) · code · 3267 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

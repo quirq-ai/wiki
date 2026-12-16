@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`wiki/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/audio/audio.json) · code · 4283 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

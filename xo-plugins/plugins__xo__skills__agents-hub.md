@@ -21,6 +21,6 @@ Talk to the user's Agents Hub: connect with the hub's device login, then start a
 tasks. Every call goes through this script, so it runs the same in any shell (PowerShell,
 bash, zsh) and the hub token never passes through the shell or the conversation.
 
-[`plugins/xo/skills/agents-hub/hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo/skills/agents-hub/hub.mjs) · code · 12396 bytes
+[`plugins/xo/skills/agents-hub/hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo/skills/agents-hub/hub.mjs) · code · 12468 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

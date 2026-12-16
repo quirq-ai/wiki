@@ -11,15 +11,15 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 codex's lifecycle (the `lifecycle` capability): where its CLI is, its login, account, sign-
 in and the credential an `openai` account listener is given. Functions: `find_binary`.
 
-[`services/cowork_agent/adapters/codex/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/__init__.py) · code · 1754 bytes
+[`services/cowork_agent/adapters/codex/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/__init__.py) · code · 1826 bytes
 
 ### login.py
 
 Is codex signed in, and with what: read from `$CODEX_HOME/auth.json` only, never a vendor
 call. Functions: `codex_home`, `read_auth`, `signed_in`, `identity`, `account_fingerprint`,
-`api_key_login`, `logged_in`, `credential`.
+`api_key_login`, `logged_in`, `credential`, and 1 more.
 
-[`services/cowork_agent/adapters/codex/lifecycle/login.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/login.py) · code · 5318 bytes
+[`services/cowork_agent/adapters/codex/lifecycle/login.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/login.py) · code · 6191 bytes
 
 ### signin.py
 
@@ -28,4 +28,4 @@ waits until the person has entered it. Functions: `auth_url`, `legacy_view`.
 
 [`services/cowork_agent/adapters/codex/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/lifecycle/signin.py) · code · 1678 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

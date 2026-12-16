@@ -34,7 +34,7 @@ Every runtime's usage as one answer, for every usage view. Classes: `Usage`. Fun
 Reading what changed: every runtime's files, through its own reader, into the store.
 Classes: `Reader`.
 
-[`services/telemetry/ingest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/ingest.py) · code · 8514 bytes
+[`services/telemetry/ingest.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/ingest.py) · code · 11135 bytes
 
 ### pricing.py
 
@@ -69,7 +69,7 @@ Classes: `Session`, `Prompt`, `Call`, `Tool`, `ToolResult`. Functions: `micros`,
 The runtimes the usage service reads, found through the adapter loader. Classes: `Runtime`.
 Functions: `file_stamp`, `runtimes`, `runtime`.
 
-[`services/telemetry/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/runtimes.py) · code · 6827 bytes
+[`services/telemetry/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/runtimes.py) · code · 7522 bytes
 
 ### sessions_view.py
 
@@ -85,4 +85,4 @@ Classes: `_CorruptStore`, `Store`. Functions: `zone_of`.
 
 [`services/telemetry/store.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/store.py) · code · 26882 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

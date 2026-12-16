@@ -18,7 +18,7 @@ What a runtime's adapter declares for its lifecycle: `SPEC`, exported by
 `adapters//lifecycle/__init__.py`. Classes: `SignIn`, `Credential`, `Legacy`,
 `LifecycleSpec`, `LifecycleError`.
 
-[`services/runtime_lifecycle/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/contract.py) · code · 3660 bytes
+[`services/runtime_lifecycle/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/contract.py) · code · 4056 bytes
 
 ### events.py
 
@@ -53,7 +53,7 @@ Every runtime with a lifecycle: an adapter with a `lifecycle` capability (its `S
 lifecycle` block of its manifest. Classes: `Runtime`. Functions: `version_of`,
 `cli_installed`, `runtimes`, `get`.
 
-[`services/runtime_lifecycle/registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/registry.py) · code · 2802 bytes
+[`services/runtime_lifecycle/registry.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/registry.py) · code · 2944 bytes
 
 ### signin.py
 
@@ -69,7 +69,7 @@ one component serves every runtime). Classes: `CodeBody`, `_Session`. Functions:
 A runtime's lifecycle state, derived from its binary on PATH, its local login check and the
 job XO runs on it, if any. Functions: `state`.
 
-[`services/runtime_lifecycle/state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/state.py) · code · 1882 bytes
+[`services/runtime_lifecycle/state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/state.py) · code · 2292 bytes
 
 ### views.py
 
@@ -78,4 +78,4 @@ The sign-in's events as the engine's own frames (`standard`), and the pieces a r
 
 [`services/runtime_lifecycle/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/views.py) · code · 1619 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

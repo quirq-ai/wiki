@@ -34,13 +34,6 @@ Antigravity (agy) channels-status view. Functions: `build_status_view`,
 
 [`services/cowork_agent/adapters/antigravity/channels_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/channels_status.py) · code · 901 bytes
 
-### models.py
-
-antigravity model listing (/api/models). Functions: `model_rows`, `list_models`. Built with
-FastAPI.
-
-[`services/cowork_agent/adapters/antigravity/models.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/models.py) · code · 1819 bytes
-
 ### models_status.py
 
 Antigravity (agy) models-status view — the "not logged in" surface. Functions:
@@ -98,4 +91,4 @@ emits normalised activity events. Classes: `Source`.
 
 [`services/cowork_agent/adapters/antigravity/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/visualizer_source.py) · code · 7203 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

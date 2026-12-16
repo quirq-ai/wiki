@@ -39,7 +39,7 @@ with the session's baseline. Classes: `CheckFailed`, `Watch`, `Entry`, `Scan`, `
 `_Walk`, `TreeEntry`, `Change`, and 2 more. Functions: `scan`, `base_tree`,
 `against_commit`, `against_snapshot`, `inspect`, `describe`.
 
-[`services/cowork_agent/storm/review/integrity.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/integrity.py) · code · 45770 bytes
+[`services/cowork_agent/storm/review/integrity.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/integrity.py) · code · 47992 bytes
 
 ### integrity_watch.py
 
@@ -48,7 +48,7 @@ it runs, the baselines it keeps, and the report it opens. Classes: `Target`,
 `IntegrityWatch`. Functions: `_by_person`, `_never_watched`, `_late`, `_target`,
 `_has_baseline`, `_baseline`, `_keep_baseline`, `_has_run`, and 7 more.
 
-[`services/cowork_agent/storm/review/integrity_watch.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/integrity_watch.py) · code · 27513 bytes
+[`services/cowork_agent/storm/review/integrity_watch.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/integrity_watch.py) · code · 28256 bytes
 
 ### items.py
 
@@ -78,7 +78,7 @@ Reading a command's options the way the program itself does (GNU getopt). Classe
 Where a path lands, for the policy engine (design ch 15 §2.2, §4; ch 16 §2.1). Classes:
 `Place`, `Places`. Functions: `cli_homes`, `declared_project_config_paths`, `glob_match`.
 
-[`services/cowork_agent/storm/review/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/paths.py) · code · 11156 bytes
+[`services/cowork_agent/storm/review/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/paths.py) · code · 11180 bytes
 
 ### policy.py
 
@@ -127,4 +127,4 @@ A small shell parser for the policy engine (design ch 15 §2.1; decision §0.61)
 
 [`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92984 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -70,7 +70,7 @@ The developer guide (“Developing xo-space”). A practical guide to working in
 how it's wired, where things live, how to run and validate it, and how to add a new agent
 backend without touching core code.
 
-[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 71358 bytes
+[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 71801 bytes
 
 ### Dockerfile
 
@@ -166,7 +166,7 @@ script via `if __name__ == '__main__'`. Defines the `app` application object. HT
 `POST /app/update`. Functions: `lifespan`, `root`, `health_check`, `debug_ai_auth`,
 `gateway_restart`, `app_restart`, `app_update`. Built with FastAPI.
 
-[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 48443 bytes
+[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 48469 bytes
 
 ### uninstall.sh
 
@@ -177,4 +177,4 @@ uninstall.sh — remove everything install.sh created, keeping your projects. Sh
 
 [`uninstall.sh`](https://github.com/quirq-ai/xo-space/blob/main/uninstall.sh) · code · 15758 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

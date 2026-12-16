@@ -35,4 +35,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`openworld/assets/plates/src/data/truck.json`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/plates/src/data/truck.json) · code · 22101 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

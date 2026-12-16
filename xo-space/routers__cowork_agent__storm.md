@@ -27,7 +27,7 @@ Routes for workspace and project chats: messages, threads (with delete and resto
 events and memory, and Try once (`POST /api/chat/try`: one read-only run of a saved agent,
 an unsaved form or an open card). Defines the `router` application object.
 
-[`routers/cowork_agent/storm/chats.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/chats.py) · code · 12104 bytes
+[`routers/cowork_agent/storm/chats.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/chats.py) · code · 12092 bytes
 
 ### comms.py
 
@@ -121,7 +121,7 @@ Storm's runtimes (ch 17 §2.7) Defines the `router` application object. HTTP rou
 /api/chat/chats/{chat_id}/runtime-policy`, and 1 more. Classes: `RuntimePolicy`,
 `ContinueThread`.
 
-[`routers/cowork_agent/storm/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/runtimes.py) · code · 7925 bytes
+[`routers/cowork_agent/storm/runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/runtimes.py) · code · 8099 bytes
 
 ### sessions.py
 
@@ -130,7 +130,7 @@ Storm's sessions (ch 17 §2.1) Defines the `router` application object. HTTP rou
 /api/chat/sessions/{session_id}`. Classes: `SessionUpdate`. Functions: `list_sessions`,
 `get_session`, `update_session`.
 
-[`routers/cowork_agent/storm/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/sessions.py) · code · 2555 bytes
+[`routers/cowork_agent/storm/sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/sessions.py) · code · 2568 bytes
 
 ### shape.py
 
@@ -167,4 +167,4 @@ routes: `GET /api/chat/worktrees`, `POST /api/chat/worktrees/{chat_id}/{thread_t
 
 [`routers/cowork_agent/storm/worktrees.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/worktrees.py) · code · 3295 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

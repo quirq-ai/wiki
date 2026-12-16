@@ -9,9 +9,9 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### __init__.py
 
 Storm's session engine (design ch 07): it runs every session end to end. Functions:
-`load_runtime`, `runtime_providers`, `current`, `boot`, `shutdown`.
+`load_runtime`, `runtime_providers`, `current`, `catalogs`, `boot`, `shutdown`.
 
-[`services/cowork_agent/storm/engine/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/__init__.py) · code · 5123 bytes
+[`services/cowork_agent/storm/engine/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/__init__.py) · code · 5423 bytes
 
 ### admission.py
 
@@ -19,20 +19,27 @@ Admission: which ready session goes next, and whether its pool lets a new turn s
 §5; w2-w3 design §3.4, §5). Classes: `Wait`, `Seen`, `Pool`, `Candidate`. Functions:
 `window_state`, `windows_now`, `standing`, `effective_rank`, `fair_order`.
 
-[`services/cowork_agent/storm/engine/admission.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/admission.py) · code · 17362 bytes
+[`services/cowork_agent/storm/engine/admission.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/admission.py) · code · 17373 bytes
 
 ### catalog.py
 
 An agent's catalog: its models and the efforts each takes (design ch 10 §3.3), read from its
-runtime. Classes: `Catalog`.
+runtime. Classes: `Catalog`, `Catalogs`. Functions: `_storable`.
 
-[`services/cowork_agent/storm/engine/catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/catalog.py) · code · 3760 bytes
+[`services/cowork_agent/storm/engine/catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/catalog.py) · code · 8865 bytes
+
+### catalog_rows.py
+
+Build API and conversation tool rows from the same model catalog. Functions: `last_used`,
+`http_rows`, `http_models`, `runtime_rows`, `agent_rows`.
+
+[`services/cowork_agent/storm/engine/catalog_rows.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/catalog_rows.py) · code · 2748 bytes
 
 ### engine.py
 
 """The session engine: runs every storm session end to end (design ch 07).
 
-[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 136362 bytes
+[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 140519 bytes
 
 ### model.py
 
@@ -92,4 +99,4 @@ A `SessionSpec as the store keeps it (sessions.spec`), and back. Functions:
 
 [`services/cowork_agent/storm/engine/specs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/specs.py) · code · 2857 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -27,4 +27,4 @@ executable source.
 
 [`quirq-orbit/assets/plates/nobuild.svg`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/assets/plates/nobuild.svg) · code · 11500 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

@@ -31,6 +31,6 @@ Models status API router. Defines the `router` application object. HTTP routes: 
 Providers status API router. Defines the `router` application object. HTTP routes: `GET
 /status`. Functions: `providers_status`.
 
-[`routers/status/providers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/providers.py) · code · 3326 bytes
+[`routers/status/providers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/status/providers.py) · code · 3322 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

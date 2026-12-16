@@ -34,4 +34,4 @@ executable source.
 
 [`notebook-chess/assets/plates/search.svg`](https://github.com/quirq-ai/project-films/blob/main/notebook-chess/assets/plates/search.svg) · code · 35596 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

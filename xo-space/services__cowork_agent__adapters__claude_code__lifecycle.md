@@ -11,15 +11,15 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 claude's lifecycle (the `lifecycle` capability): where its CLI is, its login, account and
 sign-in. Functions: `find_binary`.
 
-[`services/cowork_agent/adapters/claude_code/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/__init__.py) · code · 1637 bytes
+[`services/cowork_agent/adapters/claude_code/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/__init__.py) · code · 1747 bytes
 
 ### login.py
 
 Is claude signed in, on which account, and by an API key: read from its own files and
 today's auth function (`apply_auth`), never a vendor call. Functions: `native_login`,
-`logged_in`, `account_fingerprint`, `api_key_login`, `login_identity`.
+`logged_in`, `account_fingerprint`, `api_key_login`, `login_identity`, `signed_in_email`.
 
-[`services/cowork_agent/adapters/claude_code/lifecycle/login.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/login.py) · code · 3710 bytes
+[`services/cowork_agent/adapters/claude_code/lifecycle/login.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/login.py) · code · 5219 bytes
 
 ### signin.py
 
@@ -29,4 +29,4 @@ and it reads again. Functions: `auth_url`, `code`, `mark_onboarded`, `legacy_vie
 
 [`services/cowork_agent/adapters/claude_code/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/signin.py) · code · 5497 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

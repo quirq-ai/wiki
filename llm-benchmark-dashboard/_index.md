@@ -2,14 +2,14 @@
 
 # llm-benchmark-dashboard
 
-Speed, latency and capacity of Qwen4-35B-A3B served with vLLM on one RTX PRO 6000
+Open LLMs benchmarked on real GPUs: a scored leaderboard of vLLM serving speed, MMLU-Pro and SWE-bench on one RTX PRO 6000, and a voice-agent A100 (speech to text, chat, text to speech) with latency, load and English/Hindi/Hinglish results
 
 - GitHub: [https://github.com/quirq-ai/llm-benchmark-dashboard](https://github.com/quirq-ai/llm-benchmark-dashboard)
 - [Activity history](../_activity/repos/llm-benchmark-dashboard.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-11T08:44:24Z`
-- Snapshot SHA: `a1dabf287aed`
+- Last push: `2026-12-15T02:11:53Z`
+- Snapshot SHA: `1481d6d6871e`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -34,6 +34,10 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `evals/qwen3.5-9b__mmlu-pro__20261208-120818` | 3 | [evals__qwen3.5-9b__mmlu-pro__20261208-120818.md](evals__qwen3.5-9b__mmlu-pro__20261208-120818.md) |
 | `evals/qwen3.6-35b-a3b-fp8__mmlu-pro__20261208-122248` | 3 | [evals__qwen3.6-35b-a3b-fp8__mmlu-pro__20261208-122248.md](evals__qwen3.6-35b-a3b-fp8__mmlu-pro__20261208-122248.md) |
 | `evals/qwen4-35b-a3b__mmlu-pro__20261208-130341` | 3 | [evals__qwen4-35b-a3b__mmlu-pro__20261208-130341.md](evals__qwen4-35b-a3b__mmlu-pro__20261208-130341.md) |
+| `machines` | 0 | [machines.md](machines.md) |
+| `machines/a100-voice` | 1 | [machines__a100-voice.md](machines__a100-voice.md) |
+| `machines/a100-voice/voice-eval` | 5 | [machines__a100-voice__voice-eval.md](machines__a100-voice__voice-eval.md) |
+| `machines/rtx-pro-6000` | 1 | [machines__rtx-pro-6000.md](machines__rtx-pro-6000.md) |
 | `runs` | 0 | [runs.md](runs.md) |
 | `runs/devstral-small-2-24b__20261210-011734` | 5 | [runs__devstral-small-2-24b__20261210-011734.md](runs__devstral-small-2-24b__20261210-011734.md) |
 | `runs/gemma-4-12b__20261210-174439` | 5 | [runs__gemma-4-12b__20261210-174439.md](runs__gemma-4-12b__20261210-174439.md) |
@@ -76,4 +80,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `test` | 1 | [test.md](test.md) |
 | `vendor` | 2 | [vendor.md](vendor.md) |
 
-_Generated 2026-12-14 23:40 UTC._
+_Generated 2026-12-16 01:39 UTC._

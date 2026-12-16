@@ -30,9 +30,9 @@ Shared CLI invocation for the per-agent status adapters. Classes: `CliStatusErro
 
 The runtime contract: the one interface storm's core runs any session through. Classes:
 `SystemPrompt`, `ToolPolicy`, `PermissionPolicy`, `CliLimits`, `McpServer`, `HostTool`,
-`AgentDef`, `SessionSpec`, and 59 more.
+`AgentDef`, `SessionSpec`, and 60 more. Functions: `effort_id_ok`, `merged_efforts`.
 
-[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 35517 bytes
+[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 38234 bytes
 
 ### describe_once.py
 
@@ -52,9 +52,9 @@ The shared part of every storm runtime's process environment (storm ch 16 §1). 
 ### kept_check.py
 
 A CLI check kept until what it reads changes. Classes: `KeptCheck`, `KeptProbe`,
-`KeptLogin`. Functions: `stamp`.
+`KeptLogin`. Functions: `saved_only`, `saved_models`, `stamp`.
 
-[`services/cowork_agent/adapters/kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/kept_check.py) · code · 11688 bytes
+[`services/cowork_agent/adapters/kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/kept_check.py) · code · 15316 bytes
 
 ### loader.py
 
@@ -78,4 +78,4 @@ Functions: `resolve_tz`, `empty_tokens`, `date_from_ms`, `window_zone`, `window_
 
 [`services/cowork_agent/adapters/usage_common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/usage_common.py) · code · 35499 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

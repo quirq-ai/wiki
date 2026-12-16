@@ -21,4 +21,4 @@ generated blobs.
 
 [`public/og.jpg`](https://github.com/quirq-ai/heartwood/blob/main/public/og.jpg) · binary · 152807 bytes
 
-_Generated 2026-12-14 23:40 UTC from `main`._
+_Generated 2026-12-16 01:39 UTC from `main`._

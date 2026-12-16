@@ -106,4 +106,4 @@ height follows the crop). X and Y map page pixels to screen pixels for callouts.
 
 [`tube/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/tube/src/scenes/_kit.mjs) · code · 7112 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

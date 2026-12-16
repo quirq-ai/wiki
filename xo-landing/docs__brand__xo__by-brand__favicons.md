@@ -21,4 +21,4 @@ blobs.
 
 [`docs/brand/xo/by-brand/favicons/xo-landing__favicon.ico`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-brand/favicons/xo-landing__favicon.ico) · binary · 15086 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

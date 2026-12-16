@@ -18,6 +18,13 @@ Python module `adapter.py`. Classes: `Adapter`.
 
 [`services/cowork_agent/adapters/grok_build/adapter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/adapter.py) · code · 524 bytes
 
+### grants.py
+
+Owner-approved, exact Grok permissions for XO thread tools. Functions: `config`, `ensure`,
+`removing_on_success`.
+
+[`services/cowork_agent/adapters/grok_build/grants.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/grants.py) · code · 7889 bytes
+
 ### history.py
 
 Python module `history.py`. Functions: `summaries`, `files`, `runs`, `decode`.
@@ -49,4 +56,4 @@ Python module `visualizer_source.py`. Classes: `Source`.
 
 [`services/cowork_agent/adapters/grok_build/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/visualizer_source.py) · code · 221 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

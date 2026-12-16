@@ -12,6 +12,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **agent-skills** | public | [`agent-skills/`](agent-skills/_index.md) | [agent-skills](https://github.com/quirq-ai/agent-skills) |
 | **argus-code**<br>See what Claude Code and Codex actually did. Local-first observability for every session: which tools ran, what each sub-agent was told, which turn blew the budget. Cost, tokens, error alerts, full-text search. SQLite on your machine, nothing leaves it. | public fork | [`argus-code/`](argus-code/_index.md) | [argus-code](https://github.com/quirq-ai/argus-code) |
 | **book**<br>Self-hosted booking for people and agents. Month and week calendars, a scheduling API, and zero runtime dependencies. | public | [`book/`](book/_index.md) | [book](https://github.com/quirq-ai/book) |
+| **chat** | public | [`chat/`](chat/_index.md) | [chat](https://github.com/quirq-ai/chat) |
 | **claude-code** | public | [`claude-code/`](claude-code/_index.md) | [claude-code](https://github.com/quirq-ai/claude-code) |
 | **cli-console** | public | [`cli-console/`](cli-console/_index.md) | [cli-console](https://github.com/quirq-ai/cli-console) |
 | **control** | public | [`control/`](control/_index.md) | [control](https://github.com/quirq-ai/control) |
@@ -36,7 +37,7 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **launchpad** | public | [`launchpad/`](launchpad/_index.md) | [launchpad](https://github.com/quirq-ai/launchpad) |
 | **library** | public | [`library/`](library/_index.md) | [library](https://github.com/quirq-ai/library) |
 | **liftoff**<br>Local deploy console for XO Launchpad docker apps | public | [`liftoff/`](liftoff/_index.md) | [liftoff](https://github.com/quirq-ai/liftoff) |
-| **llm-benchmark-dashboard**<br>Speed, latency and capacity of Qwen4-35B-A3B served with vLLM on one RTX PRO 6000 | public | [`llm-benchmark-dashboard/`](llm-benchmark-dashboard/_index.md) | [llm-benchmark-dashboard](https://github.com/quirq-ai/llm-benchmark-dashboard) |
+| **llm-benchmark-dashboard**<br>Open LLMs benchmarked on real GPUs: a scored leaderboard of vLLM serving speed, MMLU-Pro and SWE-bench on one RTX PRO 6000, and a voice-agent A100 (speech to text, chat, text to speech) with latency, load and English/Hindi/Hinglish results | public | [`llm-benchmark-dashboard/`](llm-benchmark-dashboard/_index.md) | [llm-benchmark-dashboard](https://github.com/quirq-ai/llm-benchmark-dashboard) |
 | **marketing**<br>marketing: campaign copy, launch posts and brand assets | public | [`marketing/`](marketing/_index.md) | [marketing](https://github.com/quirq-ai/marketing) |
 | **monitoring** | public | [`monitoring/`](monitoring/_index.md) | [monitoring](https://github.com/quirq-ai/monitoring) |
 | **perf** | public | [`perf/`](perf/_index.md) | [perf](https://github.com/quirq-ai/perf) |
@@ -74,4 +75,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-14 23:42 UTC._
+_Generated 2026-12-16 01:41 UTC._

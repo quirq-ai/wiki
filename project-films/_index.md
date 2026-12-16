@@ -8,14 +8,14 @@ Sources of the narrated quirq project films on qtube: one folder per film, with 
 - [Activity history](../_activity/repos/project-films.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-11T19:55:00Z`
-- Snapshot SHA: `668b6940efad`
+- Last push: `2026-12-16T01:39:28Z`
+- Snapshot SHA: `383dfd40c757`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
 | Source folder | Files | Wiki page |
 | --- | ---: | --- |
-| (repository root) | 5 | [_root.md](_root.md) |
+| (repository root) | 6 | [_root.md](_root.md) |
 | `_portfolio` | 0 | [_portfolio.md](_portfolio.md) |
 | `_portfolio/img` | 6 | [_portfolio__img.md](_portfolio__img.md) |
 | `_reference` | 1 | [_reference.md](_reference.md) |
@@ -105,6 +105,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `cli-console/src` | 8 | [cli-console__src.md](cli-console__src.md) |
 | `cli-console/src/scenes` | 12 | [cli-console__src__scenes.md](cli-console__src__scenes.md) |
 | `cli-console/src/themes` | 3 | [cli-console__src__themes.md](cli-console__src__themes.md) |
+| `coder` | 11 | [coder.md](coder.md) |
+| `coder/assets` | 0 | [coder__assets.md](coder__assets.md) |
+| `coder/assets/audio` | 1 | [coder__assets__audio.md](coder__assets__audio.md) |
+| `coder/assets/audio/music` | 2 | [coder__assets__audio__music.md](coder__assets__audio__music.md) |
+| `coder/assets/audio/music/library` | 2 | [coder__assets__audio__music__library.md](coder__assets__audio__music__library.md) |
+| `coder/assets/audio/sfx` | 9 | [coder__assets__audio__sfx.md](coder__assets__audio__sfx.md) |
+| `coder/assets/audio/vo` | 15 | [coder__assets__audio__vo.md](coder__assets__audio__vo.md) |
+| `coder/assets/plates` | 6 | [coder__assets__plates.md](coder__assets__plates.md) |
+| `coder/assets/plates/src` | 16 | [coder__assets__plates__src.md](coder__assets__plates__src.md) |
+| `coder/lab` | 4 | [coder__lab.md](coder__lab.md) |
+| `coder/scripts` | 13 | [coder__scripts.md](coder__scripts.md) |
+| `coder/src` | 8 | [coder__src.md](coder__src.md) |
+| `coder/src/scenes` | 17 | [coder__src__scenes.md](coder__src__scenes.md) |
+| `coder/src/themes` | 3 | [coder__src__themes.md](coder__src__themes.md) |
 | `control` | 10 | [control.md](control.md) |
 | `control/assets` | 0 | [control__assets.md](control__assets.md) |
 | `control/assets/audio` | 1 | [control__assets__audio.md](control__assets__audio.md) |
@@ -132,6 +146,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `cricket/src` | 8 | [cricket__src.md](cricket__src.md) |
 | `cricket/src/scenes` | 12 | [cricket__src__scenes.md](cricket__src__scenes.md) |
 | `cricket/src/themes` | 3 | [cricket__src__themes.md](cricket__src__themes.md) |
+| `docker` | 11 | [docker.md](docker.md) |
+| `docker/assets` | 0 | [docker__assets.md](docker__assets.md) |
+| `docker/assets/audio` | 1 | [docker__assets__audio.md](docker__assets__audio.md) |
+| `docker/assets/audio/music` | 2 | [docker__assets__audio__music.md](docker__assets__audio__music.md) |
+| `docker/assets/audio/music/library` | 2 | [docker__assets__audio__music__library.md](docker__assets__audio__music__library.md) |
+| `docker/assets/audio/sfx` | 9 | [docker__assets__audio__sfx.md](docker__assets__audio__sfx.md) |
+| `docker/assets/audio/vo` | 19 | [docker__assets__audio__vo.md](docker__assets__audio__vo.md) |
+| `docker/assets/plates` | 7 | [docker__assets__plates.md](docker__assets__plates.md) |
+| `docker/assets/plates/src` | 15 | [docker__assets__plates__src.md](docker__assets__plates__src.md) |
+| `docker/lab` | 4 | [docker__lab.md](docker__lab.md) |
+| `docker/scripts` | 13 | [docker__scripts.md](docker__scripts.md) |
+| `docker/src` | 8 | [docker__src.md](docker__src.md) |
+| `docker/src/scenes` | 24 | [docker__src__scenes.md](docker__src__scenes.md) |
+| `docker/src/themes` | 3 | [docker__src__themes.md](docker__src__themes.md) |
 | `docs` | 10 | [docs.md](docs.md) |
 | `docs/assets` | 0 | [docs__assets.md](docs__assets.md) |
 | `docs/assets/audio` | 1 | [docs__assets__audio.md](docs__assets__audio.md) |
@@ -189,6 +217,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `executor/src` | 8 | [executor__src.md](executor__src.md) |
 | `executor/src/scenes` | 10 | [executor__src__scenes.md](executor__src__scenes.md) |
 | `executor/src/themes` | 3 | [executor__src__themes.md](executor__src__themes.md) |
+| `fabric` | 11 | [fabric.md](fabric.md) |
 | `fabric-chat` | 10 | [fabric-chat.md](fabric-chat.md) |
 | `fabric-chat-node` | 10 | [fabric-chat-node.md](fabric-chat-node.md) |
 | `fabric-chat-node/assets` | 0 | [fabric-chat-node__assets.md](fabric-chat-node__assets.md) |
@@ -217,6 +246,19 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `fabric-chat/src` | 8 | [fabric-chat__src.md](fabric-chat__src.md) |
 | `fabric-chat/src/scenes` | 14 | [fabric-chat__src__scenes.md](fabric-chat__src__scenes.md) |
 | `fabric-chat/src/themes` | 3 | [fabric-chat__src__themes.md](fabric-chat__src__themes.md) |
+| `fabric/assets` | 0 | [fabric__assets.md](fabric__assets.md) |
+| `fabric/assets/audio` | 1 | [fabric__assets__audio.md](fabric__assets__audio.md) |
+| `fabric/assets/audio/music` | 2 | [fabric__assets__audio__music.md](fabric__assets__audio__music.md) |
+| `fabric/assets/audio/music/library` | 2 | [fabric__assets__audio__music__library.md](fabric__assets__audio__music__library.md) |
+| `fabric/assets/audio/sfx` | 9 | [fabric__assets__audio__sfx.md](fabric__assets__audio__sfx.md) |
+| `fabric/assets/audio/vo` | 19 | [fabric__assets__audio__vo.md](fabric__assets__audio__vo.md) |
+| `fabric/assets/plates` | 11 | [fabric__assets__plates.md](fabric__assets__plates.md) |
+| `fabric/assets/plates/src` | 12 | [fabric__assets__plates__src.md](fabric__assets__plates__src.md) |
+| `fabric/lab` | 4 | [fabric__lab.md](fabric__lab.md) |
+| `fabric/scripts` | 13 | [fabric__scripts.md](fabric__scripts.md) |
+| `fabric/src` | 8 | [fabric__src.md](fabric__src.md) |
+| `fabric/src/scenes` | 20 | [fabric__src__scenes.md](fabric__src__scenes.md) |
+| `fabric/src/themes` | 3 | [fabric__src__themes.md](fabric__src__themes.md) |
 | `flow-lab` | 10 | [flow-lab.md](flow-lab.md) |
 | `flow-lab/assets` | 0 | [flow-lab__assets.md](flow-lab__assets.md) |
 | `flow-lab/assets/audio` | 1 | [flow-lab__assets__audio.md](flow-lab__assets__audio.md) |
@@ -259,6 +301,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `galileo/src` | 8 | [galileo__src.md](galileo__src.md) |
 | `galileo/src/scenes` | 8 | [galileo__src__scenes.md](galileo__src__scenes.md) |
 | `galileo/src/themes` | 3 | [galileo__src__themes.md](galileo__src__themes.md) |
+| `git` | 11 | [git.md](git.md) |
+| `git/assets` | 0 | [git__assets.md](git__assets.md) |
+| `git/assets/audio` | 1 | [git__assets__audio.md](git__assets__audio.md) |
+| `git/assets/audio/music` | 2 | [git__assets__audio__music.md](git__assets__audio__music.md) |
+| `git/assets/audio/music/library` | 2 | [git__assets__audio__music__library.md](git__assets__audio__music__library.md) |
+| `git/assets/audio/sfx` | 9 | [git__assets__audio__sfx.md](git__assets__audio__sfx.md) |
+| `git/assets/audio/vo` | 19 | [git__assets__audio__vo.md](git__assets__audio__vo.md) |
+| `git/assets/plates` | 5 | [git__assets__plates.md](git__assets__plates.md) |
+| `git/assets/plates/src` | 10 | [git__assets__plates__src.md](git__assets__plates__src.md) |
+| `git/lab` | 2 | [git__lab.md](git__lab.md) |
+| `git/scripts` | 13 | [git__scripts.md](git__scripts.md) |
+| `git/src` | 8 | [git__src.md](git__src.md) |
+| `git/src/scenes` | 22 | [git__src__scenes.md](git__src__scenes.md) |
+| `git/src/themes` | 3 | [git__src__themes.md](git__src__themes.md) |
 | `github-activity` | 10 | [github-activity.md](github-activity.md) |
 | `github-activity/assets` | 0 | [github-activity__assets.md](github-activity__assets.md) |
 | `github-activity/assets/audio` | 1 | [github-activity__assets__audio.md](github-activity__assets__audio.md) |
@@ -289,6 +345,34 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `grovesong/src/themes` | 3 | [grovesong__src__themes.md](grovesong__src__themes.md) |
 | `grovesong/tools` | 4 | [grovesong__tools.md](grovesong__tools.md) |
 | `grovesong/tools/steps` | 5 | [grovesong__tools__steps.md](grovesong__tools__steps.md) |
+| `hardest-problems` | 11 | [hardest-problems.md](hardest-problems.md) |
+| `hardest-problems/assets` | 0 | [hardest-problems__assets.md](hardest-problems__assets.md) |
+| `hardest-problems/assets/audio` | 1 | [hardest-problems__assets__audio.md](hardest-problems__assets__audio.md) |
+| `hardest-problems/assets/audio/music` | 2 | [hardest-problems__assets__audio__music.md](hardest-problems__assets__audio__music.md) |
+| `hardest-problems/assets/audio/music/library` | 2 | [hardest-problems__assets__audio__music__library.md](hardest-problems__assets__audio__music__library.md) |
+| `hardest-problems/assets/audio/sfx` | 9 | [hardest-problems__assets__audio__sfx.md](hardest-problems__assets__audio__sfx.md) |
+| `hardest-problems/assets/audio/vo` | 16 | [hardest-problems__assets__audio__vo.md](hardest-problems__assets__audio__vo.md) |
+| `hardest-problems/assets/plates` | 7 | [hardest-problems__assets__plates.md](hardest-problems__assets__plates.md) |
+| `hardest-problems/assets/plates/src` | 16 | [hardest-problems__assets__plates__src.md](hardest-problems__assets__plates__src.md) |
+| `hardest-problems/lab` | 10 | [hardest-problems__lab.md](hardest-problems__lab.md) |
+| `hardest-problems/scripts` | 13 | [hardest-problems__scripts.md](hardest-problems__scripts.md) |
+| `hardest-problems/src` | 8 | [hardest-problems__src.md](hardest-problems__src.md) |
+| `hardest-problems/src/scenes` | 19 | [hardest-problems__src__scenes.md](hardest-problems__src__scenes.md) |
+| `hardest-problems/src/themes` | 3 | [hardest-problems__src__themes.md](hardest-problems__src__themes.md) |
+| `harnesses` | 11 | [harnesses.md](harnesses.md) |
+| `harnesses/assets` | 0 | [harnesses__assets.md](harnesses__assets.md) |
+| `harnesses/assets/audio` | 1 | [harnesses__assets__audio.md](harnesses__assets__audio.md) |
+| `harnesses/assets/audio/music` | 2 | [harnesses__assets__audio__music.md](harnesses__assets__audio__music.md) |
+| `harnesses/assets/audio/music/library` | 2 | [harnesses__assets__audio__music__library.md](harnesses__assets__audio__music__library.md) |
+| `harnesses/assets/audio/sfx` | 9 | [harnesses__assets__audio__sfx.md](harnesses__assets__audio__sfx.md) |
+| `harnesses/assets/audio/vo` | 14 | [harnesses__assets__audio__vo.md](harnesses__assets__audio__vo.md) |
+| `harnesses/assets/plates` | 7 | [harnesses__assets__plates.md](harnesses__assets__plates.md) |
+| `harnesses/assets/plates/src` | 16 | [harnesses__assets__plates__src.md](harnesses__assets__plates__src.md) |
+| `harnesses/lab` | 5 | [harnesses__lab.md](harnesses__lab.md) |
+| `harnesses/scripts` | 13 | [harnesses__scripts.md](harnesses__scripts.md) |
+| `harnesses/src` | 8 | [harnesses__src.md](harnesses__src.md) |
+| `harnesses/src/scenes` | 18 | [harnesses__src__scenes.md](harnesses__src__scenes.md) |
+| `harnesses/src/themes` | 3 | [harnesses__src__themes.md](harnesses__src__themes.md) |
 | `heartwood` | 10 | [heartwood.md](heartwood.md) |
 | `heartwood/assets` | 0 | [heartwood__assets.md](heartwood__assets.md) |
 | `heartwood/assets/audio` | 1 | [heartwood__assets__audio.md](heartwood__assets__audio.md) |
@@ -303,6 +387,22 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `heartwood/src` | 8 | [heartwood__src.md](heartwood__src.md) |
 | `heartwood/src/scenes` | 10 | [heartwood__src__scenes.md](heartwood__src__scenes.md) |
 | `heartwood/src/themes` | 3 | [heartwood__src__themes.md](heartwood__src__themes.md) |
+| `html` | 11 | [html.md](html.md) |
+| `html/assets` | 0 | [html__assets.md](html__assets.md) |
+| `html/assets/audio` | 1 | [html__assets__audio.md](html__assets__audio.md) |
+| `html/assets/audio/music` | 2 | [html__assets__audio__music.md](html__assets__audio__music.md) |
+| `html/assets/audio/music/library` | 2 | [html__assets__audio__music__library.md](html__assets__audio__music__library.md) |
+| `html/assets/audio/sfx` | 9 | [html__assets__audio__sfx.md](html__assets__audio__sfx.md) |
+| `html/assets/audio/vo` | 21 | [html__assets__audio__vo.md](html__assets__audio__vo.md) |
+| `html/assets/captures` | 22 | [html__assets__captures.md](html__assets__captures.md) |
+| `html/assets/plates` | 4 | [html__assets__plates.md](html__assets__plates.md) |
+| `html/assets/plates/src` | 9 | [html__assets__plates__src.md](html__assets__plates__src.md) |
+| `html/lab` | 13 | [html__lab.md](html__lab.md) |
+| `html/lab/shots` | 33 | [html__lab__shots.md](html__lab__shots.md) |
+| `html/scripts` | 13 | [html__scripts.md](html__scripts.md) |
+| `html/src` | 8 | [html__src.md](html__src.md) |
+| `html/src/scenes` | 28 | [html__src__scenes.md](html__src__scenes.md) |
+| `html/src/themes` | 3 | [html__src__themes.md](html__src__themes.md) |
 | `hub` | 10 | [hub.md](hub.md) |
 | `hub/assets` | 0 | [hub__assets.md](hub__assets.md) |
 | `hub/assets/audio` | 1 | [hub__assets__audio.md](hub__assets__audio.md) |
@@ -345,6 +445,34 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `instants/src` | 8 | [instants__src.md](instants__src.md) |
 | `instants/src/scenes` | 12 | [instants__src__scenes.md](instants__src__scenes.md) |
 | `instants/src/themes` | 3 | [instants__src__themes.md](instants__src__themes.md) |
+| `jepa` | 11 | [jepa.md](jepa.md) |
+| `jepa/assets` | 0 | [jepa__assets.md](jepa__assets.md) |
+| `jepa/assets/audio` | 1 | [jepa__assets__audio.md](jepa__assets__audio.md) |
+| `jepa/assets/audio/music` | 2 | [jepa__assets__audio__music.md](jepa__assets__audio__music.md) |
+| `jepa/assets/audio/music/library` | 2 | [jepa__assets__audio__music__library.md](jepa__assets__audio__music__library.md) |
+| `jepa/assets/audio/sfx` | 9 | [jepa__assets__audio__sfx.md](jepa__assets__audio__sfx.md) |
+| `jepa/assets/audio/vo` | 18 | [jepa__assets__audio__vo.md](jepa__assets__audio__vo.md) |
+| `jepa/assets/plates` | 4 | [jepa__assets__plates.md](jepa__assets__plates.md) |
+| `jepa/assets/plates/src` | 6 | [jepa__assets__plates__src.md](jepa__assets__plates__src.md) |
+| `jepa/lab` | 7 | [jepa__lab.md](jepa__lab.md) |
+| `jepa/scripts` | 13 | [jepa__scripts.md](jepa__scripts.md) |
+| `jepa/src` | 8 | [jepa__src.md](jepa__src.md) |
+| `jepa/src/scenes` | 24 | [jepa__src__scenes.md](jepa__src__scenes.md) |
+| `jepa/src/themes` | 3 | [jepa__src__themes.md](jepa__src__themes.md) |
+| `kafka` | 11 | [kafka.md](kafka.md) |
+| `kafka/assets` | 0 | [kafka__assets.md](kafka__assets.md) |
+| `kafka/assets/audio` | 1 | [kafka__assets__audio.md](kafka__assets__audio.md) |
+| `kafka/assets/audio/music` | 2 | [kafka__assets__audio__music.md](kafka__assets__audio__music.md) |
+| `kafka/assets/audio/music/library` | 2 | [kafka__assets__audio__music__library.md](kafka__assets__audio__music__library.md) |
+| `kafka/assets/audio/sfx` | 9 | [kafka__assets__audio__sfx.md](kafka__assets__audio__sfx.md) |
+| `kafka/assets/audio/vo` | 19 | [kafka__assets__audio__vo.md](kafka__assets__audio__vo.md) |
+| `kafka/assets/plates` | 9 | [kafka__assets__plates.md](kafka__assets__plates.md) |
+| `kafka/assets/plates/src` | 18 | [kafka__assets__plates__src.md](kafka__assets__plates__src.md) |
+| `kafka/lab` | 3 | [kafka__lab.md](kafka__lab.md) |
+| `kafka/scripts` | 13 | [kafka__scripts.md](kafka__scripts.md) |
+| `kafka/src` | 8 | [kafka__src.md](kafka__src.md) |
+| `kafka/src/scenes` | 23 | [kafka__src__scenes.md](kafka__src__scenes.md) |
+| `kafka/src/themes` | 3 | [kafka__src__themes.md](kafka__src__themes.md) |
 | `kurukshetra` | 10 | [kurukshetra.md](kurukshetra.md) |
 | `kurukshetra/assets` | 0 | [kurukshetra__assets.md](kurukshetra__assets.md) |
 | `kurukshetra/assets/audio` | 1 | [kurukshetra__assets__audio.md](kurukshetra__assets__audio.md) |
@@ -413,6 +541,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `liftoff/src` | 8 | [liftoff__src.md](liftoff__src.md) |
 | `liftoff/src/scenes` | 12 | [liftoff__src__scenes.md](liftoff__src__scenes.md) |
 | `liftoff/src/themes` | 3 | [liftoff__src__themes.md](liftoff__src__themes.md) |
+| `llvm` | 11 | [llvm.md](llvm.md) |
+| `llvm/assets` | 0 | [llvm__assets.md](llvm__assets.md) |
+| `llvm/assets/audio` | 1 | [llvm__assets__audio.md](llvm__assets__audio.md) |
+| `llvm/assets/audio/music` | 2 | [llvm__assets__audio__music.md](llvm__assets__audio__music.md) |
+| `llvm/assets/audio/music/library` | 2 | [llvm__assets__audio__music__library.md](llvm__assets__audio__music__library.md) |
+| `llvm/assets/audio/sfx` | 9 | [llvm__assets__audio__sfx.md](llvm__assets__audio__sfx.md) |
+| `llvm/assets/audio/vo` | 17 | [llvm__assets__audio__vo.md](llvm__assets__audio__vo.md) |
+| `llvm/assets/plates` | 9 | [llvm__assets__plates.md](llvm__assets__plates.md) |
+| `llvm/assets/plates/src` | 18 | [llvm__assets__plates__src.md](llvm__assets__plates__src.md) |
+| `llvm/lab` | 12 | [llvm__lab.md](llvm__lab.md) |
+| `llvm/scripts` | 13 | [llvm__scripts.md](llvm__scripts.md) |
+| `llvm/src` | 8 | [llvm__src.md](llvm__src.md) |
+| `llvm/src/scenes` | 26 | [llvm__src__scenes.md](llvm__src__scenes.md) |
+| `llvm/src/themes` | 3 | [llvm__src__themes.md](llvm__src__themes.md) |
 | `lockstep` | 10 | [lockstep.md](lockstep.md) |
 | `lockstep/assets` | 0 | [lockstep__assets.md](lockstep__assets.md) |
 | `lockstep/assets/audio` | 1 | [lockstep__assets__audio.md](lockstep__assets__audio.md) |
@@ -487,6 +629,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `paper/src/themes` | 3 | [paper__src__themes.md](paper__src__themes.md) |
 | `paper/tools` | 2 | [paper__tools.md](paper__tools.md) |
 | `paper/tools/session` | 6 | [paper__tools__session.md](paper__tools__session.md) |
+| `pubsub` | 11 | [pubsub.md](pubsub.md) |
+| `pubsub/assets` | 0 | [pubsub__assets.md](pubsub__assets.md) |
+| `pubsub/assets/audio` | 1 | [pubsub__assets__audio.md](pubsub__assets__audio.md) |
+| `pubsub/assets/audio/music` | 2 | [pubsub__assets__audio__music.md](pubsub__assets__audio__music.md) |
+| `pubsub/assets/audio/music/library` | 2 | [pubsub__assets__audio__music__library.md](pubsub__assets__audio__music__library.md) |
+| `pubsub/assets/audio/sfx` | 9 | [pubsub__assets__audio__sfx.md](pubsub__assets__audio__sfx.md) |
+| `pubsub/assets/audio/vo` | 20 | [pubsub__assets__audio__vo.md](pubsub__assets__audio__vo.md) |
+| `pubsub/assets/plates` | 12 | [pubsub__assets__plates.md](pubsub__assets__plates.md) |
+| `pubsub/assets/plates/src` | 30 | [pubsub__assets__plates__src.md](pubsub__assets__plates__src.md) |
+| `pubsub/lab` | 6 | [pubsub__lab.md](pubsub__lab.md) |
+| `pubsub/scripts` | 13 | [pubsub__scripts.md](pubsub__scripts.md) |
+| `pubsub/src` | 8 | [pubsub__src.md](pubsub__src.md) |
+| `pubsub/src/scenes` | 23 | [pubsub__src__scenes.md](pubsub__src__scenes.md) |
+| `pubsub/src/themes` | 3 | [pubsub__src__themes.md](pubsub__src__themes.md) |
 | `quantum-lab` | 10 | [quantum-lab.md](quantum-lab.md) |
 | `quantum-lab/assets` | 0 | [quantum-lab__assets.md](quantum-lab__assets.md) |
 | `quantum-lab/assets/audio` | 1 | [quantum-lab__assets__audio.md](quantum-lab__assets__audio.md) |
@@ -605,7 +761,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `rosin/tools/facts` | 3 | [rosin__tools__facts.md](rosin__tools__facts.md) |
 | `rosin/tools/sample` | 1 | [rosin__tools__sample.md](rosin__tools__sample.md) |
 | `rosin/tools/steps` | 8 | [rosin__tools__steps.md](rosin__tools__steps.md) |
-| `scripts` | 5 | [scripts.md](scripts.md) |
+| `scripts` | 9 | [scripts.md](scripts.md) |
 | `solar-system` | 10 | [solar-system.md](solar-system.md) |
 | `solar-system/assets` | 0 | [solar-system__assets.md](solar-system__assets.md) |
 | `solar-system/assets/audio` | 1 | [solar-system__assets__audio.md](solar-system__assets__audio.md) |
@@ -666,6 +822,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tech-atlas/src` | 8 | [tech-atlas__src.md](tech-atlas__src.md) |
 | `tech-atlas/src/scenes` | 11 | [tech-atlas__src__scenes.md](tech-atlas__src__scenes.md) |
 | `tech-atlas/src/themes` | 3 | [tech-atlas__src__themes.md](tech-atlas__src__themes.md) |
+| `terraform` | 11 | [terraform.md](terraform.md) |
+| `terraform/assets` | 0 | [terraform__assets.md](terraform__assets.md) |
+| `terraform/assets/audio` | 1 | [terraform__assets__audio.md](terraform__assets__audio.md) |
+| `terraform/assets/audio/music` | 2 | [terraform__assets__audio__music.md](terraform__assets__audio__music.md) |
+| `terraform/assets/audio/music/library` | 2 | [terraform__assets__audio__music__library.md](terraform__assets__audio__music__library.md) |
+| `terraform/assets/audio/sfx` | 9 | [terraform__assets__audio__sfx.md](terraform__assets__audio__sfx.md) |
+| `terraform/assets/audio/vo` | 18 | [terraform__assets__audio__vo.md](terraform__assets__audio__vo.md) |
+| `terraform/assets/plates` | 7 | [terraform__assets__plates.md](terraform__assets__plates.md) |
+| `terraform/assets/plates/src` | 16 | [terraform__assets__plates__src.md](terraform__assets__plates__src.md) |
+| `terraform/lab` | 3 | [terraform__lab.md](terraform__lab.md) |
+| `terraform/scripts` | 13 | [terraform__scripts.md](terraform__scripts.md) |
+| `terraform/src` | 8 | [terraform__src.md](terraform__src.md) |
+| `terraform/src/scenes` | 22 | [terraform__src__scenes.md](terraform__src__scenes.md) |
+| `terraform/src/themes` | 3 | [terraform__src__themes.md](terraform__src__themes.md) |
 | `trees` | 10 | [trees.md](trees.md) |
 | `trees/assets` | 0 | [trees__assets.md](trees__assets.md) |
 | `trees/assets/audio` | 1 | [trees__assets__audio.md](trees__assets__audio.md) |
@@ -908,4 +1078,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `xo/src/scenes` | 13 | [xo__src__scenes.md](xo__src__scenes.md) |
 | `xo/src/themes` | 3 | [xo__src__themes.md](xo__src__themes.md) |
 
-_Generated 2026-12-14 23:42 UTC._
+_Generated 2026-12-16 01:40 UTC._

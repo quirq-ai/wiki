@@ -190,4 +190,4 @@ blobs.
 
 [`grovesong/assets/captures/walk.mp4`](https://github.com/quirq-ai/project-films/blob/main/grovesong/assets/captures/walk.mp4) · binary · 12312617 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

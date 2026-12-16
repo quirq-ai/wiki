@@ -11,7 +11,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 Router aggregation for the cowork_agent subpackage. Functions: `_active_agent_routes`. Built
 with FastAPI.
 
-[`routers/cowork_agent/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/__init__.py) · code · 3540 bytes
+[`routers/cowork_agent/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/__init__.py) · code · 3649 bytes
 
 ### agents.py
 
@@ -38,7 +38,7 @@ application object. HTTP routes: `POST /api/chat/prompt`, `GET
 /api/chat/stream/{stream_id}`, `POST /api/chat/abort`, `GET /api/chat/active`. Classes:
 `PlainPrompt`, `AbortSession`, `_OneTarget`.
 
-[`routers/cowork_agent/chat.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/chat.py) · code · 21197 bytes
+[`routers/cowork_agent/chat.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/chat.py) · code · 21210 bytes
 
 ### config.py
 
@@ -47,7 +47,7 @@ HTTP routes: `POST /api/config/providers/{provider_id}/key`, `DELETE
 /api/config/providers/{provider_id}/key`, `GET /api/models`, `GET /api/config/api-key`, `GET
 /api/config/providers`, `GET /api/config/openai-subscription`, and 5 more.
 
-[`routers/cowork_agent/config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/config.py) · code · 12382 bytes
+[`routers/cowork_agent/config.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/config.py) · code · 12730 bytes
 
 ### doctor.py
 
@@ -194,4 +194,4 @@ xo-projects backup/restore router. Defines the `router` application object. HTTP
 
 [`routers/cowork_agent/xo_projects_sync.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/xo_projects_sync.py) · code · 13060 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -8,12 +8,12 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### .gitignore
 
-`.gitignore` tells git or Docker which paths to omit. It currently lists 21 pattern(s)
+`.gitignore` tells git or Docker which paths to omit. It currently lists 26 pattern(s)
 including `node_modules/`, `renders/`, `previews/`, `.hyperframes/`, `.src/`, `.env`,
-`.env.*`, `out/`, and 13 more. Generated and secret files matching these patterns are not in
+`.env.*`, `out/`, and 18 more. Generated and secret files matching these patterns are not in
 the clone the wiki summarizes.
 
-[`.gitignore`](https://github.com/quirq-ai/project-films/blob/main/.gitignore) · other · 669 bytes
+[`.gitignore`](https://github.com/quirq-ai/project-films/blob/main/.gitignore) · other · 906 bytes
 
 ### README.md
 
@@ -30,7 +30,7 @@ folder follows this file. It adds to the explainer-film skill (ClaudeWorkspace/q
 skills/skills/explainer-film/SKILL.md); where the two differ, this file wins. Work straight
 through without stopping to ask: the requester has approved the approach below.
 
-[`SERIES.md`](https://github.com/quirq-ai/project-films/blob/main/SERIES.md) · code · 14651 bytes
+[`SERIES.md`](https://github.com/quirq-ai/project-films/blob/main/SERIES.md) · code · 24446 bytes
 
 ### STATUS.md
 
@@ -38,13 +38,20 @@ Markdown page “Status”. Checked by the lead after each film: the contact she
 loudness measured (web copy -16 LUFS, true peak -1.5 dB), the hearing check clean, no dashes
 in the film's own files.
 
-[`STATUS.md`](https://github.com/quirq-ai/project-films/blob/main/STATUS.md) · code · 22732 bytes
+[`STATUS.md`](https://github.com/quirq-ai/project-films/blob/main/STATUS.md) · code · 27617 bytes
 
 ### projects.json
 
-JSON document `projects.json` whose top-level keys are `about`, `projects`. Structured data
+JSON file `projects.json` that did not parse from the prefix that was read. Open the source
+file for the full document.
+
+[`projects.json`](https://github.com/quirq-ai/project-films/blob/main/projects.json) · code · 82338 bytes
+
+### writings.json
+
+JSON document `writings.json` whose top-level keys are `about`, `films`. Structured data
 consumed by the surrounding app or tooling.
 
-[`projects.json`](https://github.com/quirq-ai/project-films/blob/main/projects.json) · code · 61249 bytes
+[`writings.json`](https://github.com/quirq-ai/project-films/blob/main/writings.json) · code · 3723 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:40 UTC from `main`._

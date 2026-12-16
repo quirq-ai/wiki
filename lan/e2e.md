@@ -23,4 +23,4 @@ Functions: `ok`, `bad`, `step`, `cleanup`, `wait_log`, `as`.
 
 [`e2e/run.sh`](https://github.com/quirq-ai/lan/blob/main/e2e/run.sh) · code · 6006 bytes
 
-_Generated 2026-12-14 23:40 UTC from `main`._
+_Generated 2026-12-16 01:39 UTC from `main`._

@@ -70,7 +70,7 @@ Classes: `PersonEdits`. Functions: `note_text`.
 Agents a person defines (the UI says "Agents"; the code says persona). Classes: `Problem`,
 `Persona`. Functions: `parse`, `rel_path`, `listing`, `resolve`.
 
-[`services/cowork_agent/storm/personas.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/personas.py) · code · 12932 bytes
+[`services/cowork_agent/storm/personas.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/personas.py) · code · 13094 bytes
 
 ### plain.py
 
@@ -80,7 +80,7 @@ Plain chat on storm: what `POST /api/chat/prompt, /api/chat/abort` and `GET
 `_AdoptedMeanwhile`. Functions: `running`, `route`, `prompt`, `abort`, `active`, `find`,
 `request_digest`.
 
-[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 28221 bytes
+[`services/cowork_agent/storm/plain.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/plain.py) · code · 28396 bytes
 
 ### redact.py
 
@@ -105,4 +105,4 @@ W6). Classes: `TimerLoop`. Functions: `_release`, `_processes`.
 
 [`services/cowork_agent/storm/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/timers.py) · code · 17806 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 XO Cowork API tests.
 
-[`tests/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/__init__.py) · code · 205 bytes
+[`tests/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/__init__.py) · code · 668 bytes
 
 ### chat_today_probe.py
 
@@ -53,6 +53,13 @@ print_restart_hint in isolation. Shebang `#!/usr/bin/env bash`. Functions: `ok`,
 3 more.
 
 [`tests/install_sh_harness.sh`](https://github.com/quirq-ai/xo-space/blob/main/tests/install_sh_harness.sh) · code · 20553 bytes
+
+### repo_files.py
+
+The files a checkout can ship: git's own list (tracked, plus new and not ignored).
+Functions: `repo_files`.
+
+[`tests/repo_files.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/repo_files.py) · code · 929 bytes
 
 ### required_tools.py
 
@@ -115,12 +122,18 @@ login check. Runnable as a script via `if __name__ == '__main__'`. Classes: `Tem
 
 [`tests/test_account_listeners.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_account_listeners.py) · code · 14464 bytes
 
+### test_acp_activity.py
+
+Python module `test_acp_activity.py`. Classes: `Rows`, `Lines`.
+
+[`tests/test_acp_activity.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_acp_activity.py) · code · 5766 bytes
+
 ### test_acp_runtimes.py
 
-Python module `test_acp_runtimes.py`. Classes: `PermissionModeTests`, `ObservationTests`,
-`AcpEngineTests`. Contains tests.
+Python module `test_acp_runtimes.py`. Classes: `PermissionModeTests`, `RunningTests`,
+`ObservationTests`, `AcpEngineTests`. Contains tests.
 
-[`tests/test_acp_runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_acp_runtimes.py) · code · 4022 bytes
+[`tests/test_acp_runtimes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_acp_runtimes.py) · code · 5701 bytes
 
 ### test_acp_session.py
 
@@ -130,7 +143,7 @@ titles made from a machine name, Stop answering what is open, questions, steerin
 Runnable as a script via `if __name__ == '__main__'`. Classes: `FakeCli`, `FakeHost`,
 `AcpSessionTests`, `PolicyHost`, `GrokMcpToolTests`. Contains tests.
 
-[`tests/test_acp_session.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_acp_session.py) · code · 19657 bytes
+[`tests/test_acp_session.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_acp_session.py) · code · 19090 bytes
 
 ### test_activity_state.py
 
@@ -183,7 +196,7 @@ updates, resume, sub-agents and plans. Runnable as a script via `if __name__ == 
 Classes: `TransportTests`, `WireTests`, `AcpCase`, `TurnTests`, `AutoTests`, `ControlTests`,
 `SubagentTests`, `PlanTests`. Functions: `settings`, `of`. Contains tests.
 
-[`tests/test_agy_acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_acp.py) · code · 30714 bytes
+[`tests/test_agy_acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_acp.py) · code · 34287 bytes
 
 ### test_agy_plugin.py
 
@@ -208,10 +221,10 @@ tests.
 The agy runtime (storm ch 04) against its fake CLI: XO's hook answers per mode, the role
 prompt and hidden context, idle, interrupts, updates, plans, sub-agents, the comms relay;
 and what it supports. Runnable as a script via `if __name__ == '__main__'`. Classes:
-`SupportTests`, `FindBinaryTests`, `ModelsTests`, `SessionCase`, `ModeTests`,
-`UsageReportTests`, `LifecycleTests`, `_McpServer`, and 7 more.
+`SupportTests`, `FindBinaryTests`, `EffortOrderTests`, `ModelsTests`, `SessionCase`,
+`RunningTests`, `ModeTests`, `UsageReportTests`, and 9 more.
 
-[`tests/test_agy_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_runtime.py) · code · 45890 bytes
+[`tests/test_agy_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_runtime.py) · code · 54476 bytes
 
 ### test_agy_usage.py
 
@@ -231,7 +244,7 @@ transcripts. Runnable as a script via `if __name__ == '__main__'`. Classes: `Wir
 `ToolTests`, `ArgvTests`, `AccountTests`, `UsageReadTests`, `TranscriptTests`. Functions:
 `argv_for`, `write_transcripts`, `names`. Contains tests.
 
-[`tests/test_agy_wire.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_wire.py) · code · 29879 bytes
+[`tests/test_agy_wire.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agy_wire.py) · code · 30083 bytes
 
 ### test_automation_review_fixes.py
 
@@ -282,6 +295,14 @@ with FastAPI. Contains tests.
 
 [`tests/test_browser_guard.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_browser_guard.py) · code · 9877 bytes
 
+### test_catalog_rows.py
+
+The one row builder: /api/models' rows field by field, a runtime's models route (aliases
+inside a model's row) and comms' list_models. Classes: `RowsTests`. Functions:
+`test_saved_models_round_trip_every_field`. Built with FastAPI. Contains tests.
+
+[`tests/test_catalog_rows.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_catalog_rows.py) · code · 6081 bytes
+
 ### test_chat_without_runtime.py
 
 H4 (ch 17 §5; sedc 09 #6): an agent without a storm runtime chats exactly as it did before
@@ -312,7 +333,7 @@ tests.
 """The claude_code runtime against its fake CLI (storm ch 02; ch 18 §2 PR 6). Contains
 tests.
 
-[`tests/test_claude_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_claude_runtime.py) · code · 115572 bytes
+[`tests/test_claude_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_claude_runtime.py) · code · 116858 bytes
 
 ### test_claude_usage.py
 
@@ -393,7 +414,7 @@ Contains tests.
 
 """The codex runtime against its fake app-server (storm ch 03; C1). Contains tests.
 
-[`tests/test_codex_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_codex_runtime.py) · code · 90511 bytes
+[`tests/test_codex_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_codex_runtime.py) · code · 93289 bytes
 
 ### test_command_executor.py
 
@@ -401,7 +422,7 @@ Python module `test_command_executor.py`. Classes: `CommandSpecTests`, `SafeArgT
 `RunSpecTests`, `SkillCatalogArgvTests`, `OneExecutorTests`. Functions: `run`. Contains
 tests.
 
-[`tests/test_command_executor.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_command_executor.py) · code · 34358 bytes
+[`tests/test_command_executor.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_command_executor.py) · code · 34394 bytes
 
 ### test_command_log_dedupe.py
 
@@ -459,7 +480,7 @@ Golden recordings of every old Connect URL, against stub CLIs. Runnable as a scr
 __name__ == '__main__'`. Classes: `Stubs`, `GoldenConnectTests`. Functions: `routers`,
 `endpoint`, `frames`, `replay`, `record`. Contains tests.
 
-[`tests/test_connect_golden.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connect_golden.py) · code · 9195 bytes
+[`tests/test_connect_golden.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connect_golden.py) · code · 9249 bytes
 
 ### test_connect_routes.py
 
@@ -489,10 +510,10 @@ via `if __name__ == '__main__'`. Classes: `CatalogTests`, `IdentityTests`, `Gmai
 ### test_connections_docs.py
 
 Python module `test_connections_docs.py`. Runnable as a script via `if __name__ ==
-'__main__'`. Classes: `ConnectionsDocsTests`, `Pr97ConnectionsDocsTests`. Functions: `read`,
+'__main__'`. Classes: `ConnectionsDocsTests`, `DocsMatchTheCodeTests`. Functions: `read`,
 `squash`, `lines_with`. Contains tests.
 
-[`tests/test_connections_docs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connections_docs.py) · code · 18716 bytes
+[`tests/test_connections_docs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connections_docs.py) · code · 12011 bytes
 
 ### test_connections_mcp_client.py
 
@@ -525,7 +546,7 @@ tests.
 Python module `test_contract_modes.py`. Functions: `test_modes`,
 `test_update_takes_no_mode`. Contains tests.
 
-[`tests/test_contract_modes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_contract_modes.py) · code · 456 bytes
+[`tests/test_contract_modes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_contract_modes.py) · code · 494 bytes
 
 ### test_coworker_updates.py
 
@@ -760,6 +781,20 @@ FastAPI. Contains tests.
 
 [`tests/test_github_pulls_and_items.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_github_pulls_and_items.py) · code · 21397 bytes
 
+### test_grok_grants.py
+
+Python module `test_grok_grants.py`. Classes: `GrantTests`, `OwnerConsentTests`. Contains
+tests.
+
+[`tests/test_grok_grants.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_grok_grants.py) · code · 7857 bytes
+
+### test_grok_models.py
+
+Python module `test_grok_models.py`. Classes: `GrokModelsTest`. Functions: `_efforts`.
+Contains tests.
+
+[`tests/test_grok_models.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_grok_models.py) · code · 2361 bytes
+
 ### test_grok_usage.py
 
 Grok Build usage over Grok's own ledger (usage.json): fresh input is the prompt minus its
@@ -814,7 +849,7 @@ Python module `test_inbox_docs.py`. Runnable as a script via `if __name__ == '__
 Classes: `InboxDocsTests`, `BatchRouteAndAutoCloseDocsTests`. Functions: `read`, `squash`.
 Built with FastAPI. Contains tests.
 
-[`tests/test_inbox_docs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_inbox_docs.py) · code · 11264 bytes
+[`tests/test_inbox_docs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_inbox_docs.py) · code · 9938 bytes
 
 ### test_inbox_feeders_issues_connections.py
 
@@ -856,7 +891,7 @@ reading its version, login and models through it. Runnable as a script via `if _
 '__main__'`. Classes: `StampTest`, `KeptCheckTest`, `ForgetTest`, `KeptProbeTest`,
 `AcpRuntimeTest`. Contains tests.
 
-[`tests/test_kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_kept_check.py) · code · 11242 bytes
+[`tests/test_kept_check.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_kept_check.py) · code · 13661 bytes
 
 ### test_kept_logs.py
 
@@ -903,7 +938,169 @@ owner chose by name: the "Dangerously Skip" permission mode (`bypass`), which on
 own launch flag. Runnable as a script via `if __name__ == '__main__'`. Classes:
 `NoSkipFlagTests`. Functions: `sources`. Contains tests.
 
-[`tests/test_no_skip_flags.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_no_skip_flags.py) · code · 2784 bytes
+[`tests/test_no_skip_flags.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_no_skip_flags.py) · code · 2768 bytes
+
+### test_opencode_agents.py
+
+OpenCode's agents capability: /api/agents with OpenCode as the Space agent. Classes:
+`OpencodeAgentsTests`. Contains tests.
+
+[`tests/test_opencode_agents.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_agents.py) · code · 1995 bytes
+
+### test_opencode_config.py
+
+Python module `test_opencode_config.py`. Functions: `spec`, `build`,
+`test_auto_and_bypass_write_no_rules`, `test_reviewed_modes_ask_first_and_deny_builtins`,
+`test_mcp_token_only_in_env`, `test_a_stdio_env_key_is_sanitized_like_the_server_name`,
+`test_two_env_keys_that_map_to_one_variable_are_refused`,
+`test_env_flags_and_no_db_override`, and 5 more. Contains tests.
+
+[`tests/test_opencode_config.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_config.py) · code · 7281 bytes
+
+### test_opencode_gate.py
+
+Python module `test_opencode_gate.py`. Classes: `Plugin`. Functions: `state_root`, `run`,
+`evaluate`, `allow_all`, `test_hello_activates_and_the_welcome_carries_xos_lists`,
+`test_activated_times_out_without_a_plugin`, `test_evaluate_round_trip_with_message`,
+`test_parallel_evaluates_answer_out_of_order`, and 9 more. Contains tests.
+
+[`tests/test_opencode_gate.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_gate.py) · code · 9483 bytes
+
+### test_opencode_history.py
+
+Python module `test_opencode_history.py`. Functions: `home`, `failure`,
+`test_lists_roots_newest_first`, `test_runs_include_grandchildren`,
+`test_decodes_every_part_kind`, `test_pages_resume_at_the_cursor`,
+`test_bad_cursor_and_unknown_id`, `test_reads_while_a_writer_holds_the_db`, and 7 more.
+Contains tests.
+
+[`tests/test_opencode_history.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_history.py) · code · 6948 bytes
+
+### test_opencode_lifecycle.py
+
+Python module `test_opencode_lifecycle.py`. Functions: `data_home`, `make_db`,
+`test_db_path_follows_xdg`, `test_active_logins_never_reads_value`,
+`test_one_state_read_opens_the_database_once`,
+`test_a_failed_login_read_is_tried_again_not_kept`, `test_missing_db_is_no_login`,
+`test_free_models_count_as_usable`, and 8 more. Contains tests.
+
+[`tests/test_opencode_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_lifecycle.py) · code · 7070 bytes
+
+### test_opencode_limits.py
+
+OpenCode's plan usage, read model-free from its own usage API (the Go allowance and Console
+budgets).
+
+[`tests/test_opencode_limits.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_limits.py) · code · 5157 bytes
+
+### test_opencode_live.py
+
+OpenCode's real binary, opt-in: XO_TEST_OPENCODE=1 and OPENCODE_CLI_PATH; the Ollama tests
+also need XO_TEST_OLLAMA_URL. Classes: `Lab`. Functions: `isolated`, `free_port`, `live`,
+`call`, `test_saved_server_is_accepted_as_a_v2_provider`, `test_auto_runs_without_xo`,
+`test_deny_keeps_the_turn`, `test_parallel_calls_held_together`, and 11 more. Contains
+tests.
+
+[`tests/test_opencode_live.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_live.py) · code · 14186 bytes
+
+### test_opencode_local_models.py
+
+Saved local servers inside OpenCode: the session config, the picker, a server that is down.
+Functions: `api_models`, `home`, `up`, `save`, `config`, `installed`, `local_options`,
+`catalog`, and 18 more. Contains tests.
+
+[`tests/test_opencode_local_models.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_local_models.py) · code · 14179 bytes
+
+### test_opencode_model_servers.py
+
+Python module `test_opencode_model_servers.py`. Functions: `state`, `client`,
+`test_detect_finds_running_servers_only`, `test_detect_skips_saved_servers`,
+`test_kind_from_the_servers_own_endpoints`, `test_a_page_served_for_every_path_is_no_kind`,
+`test_an_unloaded_ollama_window_is_unknown_unless_its_modelfile_sets_one`,
+`test_loaded_window_wins`, and 43 more. Built with FastAPI. Contains tests.
+
+[`tests/test_opencode_model_servers.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_model_servers.py) · code · 26246 bytes
+
+### test_opencode_oneshot.py
+
+OpenCode's oneshot (thread summaries): the run's argv and folders, its JSON events read, the
+session deleted. Classes: `Handle`, `Launcher`, `OpencodeOneshotTests`. Functions: `event`.
+Contains tests.
+
+[`tests/test_opencode_oneshot.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_oneshot.py) · code · 7317 bytes
+
+### test_opencode_plugin.py
+
+Python module `test_opencode_plugin.py`. Classes: `Harness`.
+
+[`tests/test_opencode_plugin.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_plugin.py) · code · 9584 bytes
+
+### test_opencode_runtime.py
+
+OpenCode's runtime: what it supports, how it opens a session, how it lists models.
+Functions: `home`, `installed`, `spec`, `opened`, `test_modes_enforced_by_cli_or_hook`,
+`test_the_modes_offered`, `test_coordinators_stay_in_deny_unasked`, `try_spec`, and 49 more.
+Contains tests.
+
+[`tests/test_opencode_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_runtime.py) · code · 28100 bytes
+
+### test_opencode_session.py
+
+OpenCode's session: the gate's calls decided by mode, and its permission requests answered.
+Classes: `Dialect`, `OpencodeCli`, `Guard`, `OpencodeSessionTests`, `OpencodeControlTests`,
+`OpencodeRunTests`. Functions: `effort_option`, `child_update`, `execution`, `job`,
+`evaluate`, `asked`, `text_ended`, `selected`. Contains tests.
+
+[`tests/test_opencode_session.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_session.py) · code · 44518 bytes
+
+### test_opencode_sessions.py
+
+OpenCode's rows in the Sessions view: title and created time from its database, and a
+directory change. Classes: `OpencodeSessionsTests`. Contains tests.
+
+[`tests/test_opencode_sessions.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_sessions.py) · code · 3101 bytes
+
+### test_opencode_status.py
+
+OpenCode's models, models-status, providers-status and channels-status capabilities.
+
+[`tests/test_opencode_status.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_status.py) · code · 5730 bytes
+
+### test_opencode_tools.py
+
+OpenCode's tool calls as XO's permission requests. Functions: `evaluate`, `ask`,
+`test_tool_kinds`, `test_shell_carries_its_command`,
+`test_paths_are_absolute_inside_the_folder`, `test_web_calls_carry_url_or_query`,
+`test_mcp_tool_matches_the_longest_server_name`, `test_a_tool_of_no_server_is_other`, and 5
+more. Contains tests.
+
+[`tests/test_opencode_tools.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_tools.py) · code · 3696 bytes
+
+### test_opencode_turn_usage.py
+
+A turn cut by a restart keeps its tokens: OpenCode's database has every finished step's.
+
+[`tests/test_opencode_turn_usage.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_turn_usage.py) · code · 5493 bytes
+
+### test_opencode_usage.py
+
+Python module `test_opencode_usage.py`. Functions: `home`, `assistant`, `read_all`,
+`test_usage_reads_the_db_and_its_wal`, `test_usage_counts_each_message_once`,
+`test_usage_stops_at_a_parent_cycle`,
+`test_each_session_is_a_source_versioned_by_its_last_update`,
+`test_a_session_gone_is_none_so_its_usage_is_kept`. Contains tests.
+
+[`tests/test_opencode_usage.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_usage.py) · code · 4128 bytes
+
+### test_opencode_views.py
+
+Python module `test_opencode_views.py`. Functions: `home`, `source`,
+`test_sessions_resolve_and_read_the_db`, `test_session_prompts_read_the_db`,
+`test_skill_roots_follow_the_folders_opencode_loads`, `indexed`,
+`test_visualizer_sees_a_new_part`, `test_a_session_indexed_later_replays_from_its_start`,
+and 4 more. Contains tests.
+
+[`tests/test_opencode_views.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_opencode_views.py) · code · 8292 bytes
 
 ### test_opentelemetry_exporter.py
 
@@ -972,7 +1169,7 @@ and /paths, /search. Runnable as a script via `if __name__ == '__main__'`. Class
 `AttributionTests`, `WatcherRecordTests`, `CheckoutTests`, and 5 more. Functions: `sh`.
 Built with FastAPI. Contains tests.
 
-[`tests/test_project_file_versions.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_project_file_versions.py) · code · 51076 bytes
+[`tests/test_project_file_versions.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_project_file_versions.py) · code · 51498 bytes
 
 ### test_project_files.py
 
@@ -1074,9 +1271,10 @@ via `if __name__ == '__main__'`. Classes: `ProjectTreeListingTests`. Contains te
 
 utils.commands.spawn_pty / PtyProcess on a real pseudo-terminal. Runnable as a script via
 `if __name__ == '__main__'`. Classes: `_Harness`, `PtyProcessTests`,
-`PtyProcessUvloopTests`. Functions: `_alive`. Built with FastAPI. Contains tests.
+`PtyProcessUvloopTests`. Functions: `_alive`, `_until_gone`. Built with FastAPI. Contains
+tests.
 
-[`tests/test_pty_process.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_pty_process.py) · code · 10272 bytes
+[`tests/test_pty_process.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_pty_process.py) · code · 10756 bytes
 
 ### test_quirq_bridge.py
 
@@ -1149,15 +1347,16 @@ list say (storm ch 01 §7, ch 06 §2). Runnable as a script via `if __name__ == 
 Classes: `Binding`, `ConformanceTests`, `FamilyProblemsTests`, `SessionConformanceTests`,
 `TranscriptConformanceTests`, `TranscriptProblemsTests`, `EventOrderTests`.
 
-[`tests/test_runtime_conformance.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_conformance.py) · code · 50600 bytes
+[`tests/test_runtime_conformance.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_conformance.py) · code · 51633 bytes
 
 ### test_runtime_contract.py
 
 The runtime contract's shape (storm ch 01; its rules in §2, amendments §9A). Runnable as a
-script via `if __name__ == '__main__'`. Classes: `ImportTests`, `DataTests`, `EventTests`,
-`SupportTests`, `ProtocolTests`. Functions: `_contract_dataclasses`. Contains tests.
+script via `if __name__ == '__main__'`. Classes: `ImportTests`, `DataTests`,
+`ModelInfoTests`, `EventTests`, `SupportTests`, `ProtocolTests`. Functions:
+`_contract_dataclasses`. Contains tests.
 
-[`tests/test_runtime_contract.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_contract.py) · code · 11154 bytes
+[`tests/test_runtime_contract.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_contract.py) · code · 12129 bytes
 
 ### test_runtime_facts.py
 
@@ -1176,7 +1375,25 @@ via `if __name__ == '__main__'`. Classes: `Fake`, `SignInTest`, `AttachTest`,
 `PasteCodeTest`, `JobTest`, `StateTest`, `GuardTest`. Functions: `_url`, `_next`, `_frame`,
 `_event`, `_imports`. Contains tests.
 
-[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 26895 bytes
+[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 28989 bytes
+
+### test_runtime_model_servers.py
+
+Python module `test_runtime_model_servers.py`. Classes: `Fake`. Functions: `fake`, `client`,
+`test_get_lists_saved_and_found`, `test_runtime_without_the_capability_is_404`,
+`test_unknown_runtime_is_the_registrys_refusal`, `test_foreign_origin_is_refused`,
+`test_non_json_put_is_415`, `test_service_error_keeps_status_and_message`, and 3 more. Built
+with FastAPI. Contains tests.
+
+[`tests/test_runtime_model_servers.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_model_servers.py) · code · 4847 bytes
+
+### test_runtime_signed_in_email.py
+
+Each runtime's signed-in email, read from its own files: only for the CLI's own login, never
+with a key over it. Runnable as a script via `if __name__ == '__main__'`. Classes: `Temp`,
+`ClaudeTest`, `CodexTest`, `AgyTest`, `GrokTest`. Functions: `_jwt`. Contains tests.
+
+[`tests/test_runtime_signed_in_email.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_signed_in_email.py) · code · 7196 bytes
 
 ### test_runtime_surfaces.py
 
@@ -1185,7 +1402,7 @@ agents set up at boot. Runnable as a script via `if __name__ == '__main__'`. Cla
 `RemoteControlTests`, `UsageTests`, `OauthTests`, `LocalAgentsTests`. Functions:
 `_installed`, `_client`. Built with FastAPI. Contains tests.
 
-[`tests/test_runtime_surfaces.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_surfaces.py) · code · 13104 bytes
+[`tests/test_runtime_surfaces.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_surfaces.py) · code · 13102 bytes
 
 ### test_safe_read.py
 
@@ -1324,7 +1541,7 @@ Python module `test_space_connections.py`. Runnable as a script via `if __name__
 `InboxConnectionsSectionTests`, `ConnectorsPollingDrawerTests`, `ConnectedAccountTests`,
 `CacheBusterTests`, `HygieneTests`. Functions: `read`, `slice_between`. Contains tests.
 
-[`tests/test_space_connections.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_space_connections.py) · code · 21985 bytes
+[`tests/test_space_connections.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_space_connections.py) · code · 22084 bytes
 
 ### test_space_dashboard.py
 
@@ -1612,9 +1829,9 @@ the read policy. Runnable as a script via `if __name__ == '__main__'`. Classes:
 
 `scripts/storm_audit.py`, the storm rebuild's baseline: it reads the measures off a store
 and never writes to it (Step 0). Runnable as a script via `if __name__ == '__main__'`.
-Classes: `AuditTests`. Contains tests.
+Classes: `_AuditDay`, `AuditTests`. Contains tests.
 
-[`tests/test_storm_audit.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_audit.py) · code · 8344 bytes
+[`tests/test_storm_audit.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_audit.py) · code · 8658 bytes
 
 ### test_storm_authority.py
 
@@ -1623,13 +1840,21 @@ Invented founder citations and XO envelopes cannot acquire authority. Classes:
 
 [`tests/test_storm_authority.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_authority.py) · code · 3603 bytes
 
+### test_storm_catalog.py
+
+The catalog's one per-model rule: a model takes the efforts it lists, a picked model is
+kept, the CLI's own-choice row and None run no model, and an alias resolves to its model
+everywhere.
+
+[`tests/test_storm_catalog.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_catalog.py) · code · 7814 bytes
+
 ### test_storm_catchup.py
 
 What a person catching up reads (v2): a thread's events with their times, the chat's seen
 mark, and a thread's summary and git state on its view. Classes: `CatchUpTests`. Contains
 tests.
 
-[`tests/test_storm_catchup.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_catchup.py) · code · 6702 bytes
+[`tests/test_storm_catchup.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_catchup.py) · code · 6885 bytes
 
 ### test_storm_chats.py
 
@@ -1639,7 +1864,7 @@ announced, pins, pauses and memory. Classes: `ChatRouteTests`, `RouterTests`,
 `DecisionRoutingTests`, `ProjectCreationTests`, `PauseTests`, `PermissionSettingTests`,
 `LivePermissionTests`. Functions: `_choice`, `_request`. Contains tests.
 
-[`tests/test_storm_chats.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats.py) · code · 39771 bytes
+[`tests/test_storm_chats.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats.py) · code · 40959 bytes
 
 ### test_storm_chats_failures.py
 
@@ -1658,7 +1883,7 @@ resolve/reopen, hops"). Classes: `FlowTestCase`, `WorkspaceFlowTests`, `GateTest
 `SecondThreadFlowTests`, `ThreadFlowTests`, `RecycleTests`. Functions: `start`,
 `next_input`, `done`. Contains tests.
 
-[`tests/test_storm_chats_flows.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats_flows.py) · code · 23371 bytes
+[`tests/test_storm_chats_flows.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats_flows.py) · code · 23598 bytes
 
 ### test_storm_chats_units.py
 
@@ -1681,7 +1906,7 @@ hide their message. Classes: `_Shared`, `LocationTests`, `CitedSharedFileTests`,
 """xo_comms (storm design ch 12): the endpoint and its tokens, each role's tools, the lines
 of talk, one transaction per call, and each tool's effect. Contains tests.
 
-[`tests/test_storm_comms.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_comms.py) · code · 76978 bytes
+[`tests/test_storm_comms.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_comms.py) · code · 88645 bytes
 
 ### test_storm_composio.py
 
@@ -1699,7 +1924,7 @@ Continuing a thread's work in a new linked thread (mixed-runtime plan, step 9):
 `chats/continuation.py` and the coordinator's tool. Classes: `ContinueTests`,
 `SnapshotTests`. Functions: `sh`. Contains tests.
 
-[`tests/test_storm_continuation.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_continuation.py) · code · 10141 bytes
+[`tests/test_storm_continuation.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_continuation.py) · code · 11080 bytes
 
 ### test_storm_control.py
 
@@ -1727,14 +1952,14 @@ turn end to end, idle release at 10 minutes, Stop, hold and answer, park and wak
 fencing a stale process, boot recovery, wake idempotency and batching, the admission gates.
 Runnable as a script via `if __name__ == '__main__'`.
 
-[`tests/test_storm_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine.py) · code · 54799 bytes
+[`tests/test_storm_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine.py) · code · 61655 bytes
 
 ### test_storm_engine_failures.py
 
 """Storm's engine on its failure paths, and the seams PR 8 and PR 9 use (the PR 7 review's
 must-fixes, should-fixes and seams). Contains tests.
 
-[`tests/test_storm_engine_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_failures.py) · code · 83291 bytes
+[`tests/test_storm_engine_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_failures.py) · code · 87757 bytes
 
 ### test_storm_engine_inputs.py
 
@@ -1759,7 +1984,7 @@ Storm's first routes (ch 17 §2.1, §2.7; sedc 09 #9): /api/chat/status, /api/ch
 /api/chat/runtimes*. Runnable as a script via `if __name__ == '__main__'`. Classes:
 `NoEffortChange`, `RouteTests`. Functions: `app`. Built with FastAPI. Contains tests.
 
-[`tests/test_storm_engine_routes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_routes.py) · code · 13063 bytes
+[`tests/test_storm_engine_routes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_routes.py) · code · 15942 bytes
 
 ### test_storm_event_indexes.py
 
@@ -1794,7 +2019,7 @@ git in temp repositories, no engine and no model. Runnable as a script via `if _
 '__main__'`. Classes: `Case`, `WorktreeCorpus`, `GitOwnCorpus`, `MainCheckout`, `Unwatched`,
 `Snapshots`, `Reports`, `Failures`, and 2 more. Functions: `write`. Contains tests.
 
-[`tests/test_storm_integrity.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_integrity.py) · code · 39398 bytes
+[`tests/test_storm_integrity.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_integrity.py) · code · 42272 bytes
 
 ### test_storm_integrity_engine.py
 
@@ -1804,7 +2029,7 @@ temp git project. Runnable as a script via `if __name__ == '__main__'`. Classes:
 `ThreadTests`, `PlainAndCoordinatorTests`. Functions: `started`, `turn`, `writes_settings`,
 `write_file`. Contains tests.
 
-[`tests/test_storm_integrity_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_integrity_engine.py) · code · 26528 bytes
+[`tests/test_storm_integrity_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_integrity_engine.py) · code · 28168 bytes
 
 ### test_storm_intent.py
 
@@ -1824,7 +2049,7 @@ tools, the `create_job` review item and its decision, and the move of the schedu
 jobs into timers. Classes: `JobsTestCase`, `RunTests`, `PersonJobTests`, `ToolTests`,
 `CalendarTests`, `TimeZoneSettingTests`, `MoveTests`, `FlowTests`.
 
-[`tests/test_storm_jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_jobs.py) · code · 60763 bytes
+[`tests/test_storm_jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_jobs.py) · code · 62254 bytes
 
 ### test_storm_keeper.py
 
@@ -1870,7 +2095,7 @@ Runnable as a script via `if __name__ == '__main__'`.
 Python module `test_storm_permission_modes.py`. Classes: `PermissionModeTests`. Contains
 tests.
 
-[`tests/test_storm_permission_modes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_permission_modes.py) · code · 6038 bytes
+[`tests/test_storm_permission_modes.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_permission_modes.py) · code · 5940 bytes
 
 ### test_storm_person_edits.py
 
@@ -1889,7 +2114,7 @@ code: a project's `.xo/agents/` and the Space's `~/.quirq/agents/ under SPACE_ID
 as a script via `if __name__ == '__main__'`. Classes: `_Case`, `ParseTests`, `FolderTests`,
 `ProjectFilesTests`, `FileRouteTests`. Functions: `agent`. Contains tests.
 
-[`tests/test_storm_personas.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_personas.py) · code · 13237 bytes
+[`tests/test_storm_personas.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_personas.py) · code · 13846 bytes
 
 ### test_storm_personas_runs.py
 
@@ -1898,7 +2123,7 @@ message, continuation keeps it, agents propose agents through a card the owner a
 a try runs read-only. Classes: `PersonaRunsTestCase`, `RunTests`, `ContinuationTests`,
 `ProposeTests`. Functions: `_request`. Contains tests.
 
-[`tests/test_storm_personas_runs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_personas_runs.py) · code · 11451 bytes
+[`tests/test_storm_personas_runs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_personas_runs.py) · code · 12820 bytes
 
 ### test_storm_plain_chat.py
 
@@ -1908,7 +2133,7 @@ Plain chat on storm through `/api/chat` (storm PR 19; ch 17 §2.1, §3; ch 10 §
 continued, the folder rule, the model rule, Composio in the process's MCP config and not in
 the store, and the branch itself: an agent without a runtime never reaches storm, and claude
 
-[`tests/test_storm_plain_chat.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_plain_chat.py) · code · 45162 bytes
+[`tests/test_storm_plain_chat.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_plain_chat.py) · code · 45677 bytes
 
 ### test_storm_policy.py
 
@@ -1918,7 +2143,7 @@ closed. Runnable as a script via `if __name__ == '__main__'`. Classes: `_Tree`,
 `ParserTests`, `ActionHashTests`, `SedScriptTests`, `OptionsTests`, `PlacesTests`,
 `RuleTests`, `OrderTests`, and 2 more. Contains tests.
 
-[`tests/test_storm_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_policy.py) · code · 35590 bytes
+[`tests/test_storm_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_policy.py) · code · 36618 bytes
 
 ### test_storm_policy_corpus.py
 
@@ -1934,10 +2159,10 @@ Classes: `CorpusTests`. Functions: `rule_from`, `run`. Contains tests.
 Storm's presets (design ch 10): each preset's spec, read against a runtime's feature list
 and checked by its runtime, never by its name. Runnable as a script via `if __name__ ==
 '__main__'`. Classes: `PresetSpecTests`, `PluggableTests`, `FingerprintTests`, `_Persona`,
-`TryAndPersonaTests`. Functions: `acp_line_for`, `acp_bypassed`, `ctx`, `build`. Contains
-tests.
+`TryAndPersonaTests`. Functions: `acp_line_for`, `acp_bypassed`, `opencode_line`,
+`opencode_bypassed`, `ctx`, `build`. Contains tests.
 
-[`tests/test_storm_presets.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_presets.py) · code · 20681 bytes
+[`tests/test_storm_presets.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_presets.py) · code · 23447 bytes
 
 ### test_storm_records.py
 
@@ -1956,7 +2181,7 @@ Redaction of what storm stores (design ch 16 §3; §0.76) and the raw per-turn C
 `WakeScrubTests`, `TypedTextTests`, and 3 more. Functions: `leaky`, `consume`. Contains
 tests.
 
-[`tests/test_storm_redact.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_redact.py) · code · 53122 bytes
+[`tests/test_storm_redact.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_redact.py) · code · 53338 bytes
 
 ### test_storm_replacement.py
 
@@ -1965,7 +2190,7 @@ Runnable as a script via `if __name__ == '__main__'`. Classes: `RuleTests`, `Dec
 `_Coordinators`, `FactsTests`, `HandoffNoteTests`, `RulesTests`, `PilotTests`,
 `WiringTests`. Functions: `features`, `sized`, `user_inputs`. Contains tests.
 
-[`tests/test_storm_replacement.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_replacement.py) · code · 24366 bytes
+[`tests/test_storm_replacement.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_replacement.py) · code · 24393 bytes
 
 ### test_storm_retention.py
 
@@ -2011,7 +2236,7 @@ Routing chooses every new thread's model and effort (design ch 11 §3.3, ch 10 �
 `SlowCatalogRoutingTests`, `SetupDecisionTests`. Functions: `_pc_starting`, `_choice`,
 `_catalog`. Contains tests.
 
-[`tests/test_storm_routing_setup.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_routing_setup.py) · code · 41633 bytes
+[`tests/test_storm_routing_setup.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_routing_setup.py) · code · 49736 bytes
 
 ### test_storm_runs.py
 
@@ -2045,9 +2270,9 @@ Contains tests.
 The runtime policy and the choice of a new thread's runtime (`storm/runtime_policy.py`,
 mixed-runtime plan step 5). Runnable as a script via `if __name__ == '__main__'`. Classes:
 `ChooseTests`, `PolicyTests`, `ListingTests`, `StoredPolicyTests`. Functions: `ok`,
-`limited`, `logged_out`, `catalog`. Contains tests.
+`limited`, `logged_out`. Contains tests.
 
-[`tests/test_storm_runtime_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_runtime_policy.py) · code · 9993 bytes
+[`tests/test_storm_runtime_policy.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_runtime_policy.py) · code · 8911 bytes
 
 ### test_storm_stone_glass.py
 
@@ -2056,7 +2281,7 @@ tool words that match what the UI shows, the person's shape kept across devices,
 whenever an agent is running. Classes: `WordsTests`, `SharedTitleTests`, `ShapeTests`,
 `BusyTests`. Contains tests.
 
-[`tests/test_storm_stone_glass.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_stone_glass.py) · code · 8304 bytes
+[`tests/test_storm_stone_glass.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_stone_glass.py) · code · 8378 bytes
 
 ### test_storm_store.py
 
@@ -2072,10 +2297,10 @@ script via `if __name__ == '__main__'`. Classes: `_Temp`, `SchemaTests`, `Transa
 The store's checks on open and on migration (W11, the gaps left in 454478a). Runnable as a
 script via `if __name__ == '__main__'`. Classes: `CheckConstraintTests`,
 `CurrentVersionTests`, `MigrationCheckTests`, `SchemaThreeTests`, `SchemaTenTests`,
-`SchemaElevenTests`. Functions: `memory`, `migrated_v1`, `changed`, `row_counts`. Contains
-tests.
+`SchemaElevenTests`, `SchemaTwelveTests`, `SchemaThirteenTests`. Functions: `memory`,
+`migrated_v1`, `changed`, `row_counts`. Contains tests.
 
-[`tests/test_storm_store_migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_store_migrations.py) · code · 30803 bytes
+[`tests/test_storm_store_migrations.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_store_migrations.py) · code · 35967 bytes
 
 ### test_storm_stream.py
 
@@ -2125,12 +2350,10 @@ Classes: `CleanTests`, `SummaryTests`, `BackgroundModelTest`. Contains tests.
 
 ### test_storm_tasks.py
 
-W5: goals, tasks and results, the tools that write them, and the wakes that go away (record
-design v2 §2 to §6; w5-w7-design W5). Classes: `_Store`, `RecordTests`, `_Project`,
-`CreateTaskTests`, `GoalTests`, `ReportAndResultTests`, `FoundTests`, `AskTests`, and 7
-more. Functions: `tomorrow`. Contains tests.
+"""W5: goals, tasks and results, the tools that write them, and the wakes that go away
+(record design v2 §2 to §6; w5-w7-design W5). Contains tests.
 
-[`tests/test_storm_tasks.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_tasks.py) · code · 63946 bytes
+[`tests/test_storm_tasks.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_tasks.py) · code · 75421 bytes
 
 ### test_storm_thread_delete.py
 
@@ -2166,7 +2389,7 @@ invariants 4, 6, 7 and 9; w5-w7-design W6). Classes: `_Timers`, `AtTests`, `Ever
 `RestartTests`, `EventTests`, `LeaseTests`, `OrphanTests`, `FlowTests`. Functions:
 `_reaped`. Contains tests.
 
-[`tests/test_storm_timers.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_timers.py) · code · 26332 bytes
+[`tests/test_storm_timers.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_timers.py) · code · 26598 bytes
 
 ### test_storm_tries.py
 
@@ -2337,9 +2560,9 @@ The usage service (`services/telemetry`) over transcripts shaped as Claude Code 
 wrote them on 11-27: what counts once (streamed parts, copies in other files, forks, sub-
 agents), which day it lands on, and that only changed files are read again. Runnable as a
 script via `if __name__ == '__main__'`. Classes: `_ServiceTest`, `ClaudeTests`,
-`CodexTests`, `ArgusImportTests`, `MergedTests`.
+`CodexTests`, `ArgusImportTests`, `MergedTests`, `KeyedTests`.
 
-[`tests/test_usage_service.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_usage_service.py) · code · 42540 bytes
+[`tests/test_usage_service.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_usage_service.py) · code · 46682 bytes
 
 ### test_watcher_scheduler.py
 
@@ -2385,4 +2608,4 @@ fabricated managed install. Shebang `#!/usr/bin/env bash`. Functions: `ok`, `bad
 
 [`tests/uninstall_sh_harness.sh`](https://github.com/quirq-ai/xo-space/blob/main/tests/uninstall_sh_harness.sh) · code · 9689 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

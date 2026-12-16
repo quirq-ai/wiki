@@ -41,13 +41,6 @@ Claude Code channels-status view. Functions: `build_status_view`, `get_channels_
 
 [`services/cowork_agent/adapters/claude_code/channels_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/channels_status.py) · code · 1390 bytes
 
-### models.py
-
-claude_code model listing (/api/models). Functions: `model_rows`, `list_models`. Built with
-FastAPI.
-
-[`services/cowork_agent/adapters/claude_code/models.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/models.py) · code · 1667 bytes
-
 ### models_status.py
 
 Claude Code models-status view. Functions: `build_status_view`, `fetch_raw_status`,
@@ -118,4 +111,4 @@ Claude Code visualizer source — tails `~/.claude/projects/*.jsonl` and reads
 
 [`services/cowork_agent/adapters/claude_code/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/visualizer_source.py) · code · 21391 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._

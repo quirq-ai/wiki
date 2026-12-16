@@ -32,4 +32,4 @@ untouched). Notable exports: `cleanSnippet`, `splitMarks`.
 
 [`dashboard/src/features/search/cleanSnippet.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/search/cleanSnippet.ts) · code · 947 bytes
 
-_Generated 2026-12-14 23:40 UTC from `main`._
+_Generated 2026-12-16 01:39 UTC from `main`._

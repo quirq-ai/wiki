@@ -169,4 +169,4 @@ import { WHITEPAPER_PDF_DOWNLOAD_PATH, } from "@/lib/whitepaper-pdf" Notable exp
 
 [`components/landing/whitepaper-section.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/components/landing/whitepaper-section.tsx) · code · 4705 bytes
 
-_Generated 2026-12-14 23:42 UTC from `main`._
+_Generated 2026-12-16 01:41 UTC from `main`._
