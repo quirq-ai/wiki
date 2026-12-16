@@ -2,7 +2,7 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-372 observed records. commit: 22, issue: 1, pull request: 8, workflow: 341.
+373 observed records. commit: 23, issue: 1, pull request: 8, workflow: 341.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,7 @@
 | 17:18:54 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49345101945) | failure |
 | 17:14:24 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49344124536) | failure |
 | 17:09:52 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49343143452) | failure |
+| 17:06:12 | [xo-space](../../../repos/xo-space.md) | commit | dwivedi-ai | [Tests: the audit test reads a fixed day, and the OpenCode open test fakes the binary, so CI passes without OpenCode](https://github.com/quirq-ai/xo-space/commit/db710abf18c6c89d312473f18e00a92c0ab014be) |  |
 | 17:05:20 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49342179355) | failure |
 | 17:00:51 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/49341223180) | failure |
 | 16:57:50 | [xo-space](../../../repos/xo-space.md) | workflow | dwivedi-ai | [Release 2026-12-11 into main: OpenCode runtime, effort catalog, owner-reply contract](https://github.com/quirq-ai/xo-space/actions/runs/49327988635) | failure |
