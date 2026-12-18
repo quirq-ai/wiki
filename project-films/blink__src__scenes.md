@@ -185,4 +185,4 @@ state, so the cuts inside a chapter are not seen.
 
 [`blink/src/scenes/_shop.mjs`](https://github.com/quirq-ai/project-films/blob/main/blink/src/scenes/_shop.mjs) · code · 24258 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

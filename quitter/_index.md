@@ -26,4 +26,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/ui/hooks` | 1 | [src__ui__hooks.md](src__ui__hooks.md) |
 | `tests` | 1 | [tests.md](tests.md) |
 
-_Generated 2026-12-16 16:24 UTC._
+_Generated 2026-12-18 11:43 UTC._

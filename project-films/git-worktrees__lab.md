@@ -28,4 +28,4 @@ and then they try to get in each other's way. Prints what the film shows. Sheban
 
 [`git-worktrees/lab/run.sh`](https://github.com/quirq-ai/project-films/blob/main/git-worktrees/lab/run.sh) · code · 998 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

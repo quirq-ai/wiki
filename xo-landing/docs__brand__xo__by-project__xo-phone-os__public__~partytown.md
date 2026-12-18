@@ -30,4 +30,4 @@ Partytown 0.7.6 - MIT builder.io.
 
 [`docs/brand/xo/by-project/xo-phone-os/public/~partytown/partytown.js`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-phone-os/public/~partytown/partytown.js) · code · 1452 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

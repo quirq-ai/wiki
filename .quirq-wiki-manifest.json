@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-16T16:24:51.258198+00:00",
+  "generated_at": "2026-12-18T11:43:20.346623+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -49,8 +49,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/chat",
-      "pushed_at": "2026-12-15T15:07:41Z",
-      "sha": "6240362582da384aba7571873f2119092d2bbda3"
+      "pushed_at": "2026-12-18T10:24:44Z",
+      "sha": "ad3f71792b9b166f99aedc8b4094363b0e5e1afb"
     },
     {
       "name": "claude-code",
@@ -238,8 +238,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/lan",
-      "pushed_at": "2026-10-18T10:33:51Z",
-      "sha": "cd999931226516d87681e624b09f658b88e1ed5e"
+      "pushed_at": "2026-12-18T01:34:48Z",
+      "sha": "a11929c929abbec24c8c6aeb24dff461036bc198"
     },
     {
       "name": "launchpad",
@@ -292,8 +292,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/minutes",
-      "pushed_at": "2026-12-16T12:47:14Z",
-      "sha": "3c8ecdd730429dbe8919e5a91ce6c3ed05839f1a"
+      "pushed_at": "2026-12-17T10:51:49Z",
+      "sha": "06be6ec1b606ff708ff6c8ee389732a011c60d03"
     },
     {
       "name": "monitoring",
@@ -319,8 +319,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/project-films",
-      "pushed_at": "2026-12-16T11:19:33Z",
-      "sha": "e5315a2cb3f7f75a0d683d210b2fbad4fdf1c742"
+      "pushed_at": "2026-12-18T10:15:53Z",
+      "sha": "1e165211ff95d756be2a3ad06ad5cba47189e113"
     },
     {
       "name": "qq",
@@ -391,7 +391,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-16T04:47:28Z",
+      "pushed_at": "2026-12-18T07:40:49Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -436,7 +436,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/space-hub",
-      "pushed_at": "2026-12-10T02:37:37Z",
+      "pushed_at": "2026-12-17T14:46:06Z",
       "sha": "6556ca145c89f6c6091e2d4fdeec20656896474e"
     },
     {
@@ -454,7 +454,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-16T08:42:54Z",
+      "pushed_at": "2026-12-18T05:37:43Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -553,7 +553,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-16T04:47:26Z",
+      "pushed_at": "2026-12-16T17:49:56Z",
       "sha": "66c93482047cb7080e36edf3114c69a76917b4d6"
     }
   ]

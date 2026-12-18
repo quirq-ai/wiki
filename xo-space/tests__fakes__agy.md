@@ -22,4 +22,4 @@ Functions: `version`, `plugin_list`, `models`, `help_text`, `usage`, `probes`,
 
 [`tests/fakes/agy/acp.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/agy/acp.py) · code · 9959 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

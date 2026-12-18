@@ -74,4 +74,4 @@ row. Runnable as a script via `if __name__ == '__main__'`. Functions: `measure`.
 
 [`game-timers/lab/work.py`](https://github.com/quirq-ai/project-films/blob/main/game-timers/lab/work.py) · code · 2000 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

@@ -8,7 +8,7 @@ Create your own collaborationhub to work autonomously with agents
 - [Activity history](../_activity/repos/space-hub.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-10T02:37:37Z`
+- Last push: `2026-12-17T14:46:06Z`
 - Snapshot SHA: `6556ca145c89`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -42,4 +42,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `module/test` | 10 | [module__test.md](module__test.md) |
 | `scripts` | 5 | [scripts.md](scripts.md) |
 
-_Generated 2026-12-16 16:24 UTC._
+_Generated 2026-12-18 11:43 UTC._

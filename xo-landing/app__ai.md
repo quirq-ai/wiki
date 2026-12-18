@@ -15,4 +15,4 @@ with llm.txt and the token vectors ready for any model.", } Notable exports: `Ai
 
 [`app/ai/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/ai/page.tsx) · code · 482 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

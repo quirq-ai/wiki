@@ -22,4 +22,4 @@ generated blobs.
 
 [`docs/brand/xo/by-brand/og-banners/xo-main__banner.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-brand/og-banners/xo-main__banner.png) · binary · 329595 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

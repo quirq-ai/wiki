@@ -21,6 +21,14 @@ __name__ == '__main__'`. Classes: `Clerk`, `OnAServer`, `SigningIn`, `Apart`, `S
 
 [`tests/test_accounts.py`](https://github.com/quirq-ai/minutes/blob/main/tests/test_accounts.py) · code · 23382 bytes
 
+### test_compress.py
+
+Compressing a recording: the original is only replaced by something smaller that is known to
+be whole. Runnable as a script via `if __name__ == '__main__'`. Classes: `Squeezing`,
+`FromThePage`. Functions: `film`, `until`. Contains tests.
+
+[`tests/test_compress.py`](https://github.com/quirq-ai/minutes/blob/main/tests/test_compress.py) · code · 13143 bytes
+
 ### test_minutes.py
 
 Run with: python -m unittest (from the project folder, inside its environment) Runnable as a
@@ -45,4 +53,4 @@ Runnable as a script via `if __name__ == '__main__'`. Classes: `WhoSaidWhat`, `B
 
 [`tests/test_transcripts.py`](https://github.com/quirq-ai/minutes/blob/main/tests/test_transcripts.py) · code · 14276 bytes
 
-_Generated 2026-12-16 16:23 UTC from `main`._
+_Generated 2026-12-18 11:41 UTC from `main`._

@@ -179,4 +179,4 @@ Notable exports: `wheelBox`, `wheelsCss`, `digits`, `cart`, `marks`, `WHEEL`, `R
 
 [`what-the-parser-hears/src/scenes/_wheels.mjs`](https://github.com/quirq-ai/project-films/blob/main/what-the-parser-hears/src/scenes/_wheels.mjs) · code · 2638 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

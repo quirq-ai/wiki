@@ -8,15 +8,15 @@ Private networks for developers. Create a network, invite teammates, and share a
 - [Activity history](../_activity/repos/lan.md)
 - Default branch: `main`
 - Primary language (GitHub): Go
-- Last push: `2026-10-18T10:33:51Z`
-- Snapshot SHA: `cd9999312265`
+- Last push: `2026-12-18T01:34:48Z`
+- Snapshot SHA: `a11929c929ab`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
 | Source folder | Files | Wiki page |
 | --- | ---: | --- |
 | (repository root) | 9 | [_root.md](_root.md) |
-| `.xo` | 4 | [.xo.md](.xo.md) |
+| `.xo` | 5 | [.xo.md](.xo.md) |
 | `cli` | 6 | [cli.md](cli.md) |
 | `deploy` | 4 | [deploy.md](deploy.md) |
 | `deploy/headscale` | 3 | [deploy__headscale.md](deploy__headscale.md) |
@@ -28,4 +28,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `memory/working` | 1 | [memory__working.md](memory__working.md) |
 | `server` | 6 | [server.md](server.md) |
 
-_Generated 2026-12-16 16:23 UTC._
+_Generated 2026-12-18 11:41 UTC._

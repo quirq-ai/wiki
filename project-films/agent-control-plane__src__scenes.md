@@ -178,4 +178,4 @@ a rule under it, and what the frame writes on it. Notable exports: `OVER_ROOMS`,
 
 [`agent-control-plane/src/scenes/_panel.mjs`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/src/scenes/_panel.mjs) · code · 1236 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

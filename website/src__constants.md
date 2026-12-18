@@ -21,4 +21,4 @@ screensaver Notable exports: `INACTIVITY_TIMEOUTS`, `PROSE_CORE`, `getProseClass
 
 [`src/constants/index.ts`](https://github.com/quirq-ai/website/blob/main/src/constants/index.ts) · code · 910 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

@@ -61,4 +61,4 @@ watch: write it down, pass it on unchanged Notable exports: `register`.
 
 [`claude-code-mods/lab/mods/watch.mjs`](https://github.com/quirq-ai/project-films/blob/main/claude-code-mods/lab/mods/watch.mjs) · code · 209 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

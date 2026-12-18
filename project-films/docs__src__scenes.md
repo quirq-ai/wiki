@@ -111,4 +111,4 @@ clip in a mount, cropped the same way.
 
 [`docs/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/docs/src/scenes/_kit.mjs) · code · 4851 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

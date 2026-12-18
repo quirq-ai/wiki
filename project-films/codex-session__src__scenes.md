@@ -193,4 +193,4 @@ assets/plates/src/art.mjs and the real words in _lab.mjs. Everything is in scree
 
 [`codex-session/src/scenes/_world.mjs`](https://github.com/quirq-ai/project-films/blob/main/codex-session/src/scenes/_world.mjs) · code · 22685 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

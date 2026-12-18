@@ -8,8 +8,8 @@ Sources of the narrated quirq project films on qtube: one folder per film, with 
 - [Activity history](../_activity/repos/project-films.md)
 - Default branch: `main`
 - Primary language (GitHub): JavaScript
-- Last push: `2026-12-16T11:19:33Z`
-- Snapshot SHA: `e5315a2cb3f7`
+- Last push: `2026-12-18T10:15:53Z`
+- Snapshot SHA: `1e165211ff95`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -791,6 +791,20 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `markov-processes/src` | 8 | [markov-processes__src.md](markov-processes__src.md) |
 | `markov-processes/src/scenes` | 16 | [markov-processes__src__scenes.md](markov-processes__src__scenes.md) |
 | `markov-processes/src/themes` | 3 | [markov-processes__src__themes.md](markov-processes__src__themes.md) |
+| `minutes` | 11 | [minutes.md](minutes.md) |
+| `minutes/assets` | 0 | [minutes__assets.md](minutes__assets.md) |
+| `minutes/assets/audio` | 1 | [minutes__assets__audio.md](minutes__assets__audio.md) |
+| `minutes/assets/audio/music` | 2 | [minutes__assets__audio__music.md](minutes__assets__audio__music.md) |
+| `minutes/assets/audio/music/library` | 2 | [minutes__assets__audio__music__library.md](minutes__assets__audio__music__library.md) |
+| `minutes/assets/audio/sfx` | 9 | [minutes__assets__audio__sfx.md](minutes__assets__audio__sfx.md) |
+| `minutes/assets/audio/vo` | 15 | [minutes__assets__audio__vo.md](minutes__assets__audio__vo.md) |
+| `minutes/assets/captures` | 28 | [minutes__assets__captures.md](minutes__assets__captures.md) |
+| `minutes/assets/plates` | 4 | [minutes__assets__plates.md](minutes__assets__plates.md) |
+| `minutes/assets/plates/src` | 7 | [minutes__assets__plates__src.md](minutes__assets__plates__src.md) |
+| `minutes/scripts` | 13 | [minutes__scripts.md](minutes__scripts.md) |
+| `minutes/src` | 8 | [minutes__src.md](minutes__src.md) |
+| `minutes/src/scenes` | 16 | [minutes__src__scenes.md](minutes__src__scenes.md) |
+| `minutes/src/themes` | 3 | [minutes__src__themes.md](minutes__src__themes.md) |
 | `monitoring` | 10 | [monitoring.md](monitoring.md) |
 | `monitoring/assets` | 0 | [monitoring__assets.md](monitoring__assets.md) |
 | `monitoring/assets/audio` | 1 | [monitoring__assets__audio.md](monitoring__assets__audio.md) |
@@ -1527,4 +1541,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `xo/src/scenes` | 13 | [xo__src__scenes.md](xo__src__scenes.md) |
 | `xo/src/themes` | 3 | [xo__src__themes.md](xo__src__themes.md) |
 
-_Generated 2026-12-16 16:24 UTC._
+_Generated 2026-12-18 11:42 UTC._

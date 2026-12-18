@@ -102,4 +102,4 @@ blobs.
 
 [`claude-code/assets/captures/connect-running@2x.png`](https://github.com/quirq-ai/project-films/blob/main/claude-code/assets/captures/connect-running@2x.png) · binary · 53503 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

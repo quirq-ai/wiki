@@ -13,4 +13,4 @@ Static route kept for existing links; renders the same shared journey page. Nota
 
 [`app/blog/xo-google/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/blog/xo-google/page.tsx) · code · 483 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:43 UTC from `main`._

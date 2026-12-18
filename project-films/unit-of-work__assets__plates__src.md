@@ -108,4 +108,4 @@ hangs the second meter there (keyed "m2").
 
 [`unit-of-work/assets/plates/src/wall.mjs`](https://github.com/quirq-ai/project-films/blob/main/unit-of-work/assets/plates/src/wall.mjs) · code · 7367 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

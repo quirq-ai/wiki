@@ -63,7 +63,7 @@ Command file `Minutes.command`. cd "$(dirname "$0")" || exit 1 python=.venv-unix
 The project README (“Minutes”). Records your meetings and writes down what was said, on your
 own computer. By [quirq](https://quirq.ai).
 
-[`README.md`](https://github.com/quirq-ai/minutes/blob/main/README.md) · code · 9023 bytes
+[`README.md`](https://github.com/quirq-ai/minutes/blob/main/README.md) · code · 10322 bytes
 
 ### THIRD_PARTY_NOTICES.md
 
@@ -90,4 +90,4 @@ Txt file `requirements.txt`. starlette>=0.45,=0.34,=14,=2,<3.
 
 [`requirements.txt`](https://github.com/quirq-ai/minutes/blob/main/requirements.txt) · code · 59 bytes
 
-_Generated 2026-12-16 16:23 UTC from `main`._
+_Generated 2026-12-18 11:41 UTC from `main`._

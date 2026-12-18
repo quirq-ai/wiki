@@ -13,7 +13,7 @@ document.createElement(tag); for (const [k, v] of Object.entries(props)) { if (v
 v === false) continue; if (k.startsWith('on')) el.addEventListener(k.slice(2), v); else if
 (k in el && typeof v !== 'string') el[k] = v; else el.setAttribute(k, v === true ? ''.
 
-[`minutes/web/app.js`](https://github.com/quirq-ai/minutes/blob/main/minutes/web/app.js) · code · 35810 bytes
+[`minutes/web/app.js`](https://github.com/quirq-ai/minutes/blob/main/minutes/web/app.js) · code · 38969 bytes
 
 ### geist-license.txt
 
@@ -86,6 +86,6 @@ from elsewhere. Leading class selectors include `icon`, `alert`, `hint`, `rail`,
 `modes`, `mode`, `guide`, and 32 more. Defines or consumes CSS custom properties (design
 tokens).
 
-[`minutes/web/style.css`](https://github.com/quirq-ai/minutes/blob/main/minutes/web/style.css) · code · 15305 bytes
+[`minutes/web/style.css`](https://github.com/quirq-ai/minutes/blob/main/minutes/web/style.css) · code · 15342 bytes
 
-_Generated 2026-12-16 16:23 UTC from `main`._
+_Generated 2026-12-18 11:41 UTC from `main`._

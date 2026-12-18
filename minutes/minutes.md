@@ -41,54 +41,54 @@ Keep the computer from going to sleep while something is recording. Functions: `
 
 ### jobs.py
 
-Background work: saving and converting recordings, each job in its own low-priority process.
-Classes: `Jobs`.
+Background work: saving, converting and compressing recordings, each job in its own low-
+priority process. Classes: `Jobs`.
 
-[`minutes/jobs.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/jobs.py) · code · 5326 bytes
+[`minutes/jobs.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/jobs.py) · code · 9321 bytes
 
 ### listen.py
 
 Turn the speech in a recording into text. Runnable as a script via `if __name__ ==
-'__main__'`. Functions: `my_turn`, `sound`, `quiet_place`, `graphics_card`, `load`,
-`language_of`, `hear`, `words_in`, and 8 more.
+'__main__'`. Functions: `sound`, `quiet_place`, `graphics_card`, `load`, `language_of`,
+`hear`, `words_in`, `trimmed`, and 7 more.
 
-[`minutes/listen.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/listen.py) · code · 11278 bytes
+[`minutes/listen.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/listen.py) · code · 11201 bytes
 
 ### media.py
 
 Turn raw captures into finished files. Runs as its own process Runnable as a script via `if
-__name__ == '__main__'`. Classes: `Progress`, `Audio`. Functions: `say`, `open_media`,
-`first`, `codec`, `real_video`, `packets`, `decode`, `add_audio_encoder`, and 6 more.
+__name__ == '__main__'`. Classes: `Progress`, `Squeeze`, `Audio`. Functions: `say`,
+`my_turn`, `open_media`, `first`, `codec`, `real_video`, `packets`, `decode`, and 11 more.
 
-[`minutes/media.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/media.py) · code · 13862 bytes
+[`minutes/media.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/media.py) · code · 20194 bytes
 
 ### server.py
 
 The web server: the page, the recordings and what can be done with them. Classes:
 `TakeOver`. Functions: `who`, `find`, `person_limit`, `room`, `need_room`, `over_limit`,
-`read_body`, `view`, and 25 more.
+`read_body`, `view`, and 26 more.
 
-[`minutes/server.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/server.py) · code · 16235 bytes
+[`minutes/server.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/server.py) · code · 17269 bytes
 
 ### store.py
 
 Recordings on disk: one folder each, with meta.json beside the media. Classes:
 `OffsetMismatch`, `Closed`, `Store`.
 
-[`minutes/store.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/store.py) · code · 6942 bytes
+[`minutes/store.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/store.py) · code · 7040 bytes
 
 ### transcripts.py
 
 Transcripts: which speech model to use, getting it once, and working through recordings one
-by one. Classes: `Problem`, `Transcripts`. Functions: `cores`, `sha256`.
+by one. Classes: `Problem`, `Transcripts`. Functions: `sha256`.
 
-[`minutes/transcripts.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/transcripts.py) · code · 16120 bytes
+[`minutes/transcripts.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/transcripts.py) · code · 15485 bytes
 
 ### work.py
 
 Heavy work runs in its own low-priority process, so neither a crash nor the load can reach
-the recorder. Classes: `Line`. Functions: `start`.
+the recorder. Classes: `Line`. Functions: `cores`, `start`.
 
-[`minutes/work.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/work.py) · code · 1758 bytes
+[`minutes/work.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/work.py) · code · 2410 bytes
 
-_Generated 2026-12-16 16:23 UTC from `main`._
+_Generated 2026-12-18 11:41 UTC from `main`._

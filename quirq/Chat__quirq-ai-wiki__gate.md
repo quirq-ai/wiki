@@ -12,4 +12,4 @@ The project README (“gate”). euler.
 
 [`Chat/quirq-ai-wiki/gate/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/gate/README.md) · code · 283 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

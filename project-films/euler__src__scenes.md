@@ -86,4 +86,4 @@ passed in `extra`, which sits inside the camera wrapper and so moves with it.
 
 [`euler/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/euler/src/scenes/_mount.mjs) · code · 2261 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

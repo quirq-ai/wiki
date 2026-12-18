@@ -20,4 +20,4 @@ Txt file `llm.txt`. quirq.
 
 [`public/llm.txt`](https://github.com/quirq-ai/quirq_ai/blob/main/public/llm.txt) · code · 2168 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

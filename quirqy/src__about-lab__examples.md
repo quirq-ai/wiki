@@ -22,4 +22,4 @@ tooling.
 
 [`src/about-lab/examples/xo.json`](https://github.com/quirq-ai/quirqy/blob/quirq/src/about-lab/examples/xo.json) · code · 19678 bytes
 
-_Generated 2026-12-16 16:24 UTC from `quirq`._
+_Generated 2026-12-18 11:42 UTC from `quirq`._

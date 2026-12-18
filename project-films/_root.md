@@ -8,12 +8,12 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### .gitignore
 
-`.gitignore` tells git or Docker which paths to omit. It currently lists 26 pattern(s)
+`.gitignore` tells git or Docker which paths to omit. It currently lists 27 pattern(s)
 including `node_modules/`, `renders/`, `previews/`, `.hyperframes/`, `.src/`, `.env`,
-`.env.*`, `out/`, and 18 more. Generated and secret files matching these patterns are not in
+`.env.*`, `out/`, and 19 more. Generated and secret files matching these patterns are not in
 the clone the wiki summarizes.
 
-[`.gitignore`](https://github.com/quirq-ai/project-films/blob/main/.gitignore) · other · 906 bytes
+[`.gitignore`](https://github.com/quirq-ai/project-films/blob/main/.gitignore) · other · 999 bytes
 
 ### README.md
 
@@ -38,14 +38,14 @@ Markdown page “Status”. Checked by the lead after each film: the contact she
 loudness measured (web copy -16 LUFS, true peak -1.5 dB), the hearing check clean, no dashes
 in the film's own files.
 
-[`STATUS.md`](https://github.com/quirq-ai/project-films/blob/main/STATUS.md) · code · 37258 bytes
+[`STATUS.md`](https://github.com/quirq-ai/project-films/blob/main/STATUS.md) · code · 39042 bytes
 
 ### projects.json
 
 JSON file `projects.json` that did not parse from the prefix that was read. Open the source
 file for the full document.
 
-[`projects.json`](https://github.com/quirq-ai/project-films/blob/main/projects.json) · code · 82338 bytes
+[`projects.json`](https://github.com/quirq-ai/project-films/blob/main/projects.json) · code · 83902 bytes
 
 ### writings.json
 
@@ -54,4 +54,4 @@ consumed by the surrounding app or tooling.
 
 [`writings.json`](https://github.com/quirq-ai/project-films/blob/main/writings.json) · code · 4601 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

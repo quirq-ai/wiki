@@ -24,4 +24,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/lib` | 6 | [src__lib.md](src__lib.md) |
 | `test` | 1 | [test.md](test.md) |
 
-_Generated 2026-12-16 16:23 UTC._
+_Generated 2026-12-18 11:41 UTC._

@@ -53,4 +53,4 @@ groups (<g class="G G-name">) that a scene grows, dims or hides on its own. Nota
 
 [`toml-files/assets/plates/src/write.mjs`](https://github.com/quirq-ai/project-films/blob/main/toml-files/assets/plates/src/write.mjs) · code · 946 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

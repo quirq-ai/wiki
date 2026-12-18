@@ -228,4 +228,4 @@ lab/data.json. Notable exports: `rows`, `pic`, `DATA`, `MORE`, `inWindow`, `pixC
 
 [`jepa/src/scenes/_toy.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/src/scenes/_toy.mjs) · code · 2113 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

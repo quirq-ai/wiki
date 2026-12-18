@@ -8,8 +8,8 @@ Records your calls, screens and voice notes, and writes down what was said. Runs
 - [Activity history](../_activity/repos/minutes.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-16T12:47:14Z`
-- Snapshot SHA: `3c8ecdd73042`
+- Last push: `2026-12-17T10:51:49Z`
+- Snapshot SHA: `06be6ec1b606`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -21,6 +21,6 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `docs` | 1 | [docs.md](docs.md) |
 | `minutes` | 12 | [minutes.md](minutes.md) |
 | `minutes/web` | 11 | [minutes__web.md](minutes__web.md) |
-| `tests` | 5 | [tests.md](tests.md) |
+| `tests` | 6 | [tests.md](tests.md) |
 
-_Generated 2026-12-16 16:23 UTC._
+_Generated 2026-12-18 11:41 UTC._

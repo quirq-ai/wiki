@@ -27,4 +27,4 @@ executable source.
 
 [`xo-space-architecture/assets/plates/square.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/assets/plates/square.svg) · code · 58056 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

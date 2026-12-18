@@ -97,4 +97,4 @@ Shebang `#!/usr/bin/env bash`. Fails fast (`set -e`).
 
 [`what-each-file-wants/lab/zip-others.sh`](https://github.com/quirq-ai/project-films/blob/main/what-each-file-wants/lab/zip-others.sh) · code · 1043 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._

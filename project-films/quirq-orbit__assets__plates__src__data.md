@@ -13,4 +13,4 @@ JSON document `dots.json` whose top-level keys are `source`, `icon`, `rings`, `c
 
 [`quirq-orbit/assets/plates/src/data/dots.json`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/assets/plates/src/data/dots.json) · code · 12995 bytes
 
-_Generated 2026-12-16 16:24 UTC from `main`._
+_Generated 2026-12-18 11:42 UTC from `main`._
