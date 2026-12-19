@@ -51,14 +51,14 @@
     },
     {
       "archived": false,
-      "bytes": 644574,
+      "bytes": 651343,
       "default_branch": "main",
       "error": null,
-      "files": 60,
+      "files": 64,
       "fork": false,
-      "github_kb": 322,
+      "github_kb": 326,
       "repo": "chat",
-      "sha": "ad3f71792b9b166f99aedc8b4094363b0e5e1afb",
+      "sha": "8ffcca9ee92024a84e436ec77d4ed89ec8af78d9",
       "truncated": false
     },
     {
@@ -512,7 +512,7 @@
       "error": null,
       "files": 55,
       "fork": false,
-      "github_kb": 512,
+      "github_kb": 464,
       "repo": "release",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
       "truncated": false
@@ -596,7 +596,7 @@
       "error": null,
       "files": 58,
       "fork": false,
-      "github_kb": 6305,
+      "github_kb": 6306,
       "repo": "test-pipelines",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539",
       "truncated": false
@@ -663,14 +663,14 @@
     },
     {
       "archived": false,
-      "bytes": 42027416,
+      "bytes": 42366801,
       "default_branch": "main",
       "error": null,
-      "files": 3838,
+      "files": 3844,
       "fork": false,
-      "github_kb": 20324,
+      "github_kb": 21408,
       "repo": "wiki",
-      "sha": "96e8328e50fd9137fcddc0d4aacee5103bf54945",
+      "sha": "46e8a522da0689e9186622036c0ea7c4c92ad8c3",
       "truncated": false
     },
     {
@@ -716,7 +716,7 @@
       "error": null,
       "files": 1827,
       "fork": false,
-      "github_kb": 87251,
+      "github_kb": 87266,
       "repo": "xo-landing",
       "sha": "bbaedc4d809596dd1da9b5731998b1445a30d869",
       "truncated": false
@@ -747,13 +747,13 @@
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-18T13:25:30Z",
+  "taken_at": "2026-12-19T12:47:39Z",
   "totals": {
-    "bytes": 3822556887,
+    "bytes": 3822903041,
     "complete": true,
-    "files": 25725,
+    "files": 25735,
     "github_complete": true,
-    "github_kb": 3714516,
+    "github_kb": 3715572,
     "left_out": 0,
     "repos": 62
   }
