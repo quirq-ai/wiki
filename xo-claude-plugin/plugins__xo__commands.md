@@ -40,4 +40,4 @@ repo, n8n, ...).
 
 [`plugins/xo/commands/new.md`](https://github.com/quirq-ai/xo-claude-plugin/blob/main/plugins/xo/commands/new.md) · code · 753 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -20,4 +20,4 @@ data consumed by the surrounding app or tooling.
 
 [`chromium-deps/assets/deps/head.json`](https://github.com/quirq-ai/project-films/blob/main/chromium-deps/assets/deps/head.json) · code · 16829 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

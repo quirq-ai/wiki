@@ -67,4 +67,4 @@ scale (stump 0.711 m tall, radius 0.018 m, wicket 0.2286 m wide, geo.gd:15 to :1
 
 [`cricket/assets/plates/src/wicket.mjs`](https://github.com/quirq-ai/project-films/blob/main/cricket/assets/plates/src/wicket.mjs) · code · 4073 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

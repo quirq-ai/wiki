@@ -105,4 +105,4 @@ executable source.
 
 [`public/xo-logo.svg`](https://github.com/quirq-ai/xo-landing/blob/main/public/xo-logo.svg) · code · 754 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

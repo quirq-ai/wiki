@@ -14,4 +14,4 @@ generated blobs.
 
 [`docs/recording.png`](https://github.com/quirq-ai/minutes/blob/main/docs/recording.png) · binary · 241283 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

@@ -19,4 +19,4 @@ Claude Code's usage: where it lives and how it counts. Functions: `discover`, `r
 
 [`services/cowork_agent/adapters/claude_code/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/usage/reader.py) · code · 10489 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

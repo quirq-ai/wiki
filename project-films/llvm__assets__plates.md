@@ -69,4 +69,4 @@ executable source.
 
 [`llvm/assets/plates/watch.svg`](https://github.com/quirq-ai/project-films/blob/main/llvm/assets/plates/watch.svg) · code · 8537 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

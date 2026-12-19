@@ -200,4 +200,4 @@ the styles of the drawings they use. Notable exports: `WIDE`, `box`, `p100`, `sm
 
 [`platonic-representations/src/scenes/_parts.mjs`](https://github.com/quirq-ai/project-films/blob/main/platonic-representations/src/scenes/_parts.mjs) · code · 6125 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

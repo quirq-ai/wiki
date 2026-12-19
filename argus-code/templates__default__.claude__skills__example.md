@@ -13,4 +13,4 @@ Markdown page “Example Skill”. Placeholder skill — replace with your own. 
 
 [`templates/default/.claude/skills/example/SKILL.md`](https://github.com/quirq-ai/argus-code/blob/main/templates/default/.claude/skills/example/SKILL.md) · code · 412 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

@@ -13,4 +13,4 @@ inspected.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/evals/questions/mmlu-pro-sample2000.jsonl`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/evals/questions/mmlu-pro-sample2000.jsonl) · huge · 1537669 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -100,4 +100,4 @@ the inner .cam wrapper, never the mount's clip. Notable exports: `mount`, `PL`, 
 
 [`research/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/research/src/scenes/_mount.mjs) · code · 1419 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

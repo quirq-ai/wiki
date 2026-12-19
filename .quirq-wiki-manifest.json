@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-18T11:43:20.346623+00:00",
+  "generated_at": "2026-12-19T11:09:01.997603+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -49,8 +49,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/chat",
-      "pushed_at": "2026-12-18T10:24:44Z",
-      "sha": "ad3f71792b9b166f99aedc8b4094363b0e5e1afb"
+      "pushed_at": "2026-12-18T15:04:55Z",
+      "sha": "8ffcca9ee92024a84e436ec77d4ed89ec8af78d9"
     },
     {
       "name": "claude-code",
@@ -391,7 +391,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-18T07:40:49Z",
+      "pushed_at": "2026-12-19T07:40:14Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -454,7 +454,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-18T05:37:43Z",
+      "pushed_at": "2026-12-19T05:27:14Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -535,7 +535,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-landing",
-      "pushed_at": "2026-12-14T07:28:33Z",
+      "pushed_at": "2026-12-18T15:25:26Z",
       "sha": "bbaedc4d809596dd1da9b5731998b1445a30d869"
     },
     {

@@ -142,4 +142,4 @@ tooling.
 
 [`pierre/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/pierre/assets/audio/vo/meta.json) · code · 51195 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

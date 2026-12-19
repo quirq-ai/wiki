@@ -150,4 +150,4 @@ generated blobs.
 
 [`quirqy/assets/captures/live-top-c18@2x.png`](https://github.com/quirq-ai/project-films/blob/main/quirqy/assets/captures/live-top-c18@2x.png) · binary · 1000014 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

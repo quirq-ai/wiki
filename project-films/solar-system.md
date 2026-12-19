@@ -88,4 +88,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`solar-system/package.json`](https://github.com/quirq-ai/project-films/blob/main/solar-system/package.json) · code · 781 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

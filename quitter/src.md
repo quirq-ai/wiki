@@ -12,4 +12,4 @@ Composition root: switch the adapter here when the real engine is ready.
 
 [`src/main.tsx`](https://github.com/quirq-ai/quitter/blob/main/src/main.tsx) · code · 458 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

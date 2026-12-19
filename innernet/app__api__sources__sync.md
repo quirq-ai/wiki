@@ -13,4 +13,4 @@ export const runtime = "nodejs"; export const dynamic = "force-dynamic" Notable 
 
 [`app/api/sources/sync/route.ts`](https://github.com/quirq-ai/innernet/blob/main/app/api/sources/sync/route.ts) · code · 1400 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

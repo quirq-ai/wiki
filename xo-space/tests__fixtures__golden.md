@@ -20,4 +20,4 @@ source file for the full document.
 
 [`tests/fixtures/golden/frozen-surfaces.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/golden/frozen-surfaces.json) · code · 190629 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

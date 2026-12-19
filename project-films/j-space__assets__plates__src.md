@@ -147,4 +147,4 @@ nobody knows, so the drawing must not answer. node assets/plates/src/window.mjs.
 
 [`j-space/assets/plates/src/window.mjs`](https://github.com/quirq-ai/project-films/blob/main/j-space/assets/plates/src/window.mjs) · code · 4418 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

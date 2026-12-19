@@ -34,4 +34,4 @@ The redactor — the only module that turns a raw Claude Code jsonl line into no
 
 [`services/cowork_agent/visualizer/ingest/pii_filter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/ingest/pii_filter.py) · code · 9889 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -13,4 +13,4 @@ the stored record, never from the client. Notable exports: `POST`.
 
 [`app/api/open/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/api/open/route.ts) · code · 1502 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

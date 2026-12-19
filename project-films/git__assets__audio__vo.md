@@ -158,4 +158,4 @@ tooling.
 
 [`git/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/git/assets/audio/vo/meta.json) · code · 50217 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

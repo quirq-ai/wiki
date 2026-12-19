@@ -57,4 +57,4 @@ stops (rollers README:130 to 131, auto-merge off). The scene puts xo-space's rea
 
 [`infra/assets/plates/src/tools.mjs`](https://github.com/quirq-ai/project-films/blob/main/infra/assets/plates/src/tools.mjs) · code · 4544 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

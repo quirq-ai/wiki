@@ -118,4 +118,4 @@ tooling.
 
 [`fabric-chat/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat/assets/audio/vo/meta.json) · code · 24442 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -62,4 +62,4 @@ task runs as a chat with its own sandbox and Claude checks back later (README.md
 
 [`xo-plugins/assets/plates/src/reach.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-plugins/assets/plates/src/reach.mjs) · code · 6023 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -14,7 +14,7 @@ QuirqIcon, QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from "./Icons"; type 
 MessageRow["status"] | "streaming"; /** asking: waiting for the person to allow it (approval
 Notable exports: `ChatApp`. Marked `'use client'` so it runs in the browser.
 
-[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 36336 bytes
+[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 36447 bytes
 
 ### Connectors.tsx
 
@@ -41,7 +41,7 @@ always at request time: settings come from the running server's environment if
 (!configured()) return ; const { userId } = await auth(); if (!userId) return Notable
 exports: `Main`. Wired into a Next.js app (App Router or Next APIs).
 
-[`src/components/Main.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Main.tsx) · code · 2629 bytes
+[`src/components/Main.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Main.tsx) · code · 2694 bytes
 
 ### Markdown.tsx
 
@@ -59,4 +59,4 @@ runs in the browser.
 
 [`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 6280 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

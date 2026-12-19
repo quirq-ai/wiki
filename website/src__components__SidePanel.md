@@ -15,4 +15,4 @@ from '@posthog/icons' import Tooltip from 'components/RadixUI/Tooltip' import OS
 
 [`src/components/SidePanel/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/SidePanel/index.tsx) · code · 3464 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

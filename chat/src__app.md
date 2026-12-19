@@ -13,7 +13,7 @@ Leading class selectors include `icon-btn`, `app`, `app--folded`, `scrim`, `side
 top`, `brand`, `brand-name`, and 146 more. Defines or consumes CSS custom properties (design
 tokens).
 
-[`src/app/globals.css`](https://github.com/quirq-ai/chat/blob/main/src/app/globals.css) · code · 32959 bytes
+[`src/app/globals.css`](https://github.com/quirq-ai/chat/blob/main/src/app/globals.css) · code · 33066 bytes
 
 ### layout.tsx
 
@@ -29,4 +29,4 @@ export default function Home() { return ; } Notable exports: `Home`.
 
 [`src/app/page.tsx`](https://github.com/quirq-ai/chat/blob/main/src/app/page.tsx) · code · 107 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

@@ -111,4 +111,4 @@ Plate "works": one workshop at work. Its window shows the gears, which turn whil
 
 [`turborepo-vs-nx/assets/plates/src/works.mjs`](https://github.com/quirq-ai/project-films/blob/main/turborepo-vs-nx/assets/plates/src/works.mjs) · code · 5637 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

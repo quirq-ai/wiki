@@ -387,4 +387,4 @@ Extensionless file `t-up`. 1796939141.41.
 
 [`lan/localrun/t-up`](https://github.com/quirq-ai/project-films/blob/main/lan/localrun/t-up) · other · 14 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

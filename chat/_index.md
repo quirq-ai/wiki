@@ -8,8 +8,8 @@ A small chat app for quirq inference, in xo-coworker's look with quirq's logo: s
 - [Activity history](../_activity/repos/chat.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-18T10:24:44Z`
-- Snapshot SHA: `ad3f71792b9b`
+- Last push: `2026-12-18T15:04:55Z`
+- Snapshot SHA: `8ffcca9ee920`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -23,6 +23,10 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src` | 1 | [src.md](src.md) |
 | `src/app` | 3 | [src__app.md](src__app.md) |
 | `src/app/api` | 0 | [src__app__api.md](src__app__api.md) |
+| `src/app/api/admin` | 0 | [src__app__api__admin.md](src__app__api__admin.md) |
+| `src/app/api/admin/conversations` | 1 | [src__app__api__admin__conversations.md](src__app__api__admin__conversations.md) |
+| `src/app/api/admin/conversations/[id]` | 1 | [src__app__api__admin__conversations__[id].md](src__app__api__admin__conversations__[id].md) |
+| `src/app/api/admin/users` | 1 | [src__app__api__admin__users.md](src__app__api__admin__users.md) |
 | `src/app/api/chat` | 1 | [src__app__api__chat.md](src__app__api__chat.md) |
 | `src/app/api/chat/approve` | 1 | [src__app__api__chat__approve.md](src__app__api__chat__approve.md) |
 | `src/app/api/connectors` | 1 | [src__app__api__connectors.md](src__app__api__connectors.md) |
@@ -37,8 +41,8 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/app/c/[id]` | 1 | [src__app__c__[id].md](src__app__c__[id].md) |
 | `src/app/healthz` | 1 | [src__app__healthz.md](src__app__healthz.md) |
 | `src/components` | 6 | [src__components.md](src__components.md) |
-| `src/lib` | 6 | [src__lib.md](src__lib.md) |
+| `src/lib` | 7 | [src__lib.md](src__lib.md) |
 | `src/lib/connectors` | 4 | [src__lib__connectors.md](src__lib__connectors.md) |
 | `src/lib/tools` | 4 | [src__lib__tools.md](src__lib__tools.md) |
 
-_Generated 2026-12-18 11:41 UTC._
+_Generated 2026-12-19 11:07 UTC._

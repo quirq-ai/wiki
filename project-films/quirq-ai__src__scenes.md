@@ -116,4 +116,4 @@ for callouts. clip(): the scroll recording in a mount.
 
 [`quirq-ai/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/quirq-ai/src/scenes/_kit.mjs) · code · 5606 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

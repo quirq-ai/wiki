@@ -6,6 +6,16 @@ Source: [src/lib](https://github.com/quirq-ai/chat/tree/main/src/lib) in [chat](
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### admin.ts
+
+/** * The token the admin dashboard sends to /api/admin/*. CHAT_ADMIN_TOKEN if set, else
+derived from the Clerk * secret key (HKDF-SHA256), so the dashboard, which holds the same
+key, needs no second secret. The gateway * derives its own with "gateway" in place of "chat"
+(inference repo, gateway/app.py admin_token_for). */ export function adminToken(): strin
+Notable exports: `adminToken`, `adminRefusal`.
+
+[`src/lib/admin.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/admin.ts) · code · 1298 bytes
+
 ### approvals.ts
 
 A connector's tool that may change something waits for the person to say yes in the chat.
@@ -22,9 +32,9 @@ Conversations and messages, in one SQLite file under DATA_DIR (a persistent disk
 Launchpad). Every query is scoped by the signed-in user's id, so one user can never read
 another's chats. Notable exports: `database`, `listConversations`, `getConversation`,
 `createConversation`, `renameConversation`, `deleteConversation`, `addMessage`,
-`dropTrailingAnswers`, and 9 more.
+`dropTrailingAnswers`, and 15 more.
 
-[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 7865 bytes
+[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 11384 bytes
 
 ### inference.ts
 
@@ -60,4 +70,4 @@ derived from CLERK_SECRET_KEY, so a deployment needs no new setting.
 
 [`src/lib/secrets.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/secrets.ts) · code · 2309 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

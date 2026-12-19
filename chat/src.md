@@ -13,4 +13,4 @@ Notable exports: `config`.
 
 [`src/proxy.ts`](https://github.com/quirq-ai/chat/blob/main/src/proxy.ts) · code · 370 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

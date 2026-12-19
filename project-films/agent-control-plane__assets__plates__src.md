@@ -85,4 +85,4 @@ Shared toolkit for the engraved plates. Plain Node, no dependencies, determinist
 
 [`agent-control-plane/assets/plates/src/lib.mjs`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/assets/plates/src/lib.mjs) · code · 9082 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

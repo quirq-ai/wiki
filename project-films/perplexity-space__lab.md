@@ -69,4 +69,4 @@ it. Classes: `Line`, `Computer`. Functions: `connect`, `new_disk`, `ms`, `size`.
 
 [`perplexity-space/lab/vm.py`](https://github.com/quirq-ai/project-films/blob/main/perplexity-space/lab/vm.py) · code · 4870 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

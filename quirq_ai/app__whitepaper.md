@@ -25,4 +25,4 @@ Router or Next APIs).
 
 [`app/whitepaper/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/whitepaper/page.tsx) · code · 9608 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

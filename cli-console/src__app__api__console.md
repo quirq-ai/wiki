@@ -16,4 +16,4 @@ action: z.literal("import") Notable exports: `GET`, `POST`, `runtime`, `dynamic`
 
 [`src/app/api/console/route.ts`](https://github.com/quirq-ai/cli-console/blob/main/src/app/api/console/route.ts) · code · 2534 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

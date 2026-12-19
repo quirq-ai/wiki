@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`what-compression-keeps/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/what-compression-keeps/src/script.mjs) · code · 4293 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

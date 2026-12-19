@@ -58,4 +58,4 @@ and the other four faint; the first stroke's 26 points (element 0, x and y in Pa
 
 [`paper/assets/plates/src/stroke.mjs`](https://github.com/quirq-ai/project-films/blob/main/paper/assets/plates/src/stroke.mjs) · code · 4798 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

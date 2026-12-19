@@ -67,4 +67,4 @@ team) behind a Caddy TLS front.
 
 [`docker-compose.yml`](https://github.com/quirq-ai/hub/blob/main/docker-compose.yml) · code · 1990 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

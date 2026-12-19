@@ -45,4 +45,4 @@ Go file `store.go`. package main.
 
 [`server/store.go`](https://github.com/quirq-ai/lan/blob/main/server/store.go) · code · 2353 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

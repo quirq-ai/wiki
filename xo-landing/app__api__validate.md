@@ -13,4 +13,4 @@ data source. Notable exports: `GET`. Wired into a Next.js app (App Router or Nex
 
 [`app/api/validate/route.ts`](https://github.com/quirq-ai/xo-landing/blob/main/app/api/validate/route.ts) · code · 5770 bytes
 
-_Generated 2026-12-18 11:43 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

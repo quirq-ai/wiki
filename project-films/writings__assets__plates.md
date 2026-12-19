@@ -41,4 +41,4 @@ executable source.
 
 [`writings/assets/plates/status.svg`](https://github.com/quirq-ai/project-films/blob/main/writings/assets/plates/status.svg) · code · 6250 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -245,4 +245,4 @@ keyboard shortcuts. Notable exports: `fmtMass`, `fmtExp`, `fmtKm`, `fmtAU`, `fmt
 
 [`src/ui/ui.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/ui/ui.js) · code · 42933 bytes
 
-_Generated 2026-12-18 11:42 UTC from `quirq`._
+_Generated 2026-12-19 11:08 UTC from `quirq`._

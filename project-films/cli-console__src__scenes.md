@@ -123,4 +123,4 @@ lines are left out. Notable exports: `term`, `CMD`, `OUT`, `T`, `rowTop`, `H`, `
 
 [`cli-console/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/cli-console/src/scenes/_term.mjs) · code · 3290 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

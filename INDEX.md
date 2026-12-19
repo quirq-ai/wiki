@@ -76,4 +76,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-18 11:43 UTC._
+_Generated 2026-12-19 11:09 UTC._

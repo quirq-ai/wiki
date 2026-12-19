@@ -49,4 +49,4 @@ Time zone helpers with no dependencies, built on Intl. Notable exports: `isValid
 
 [`src/tz.js`](https://github.com/quirq-ai/book/blob/main/src/tz.js) · code · 1582 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

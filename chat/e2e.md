@@ -41,4 +41,4 @@ file=.env.local e2e/perf.mjs <app url> [rounds of searches].
 
 [`e2e/perf.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/perf.mjs) · code · 5957 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

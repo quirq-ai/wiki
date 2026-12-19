@@ -13,4 +13,4 @@ export const metadata: Metadata = { title: "Library" } Notable exports: `Library
 
 [`app/library/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/library/page.tsx) · code · 1485 bytes
 
-_Generated 2026-12-18 11:41 UTC from `main`._
+_Generated 2026-12-19 11:07 UTC from `main`._

@@ -122,4 +122,4 @@ the local transcriber hears it back, and the heard words give the word timings.
 
 [`monitoring/scripts/voice.mjs`](https://github.com/quirq-ai/project-films/blob/main/monitoring/scripts/voice.mjs) · code · 3078 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

@@ -54,4 +54,4 @@ consumed by the surrounding app or tooling.
 
 [`writings.json`](https://github.com/quirq-ai/project-films/blob/main/writings.json) · code · 4601 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._

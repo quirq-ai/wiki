@@ -114,4 +114,4 @@ here too. Notable exports: `termBody`, `geometry`, `termCss`, `bar`, `plateAt`, 
 
 [`library/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/library/src/scenes/_term.mjs) · code · 4283 bytes
 
-_Generated 2026-12-18 11:42 UTC from `main`._
+_Generated 2026-12-19 11:08 UTC from `main`._
