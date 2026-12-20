@@ -16,4 +16,4 @@ turn_id TEXT, kind TEXT NOT NULL CHECK (kind IN ('file', 'image', 'link', 'branc
 
 [`tests/fixtures/quirq-state/engine/xo.db.sql`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/engine/xo.db.sql) · code · 47371 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

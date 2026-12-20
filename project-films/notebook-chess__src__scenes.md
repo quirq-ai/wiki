@@ -103,4 +103,4 @@ w; the height follows). X and Y map image pixels to screen pixels for callouts.
 
 [`notebook-chess/src/scenes/_nc.mjs`](https://github.com/quirq-ai/project-films/blob/main/notebook-chess/src/scenes/_nc.mjs) · code · 3181 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

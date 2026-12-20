@@ -70,4 +70,4 @@ blobs.
 
 [`docs/brand/xo/by-project/xo-docs/public/images/troubleshooting/select-provider.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-docs/public/images/troubleshooting/select-provider.png) · binary · 71830 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

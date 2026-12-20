@@ -78,4 +78,4 @@ blobs.
 
 [`tube/assets/captures/watch-tall@2x.png`](https://github.com/quirq-ai/project-films/blob/main/tube/assets/captures/watch-tall@2x.png) · binary · 2171239 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

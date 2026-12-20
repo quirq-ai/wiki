@@ -21,4 +21,4 @@ again. Functions: `models_from`, `models`.
 
 [`services/cowork_agent/adapters/grok_build/runtime/model_probe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/runtime/model_probe.py) · code · 3312 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

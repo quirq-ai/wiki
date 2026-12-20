@@ -13,4 +13,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`registry/astryx/templates/messaging-shell/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/messaging-shell/page.tsx) · code · 19684 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

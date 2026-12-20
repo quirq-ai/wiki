@@ -221,4 +221,4 @@ Notable exports: `termCard`, `termCss`.
 
 [`pubsub/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/pubsub/src/scenes/_term.mjs) · code · 2471 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -38,4 +38,4 @@ blobs.
 
 [`openworld/assets/captures/tex-sand.jpg`](https://github.com/quirq-ai/project-films/blob/main/openworld/assets/captures/tex-sand.jpg) · binary · 15191 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

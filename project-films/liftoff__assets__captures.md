@@ -182,4 +182,4 @@ generated blobs.
 
 [`liftoff/assets/captures/local-paste@2x.png`](https://github.com/quirq-ai/project-films/blob/main/liftoff/assets/captures/local-paste@2x.png) · binary · 245098 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

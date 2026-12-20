@@ -55,4 +55,4 @@ executable source.
 
 [`harnesses/assets/plates/totals.svg`](https://github.com/quirq-ai/project-films/blob/main/harnesses/assets/plates/totals.svg) · code · 20052 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -16,4 +16,4 @@ hairlines, and notes in the margin. Rendered here, on the server, with the small
 
 [`app/sources/page.tsx`](https://github.com/quirq-ai/innernet/blob/main/app/sources/page.tsx) · code · 15198 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

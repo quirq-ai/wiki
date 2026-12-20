@@ -1334,4 +1334,4 @@ generated blobs.
 
 [`docs/brand/xo/by-type/images/raster/png/xo-swarm__x.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/images/raster/png/xo-swarm__x.png) · binary · 103016 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

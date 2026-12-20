@@ -9,12 +9,12 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### ChatApp.tsx
 
 import { AlertIcon, ArrowDownIcon, ChevronDownIcon, CloseIcon, DeleteIcon, EditIcon,
-LightbulbIcon, MenuIcon, MoreIcon, NewChatIcon, PlugIcon, RetryIcon, SendIcon, SidebarIcon,
-QuirqIcon, QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from "./Icons"; type UiStatus =
-MessageRow["status"] | "streaming"; /** asking: waiting for the person to allow it (approval
-Notable exports: `ChatApp`. Marked `'use client'` so it runs in the browser.
+InstallIcon, LightbulbIcon, MicIcon, MenuIcon, MoreIcon, NewChatIcon, PlugIcon, RetryIcon,
+SendIcon, SidebarIcon, QuirqIcon, QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from
+"./Icons"; type UiStatus = MessageRow["status"] | "streaming"; /** asking: waiting for the
+person Notable exports: `ChatApp`. Marked `'use client'` so it runs in the browser.
 
-[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 36447 bytes
+[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 39058 bytes
 
 ### Connectors.tsx
 
@@ -29,9 +29,9 @@ the browser.
 
 Icons from xo-coworker's icon pack (core/ui/icons/source/xo), drawn in the current text
 colour. Notable exports: `MoreIcon`, `StopIcon`, `QuirqMark`, `QuirqIcon`, `QuirqWordmark`,
-`SidebarIcon`, `NewChatIcon`, `EditIcon`, and 14 more.
+`SidebarIcon`, `NewChatIcon`, `EditIcon`, and 17 more.
 
-[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 7361 bytes
+[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 8085 bytes
 
 ### Main.tsx
 
@@ -51,6 +51,12 @@ the browser.
 
 [`src/components/Markdown.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Markdown.tsx) · code · 2412 bytes
 
+### Pwa.tsx
+
+/** Registers /sw.js (public/sw.js), in production builds only, so the app can be installed.
+
+[`src/components/Pwa.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Pwa.tsx) · code · 4384 bytes
+
 ### Usage.tsx
 
 What the user has used and has left at the inference gateway: a meter in the sidebar,
@@ -59,4 +65,14 @@ runs in the browser.
 
 [`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 6280 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+### Voice.tsx
+
+Voice mode: talk with the model out loud. The microphone streams to the gateway's realtime
+API (straight from the browser, with a one-minute single-use secret from
+/api/voice/session). The server decides when you have finished talking, answers with Qwen4
+and speaks the answer back sentence by sentence. Talk over it to interrupt. Each exchange is
+saved in the chat as text. Notable exports: `VoiceMode`, `SavedTurn`.
+
+[`src/components/Voice.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Voice.tsx) · code · 11770 bytes
+
+_Generated 2026-12-20 11:16 UTC from `main`._

@@ -23,4 +23,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `minutes/web` | 11 | [minutes__web.md](minutes__web.md) |
 | `tests` | 6 | [tests.md](tests.md) |
 
-_Generated 2026-12-19 11:07 UTC._
+_Generated 2026-12-20 11:16 UTC._

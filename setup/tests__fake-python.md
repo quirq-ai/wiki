@@ -16,4 +16,4 @@ install .
 
 [`tests/fake-python/python3`](https://github.com/quirq-ai/setup/blob/main/tests/fake-python/python3) · other · 4391 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

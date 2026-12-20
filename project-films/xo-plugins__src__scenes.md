@@ -115,4 +115,4 @@ Typeset code cards. Their text is copied character for character from the repo's
 
 [`xo-plugins/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-plugins/src/scenes/_term.mjs) · code · 2576 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

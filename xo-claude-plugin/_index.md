@@ -27,4 +27,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `plugins/xo/skills/launchpad/scripts` | 1 | [plugins__xo__skills__launchpad__scripts.md](plugins__xo__skills__launchpad__scripts.md) |
 | `tests` | 1 | [tests.md](tests.md) |
 
-_Generated 2026-12-19 11:08 UTC._
+_Generated 2026-12-20 11:20 UTC._

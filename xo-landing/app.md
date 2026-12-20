@@ -37,4 +37,4 @@ export default function Home() { return ( Notable exports: `Home`.
 
 [`app/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/page.tsx) · code · 1187 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

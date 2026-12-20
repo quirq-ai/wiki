@@ -86,4 +86,4 @@ blobs.
 
 [`assets/writing/treadmill.jpg`](https://github.com/quirq-ai/quirq-orbit/blob/main/assets/writing/treadmill.jpg) · binary · 45651 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

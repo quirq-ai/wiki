@@ -458,4 +458,4 @@ For a step-by-step setup on your own Mac or Linux machine, see docs/quickstart.m
 
 [`assets/readmes/xo.html`](https://github.com/quirq-ai/quirq-orbit/blob/main/assets/readmes/xo.html) · code · 24595 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

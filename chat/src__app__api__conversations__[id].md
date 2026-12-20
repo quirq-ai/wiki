@@ -14,4 +14,4 @@ conversation." }, { status: 404 }) Notable exports: `GET`, `PATCH`, `DELETE`.
 
 [`src/app/api/conversations/[id]/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/conversations/[id]/route.ts) · code · 1310 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

@@ -100,4 +100,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`xo-space-architecture/package.json`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/package.json) · code · 781 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -22,4 +22,4 @@ shadcn's Input (new-york v4), in the docs' fumadocs colors. Notable exports: `In
 
 [`src/components/ui/input.tsx`](https://github.com/quirq-ai/docs/blob/main/src/components/ui/input.tsx) · code · 788 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

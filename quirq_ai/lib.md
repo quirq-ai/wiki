@@ -98,4 +98,4 @@ The whitepaper, as readable content. Notable exports: `WHITEPAPER`, `PaperSectio
 
 [`lib/whitepaper.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/lib/whitepaper.ts) · code · 45642 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

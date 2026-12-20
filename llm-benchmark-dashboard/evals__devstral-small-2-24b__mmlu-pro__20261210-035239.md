@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/devstral-small-2-24b__mmlu-pro__20261210-035239/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/devstral-small-2-24b__mmlu-pro__20261210-035239/subjects.csv) · code · 584 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

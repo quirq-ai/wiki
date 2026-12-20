@@ -70,4 +70,4 @@ empty place; the scene draws each side on its word: mic, left, tab, right, file,
 
 [`minutes/assets/plates/src/tracks.mjs`](https://github.com/quirq-ai/project-films/blob/main/minutes/assets/plates/src/tracks.mjs) · code · 4182 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

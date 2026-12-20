@@ -41,4 +41,4 @@ executable source.
 
 [`app/home/public/euler-icons/settings.svg`](https://github.com/quirq-ai/euler/blob/main/app/home/public/euler-icons/settings.svg) · code · 804 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

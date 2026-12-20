@@ -19,7 +19,6 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 | **docs** | public | [`docs/`](docs/_index.md) | [docs](https://github.com/quirq-ai/docs) |
 | **environment** | public | [`environment/`](environment/_index.md) | [environment](https://github.com/quirq-ai/environment) |
 | **euler** | public | [`euler/`](euler/_index.md) | [euler](https://github.com/quirq-ai/euler) |
-| **executor** | public | [`executor/`](executor/_index.md) | [executor](https://github.com/quirq-ai/executor) |
 | **experiments** | public | [`experiments/`](experiments/_index.md) | [experiments](https://github.com/quirq-ai/experiments) |
 | **fabric-chat**<br>A Slack-style team chat where every message is a transaction on a Hyperledger Fabric 2.5 ledger | public | [`fabric-chat/`](fabric-chat/_index.md) | [fabric-chat](https://github.com/quirq-ai/fabric-chat) |
 | **fabric-chat-node**<br>The template a company copies to run its own Fabric Chat server: company.json, the chat command and compose.yaml | public | [`fabric-chat-node/`](fabric-chat-node/_index.md) | [fabric-chat-node](https://github.com/quirq-ai/fabric-chat-node) |
@@ -76,4 +75,4 @@ Public `quirq-ai` repositories documented in this wiki. The `wiki` repo itself i
 - `_root.md` — files at the source repository root
 - `src.md` / `src__utils.md` — one page per nested source directory
 
-_Generated 2026-12-19 11:09 UTC._
+_Generated 2026-12-20 11:20 UTC._

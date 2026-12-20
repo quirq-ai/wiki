@@ -118,4 +118,4 @@ generated blobs.
 
 [`bench/assets/captures/quality@2x.png`](https://github.com/quirq-ai/project-films/blob/main/bench/assets/captures/quality@2x.png) · binary · 910738 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

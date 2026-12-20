@@ -41,4 +41,23 @@ file=.env.local e2e/perf.mjs <app url> [rounds of searches].
 
 [`e2e/perf.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/perf.mjs) · code · 5957 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+### pwa.mjs
+
+Checks that quirq chat installs as an app (PWA) and that its service worker keeps nothing
+private. Uses a production build (the service worker registers only there). Makes a
+throwaway user, revokes its keys and deletes it at the end. Run: node --env-file=.env.local
+e2e/pwa.mjs <app url> <screenshot dir>.
+
+[`e2e/pwa.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/pwa.mjs) · code · 11352 bytes
+
+### voice.mjs
+
+End-to-end check of voice mode with a real microphone stream: Chromium plays a WAV file as
+its microphone (two spoken questions with pauses), against the real Clerk instance and the
+real gateway (speech to text, Qwen4, text to speech). Checks that both questions are heard
+and answered out loud, that the exchanges are saved in a new chat (and still there after a
+reload), and that ending voice mode releases the microphone.
+
+[`e2e/voice.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/voice.mjs) · code · 7252 bytes
+
+_Generated 2026-12-20 11:16 UTC from `main`._

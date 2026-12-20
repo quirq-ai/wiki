@@ -37,4 +37,4 @@ RETURNS text LANGUAGE sql STABLE AS $$ SELECT body FROM lab.q WHERE name = n $$.
 
 [`coder/lab/setup.sql`](https://github.com/quirq-ai/project-films/blob/main/coder/lab/setup.sql) · code · 4017 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

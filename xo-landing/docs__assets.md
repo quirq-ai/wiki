@@ -22,4 +22,4 @@ generated blobs.
 
 [`docs/assets/hero-video-poster.jpg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/assets/hero-video-poster.jpg) · binary · 115764 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

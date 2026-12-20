@@ -8,20 +8,22 @@ A small chat app for quirq inference, in xo-coworker's look with quirq's logo: s
 - [Activity history](../_activity/repos/chat.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-18T15:04:55Z`
-- Snapshot SHA: `8ffcca9ee920`
+- Last push: `2026-12-19T23:48:50Z`
+- Snapshot SHA: `38663a04b32b`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
 | Source folder | Files | Wiki page |
 | --- | ---: | --- |
 | (repository root) | 11 | [_root.md](_root.md) |
-| `e2e` | 4 | [e2e.md](e2e.md) |
-| `public` | 1 | [public.md](public.md) |
+| `e2e` | 6 | [e2e.md](e2e.md) |
+| `public` | 5 | [public.md](public.md) |
 | `public/fonts` | 7 | [public__fonts.md](public__fonts.md) |
+| `public/icons` | 3 | [public__icons.md](public__icons.md) |
+| `scripts` | 1 | [scripts.md](scripts.md) |
 | `searxng` | 1 | [searxng.md](searxng.md) |
 | `src` | 1 | [src.md](src.md) |
-| `src/app` | 3 | [src__app.md](src__app.md) |
+| `src/app` | 4 | [src__app.md](src__app.md) |
 | `src/app/api` | 0 | [src__app__api.md](src__app__api.md) |
 | `src/app/api/admin` | 0 | [src__app__api__admin.md](src__app__api__admin.md) |
 | `src/app/api/admin/conversations` | 1 | [src__app__api__admin__conversations.md](src__app__api__admin__conversations.md) |
@@ -37,12 +39,15 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/app/api/conversations/[id]` | 1 | [src__app__api__conversations__[id].md](src__app__api__conversations__[id].md) |
 | `src/app/api/models` | 1 | [src__app__api__models.md](src__app__api__models.md) |
 | `src/app/api/usage` | 1 | [src__app__api__usage.md](src__app__api__usage.md) |
+| `src/app/api/voice` | 0 | [src__app__api__voice.md](src__app__api__voice.md) |
+| `src/app/api/voice/session` | 1 | [src__app__api__voice__session.md](src__app__api__voice__session.md) |
+| `src/app/api/voice/turn` | 1 | [src__app__api__voice__turn.md](src__app__api__voice__turn.md) |
 | `src/app/c` | 0 | [src__app__c.md](src__app__c.md) |
 | `src/app/c/[id]` | 1 | [src__app__c__[id].md](src__app__c__[id].md) |
 | `src/app/healthz` | 1 | [src__app__healthz.md](src__app__healthz.md) |
-| `src/components` | 6 | [src__components.md](src__components.md) |
-| `src/lib` | 7 | [src__lib.md](src__lib.md) |
+| `src/components` | 8 | [src__components.md](src__components.md) |
+| `src/lib` | 8 | [src__lib.md](src__lib.md) |
 | `src/lib/connectors` | 4 | [src__lib__connectors.md](src__lib__connectors.md) |
 | `src/lib/tools` | 4 | [src__lib__tools.md](src__lib__tools.md) |
 
-_Generated 2026-12-19 11:07 UTC._
+_Generated 2026-12-20 11:16 UTC._

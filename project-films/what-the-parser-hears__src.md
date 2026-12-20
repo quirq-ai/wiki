@@ -74,4 +74,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`what-the-parser-hears/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/what-the-parser-hears/src/script.mjs) · code · 3881 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -70,4 +70,14 @@ derived from CLERK_SECRET_KEY, so a deployment needs no new setting.
 
 [`src/lib/secrets.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/secrets.ts) · code · 2309 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+### voice.ts
+
+Voice mode: the browser talks to the gateway's realtime API (/v1/realtime) directly, so
+speech takes the shortest path to the GPU. This server only mints a single-use client secret
+for it, with the user's own key, and saves each finished exchange in the conversation.
+Notable exports: `voiceInstructions`, `mintVoiceSession`, `VOICE_MODEL`, `VoiceSession`.
+Marked `'use client'` so it runs in the browser.
+
+[`src/lib/voice.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/voice.ts) · code · 2495 bytes
+
+_Generated 2026-12-20 11:16 UTC from `main`._

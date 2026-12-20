@@ -38,4 +38,4 @@ blobs.
 
 [`docs/brand/xo/by-project/xo-main/public/gifs/vibe.gif`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-main/public/gifs/vibe.gif) · binary · 2471878 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

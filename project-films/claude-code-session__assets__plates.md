@@ -48,4 +48,4 @@ executable source.
 
 [`claude-code-session/assets/plates/split.svg`](https://github.com/quirq-ai/project-films/blob/main/claude-code-session/assets/plates/split.svg) · code · 12726 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -209,4 +209,4 @@ board. Notable exports: `AT`, `FILE`, `EDGE`, `LAST`, `shoreCss`, `words`, `tins
 
 [`what-compression-keeps/src/scenes/_shore.mjs`](https://github.com/quirq-ai/project-films/blob/main/what-compression-keeps/src/scenes/_shore.mjs) · code · 2371 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

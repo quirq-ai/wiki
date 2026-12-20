@@ -62,4 +62,4 @@ executable source.
 
 [`blink/assets/plates/shop-style.svg`](https://github.com/quirq-ai/project-films/blob/main/blink/assets/plates/shop-style.svg) · code · 6521 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

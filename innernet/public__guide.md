@@ -28,4 +28,4 @@ Vtt file `innernet-explainer.vtt`. WEBVTT.
 
 [`public/guide/innernet-explainer.vtt`](https://github.com/quirq-ai/innernet/blob/main/public/guide/innernet-explainer.vtt) · code · 4085 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

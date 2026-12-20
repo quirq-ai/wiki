@@ -55,7 +55,7 @@ The project README (“quirq chat”). A small chat app for quirq inference, in 
 look with quirq's logo: sign in with your xo account, chat with the models the gateway
 serves, find your conversations on the left, and see how much of your plan you have used.
 
-[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 12489 bytes
+[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 14350 bytes
 
 ### docker-start.sh
 
@@ -68,10 +68,13 @@ another SearXNG instead. Shebang `#!/bin/sh`. Fails fast (`set -e`).
 
 ### next.config.ts
 
-const nextConfig: NextConfig = { output: "standalone", poweredByHeader: false, } Provides a
-default export as the module's public entry.
+const nextConfig: NextConfig = { output: "standalone", poweredByHeader: false, The service
+worker is checked for updates on every visit, so a new release reaches installed apps at
+once. async headers() { return [ { source: "/sw.js", headers: [ { key: "Cache-Control",
+value: "no-cache, no-store, must-revalidate" }, { key: "Content-Type", value: "application/j
+Provides a default export as the module's public entry.
 
-[`next.config.ts`](https://github.com/quirq-ai/chat/blob/main/next.config.ts) · code · 155 bytes
+[`next.config.ts`](https://github.com/quirq-ai/chat/blob/main/next.config.ts) · code · 550 bytes
 
 ### package-lock.json
 
@@ -97,4 +100,4 @@ Downstream `tsc` and bundlers read it to typecheck and emit.
 
 [`tsconfig.json`](https://github.com/quirq-ai/chat/blob/main/tsconfig.json) · code · 670 bytes
 
-_Generated 2026-12-19 11:07 UTC from `main`._
+_Generated 2026-12-20 11:16 UTC from `main`._

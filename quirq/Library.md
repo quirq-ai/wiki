@@ -20,4 +20,4 @@ Url file `example.url`. https://example.com/.
 
 [`Library/example.url`](https://github.com/quirq-ai/quirq/blob/main/Library/example.url) · code · 21 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

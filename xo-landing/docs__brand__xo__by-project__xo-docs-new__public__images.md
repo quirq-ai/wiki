@@ -667,4 +667,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-docs-new/public/images/ts-trust-authors.jpeg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-docs-new/public/images/ts-trust-authors.jpeg) · binary · 311089 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

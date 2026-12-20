@@ -14,4 +14,4 @@ United States and/or other countries.
 
 [`packages/theme/licenses/source-serif-4-OFL.txt`](https://github.com/quirq-ai/research/blob/main/packages/theme/licenses/source-serif-4-OFL.txt) · code · 4491 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

@@ -34,4 +34,4 @@ executable source.
 
 [`flow-lab/assets/plates/step.svg`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/plates/step.svg) · code · 9367 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

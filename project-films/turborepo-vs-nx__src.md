@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`turborepo-vs-nx/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/turborepo-vs-nx/src/script.mjs) · code · 4203 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._

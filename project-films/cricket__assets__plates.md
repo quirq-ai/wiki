@@ -34,4 +34,4 @@ executable source.
 
 [`cricket/assets/plates/wicket.svg`](https://github.com/quirq-ai/project-films/blob/main/cricket/assets/plates/wicket.svg) · code · 4882 bytes
 
-_Generated 2026-12-19 11:08 UTC from `main`._
+_Generated 2026-12-20 11:20 UTC from `main`._
