@@ -51,14 +51,14 @@
     },
     {
       "archived": false,
-      "bytes": 651343,
+      "bytes": 737228,
       "default_branch": "main",
       "error": null,
-      "files": 64,
+      "files": 80,
       "fork": false,
-      "github_kb": 326,
+      "github_kb": 380,
       "repo": "chat",
-      "sha": "8ffcca9ee92024a84e436ec77d4ed89ec8af78d9",
+      "sha": "38663a04b32b60068e3b30a5cba159c6339b2f46",
       "truncated": false
     },
     {
@@ -131,18 +131,6 @@
       "github_kb": 101818,
       "repo": "euler",
       "sha": "30e24dc1605d5244d8be854e025849b7cb5b7a02",
-      "truncated": false
-    },
-    {
-      "archived": false,
-      "bytes": 15326,
-      "default_branch": "main",
-      "error": null,
-      "files": 10,
-      "fork": false,
-      "github_kb": 7,
-      "repo": "executor",
-      "sha": "2cbd2cffe3410ad61340263d8d3d514eefd6e4c1",
       "truncated": false
     },
     {
@@ -512,7 +500,7 @@
       "error": null,
       "files": 55,
       "fork": false,
-      "github_kb": 464,
+      "github_kb": 472,
       "repo": "release",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
       "truncated": false
@@ -596,7 +584,7 @@
       "error": null,
       "files": 58,
       "fork": false,
-      "github_kb": 6306,
+      "github_kb": 6308,
       "repo": "test-pipelines",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539",
       "truncated": false
@@ -663,14 +651,14 @@
     },
     {
       "archived": false,
-      "bytes": 42366801,
+      "bytes": 42716948,
       "default_branch": "main",
       "error": null,
-      "files": 3844,
+      "files": 3846,
       "fork": false,
-      "github_kb": 21408,
+      "github_kb": 22508,
       "repo": "wiki",
-      "sha": "46e8a522da0689e9186622036c0ea7c4c92ad8c3",
+      "sha": "6c4612154bcb78e6b426c8d7e31cc8375e35206d",
       "truncated": false
     },
     {
@@ -747,14 +735,14 @@
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-19T12:47:39Z",
+  "taken_at": "2026-12-20T12:53:51Z",
   "totals": {
-    "bytes": 3822903041,
+    "bytes": 3823323747,
     "complete": true,
-    "files": 25735,
+    "files": 25743,
     "github_complete": true,
-    "github_kb": 3715572,
+    "github_kb": 3716729,
     "left_out": 0,
-    "repos": 62
+    "repos": 61
   }
 }
