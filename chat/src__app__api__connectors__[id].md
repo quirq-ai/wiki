@@ -14,4 +14,4 @@ DELETE /api/connectors/:id: removes it, with its key or tokens. Notable exports:
 
 [`src/app/api/connectors/[id]/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/connectors/[id]/route.ts) · code · 1178 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

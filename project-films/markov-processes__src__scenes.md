@@ -152,4 +152,4 @@ the pages read before it, and an empty page to the right for what comes next. Fr
 
 [`markov-processes/src/scenes/_open.mjs`](https://github.com/quirq-ai/project-films/blob/main/markov-processes/src/scenes/_open.mjs) · code · 3416 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

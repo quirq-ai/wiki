@@ -27,4 +27,4 @@ executable source.
 
 [`docs/assets/plates/recorder.svg`](https://github.com/quirq-ai/project-films/blob/main/docs/assets/plates/recorder.svg) · code · 15968 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

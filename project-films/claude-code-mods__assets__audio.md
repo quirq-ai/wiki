@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`claude-code-mods/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/claude-code-mods/assets/audio/audio.json) · code · 5217 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

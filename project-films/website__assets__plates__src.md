@@ -59,4 +59,4 @@ the 17 icons frame their site, 14 open their repository window instead
 
 [`website/assets/plates/src/windows.mjs`](https://github.com/quirq-ai/project-films/blob/main/website/assets/plates/src/windows.mjs) · code · 7300 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

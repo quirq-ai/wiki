@@ -14,4 +14,4 @@ draft story, so make them match what actually happened before posting.
 
 [`docs/launch-kit.md`](https://github.com/quirq-ai/space-hub/blob/main/docs/launch-kit.md) · code · 4942 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:41 UTC from `main`._

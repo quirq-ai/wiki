@@ -56,4 +56,4 @@ tallies), 402 links in six kinds (bars to scale), 10 story tours.
 
 [`tech-atlas/assets/plates/src/onefile.mjs`](https://github.com/quirq-ai/project-films/blob/main/tech-atlas/assets/plates/src/onefile.mjs) · code · 7596 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

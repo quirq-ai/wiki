@@ -41,4 +41,4 @@ executable source.
 
 [`monitoring/assets/plates/sources.svg`](https://github.com/quirq-ai/project-films/blob/main/monitoring/assets/plates/sources.svg) · code · 10562 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

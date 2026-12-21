@@ -182,4 +182,4 @@ blobs.
 
 [`html/assets/captures/form-sent.png`](https://github.com/quirq-ai/project-films/blob/main/html/assets/captures/form-sent.png) · binary · 4482 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

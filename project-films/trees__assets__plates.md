@@ -34,4 +34,4 @@ executable source.
 
 [`trees/assets/plates/sugar.svg`](https://github.com/quirq-ai/project-films/blob/main/trees/assets/plates/sugar.svg) · code · 6990 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

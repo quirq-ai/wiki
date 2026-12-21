@@ -23,4 +23,4 @@ containers.
 
 [`network/net.mjs`](https://github.com/quirq-ai/fabric-chat/blob/main/network/net.mjs) · code · 7890 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

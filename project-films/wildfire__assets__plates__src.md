@@ -67,4 +67,4 @@ arrival minutes the app showed around it (patch.mjs).
 
 [`wildfire/assets/plates/src/sweep.mjs`](https://github.com/quirq-ai/project-films/blob/main/wildfire/assets/plates/src/sweep.mjs) · code · 5271 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

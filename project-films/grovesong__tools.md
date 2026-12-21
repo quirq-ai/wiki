@@ -40,4 +40,4 @@ string buffers), a reverb built from noise, a compressor.
 
 [`grovesong/tools/notes.mjs`](https://github.com/quirq-ai/project-films/blob/main/grovesong/tools/notes.mjs) · code · 11506 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

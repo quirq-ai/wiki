@@ -100,4 +100,4 @@ hides the agent behind it. Scenes draw a part with H.draw and colour it in _room
 
 [`git-worktrees/assets/plates/src/stage.mjs`](https://github.com/quirq-ai/project-films/blob/main/git-worktrees/assets/plates/src/stage.mjs) · code · 9831 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

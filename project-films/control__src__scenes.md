@@ -122,4 +122,4 @@ marks whole lines left out (STORYBOARD.md says which). Notable exports: `termCar
 
 [`control/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/control/src/scenes/_term.mjs) · code · 2694 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

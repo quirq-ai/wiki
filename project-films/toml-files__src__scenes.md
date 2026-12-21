@@ -179,4 +179,4 @@ makes of the file the ground under the tree.
 
 [`toml-files/src/scenes/_stage.mjs`](https://github.com/quirq-ai/project-films/blob/main/toml-files/src/scenes/_stage.mjs) · code · 15815 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

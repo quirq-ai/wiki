@@ -30,4 +30,4 @@ the working directory off sys.path.
 
 [`tools/qqperf`](https://github.com/quirq-ai/perf/blob/main/tools/qqperf) · other · 512 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

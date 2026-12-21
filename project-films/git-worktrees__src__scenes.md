@@ -151,4 +151,4 @@ compare.
 
 [`git-worktrees/src/scenes/_room.mjs`](https://github.com/quirq-ai/project-films/blob/main/git-worktrees/src/scenes/_room.mjs) · code · 20023 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

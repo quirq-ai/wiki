@@ -14,4 +14,4 @@ surrounding app or tooling.
 
 [`tests/fixtures/raw/test-pipelines/results/scorecard.json`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/test-pipelines/results/scorecard.json) · code · 22686 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

@@ -13,4 +13,4 @@ with the headless Chromium that Playwright drives.
 
 [`scripts/icons.mjs`](https://github.com/quirq-ai/chat/blob/main/scripts/icons.mjs) · code · 2216 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

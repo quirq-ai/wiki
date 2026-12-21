@@ -27,4 +27,4 @@ executable source.
 
 [`xo-labs/assets/plates/panels.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/assets/plates/panels.svg) · code · 105196 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

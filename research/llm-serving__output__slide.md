@@ -12,4 +12,4 @@ The project README (“slide”). A slide deck for presenting the verified findi
 
 [`llm-serving/output/slide/README.md`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/slide/README.md) · code · 351 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

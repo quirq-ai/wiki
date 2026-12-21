@@ -33,4 +33,4 @@ Scripts: `build`, `dev`, `test`.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/package.json`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/package.json) · code · 386 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

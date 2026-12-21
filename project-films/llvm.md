@@ -100,4 +100,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`llvm/package.json`](https://github.com/quirq-ai/project-films/blob/main/llvm/package.json) · code · 781 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

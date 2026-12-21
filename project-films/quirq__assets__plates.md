@@ -27,4 +27,4 @@ executable source.
 
 [`quirq/assets/plates/run.svg`](https://github.com/quirq-ai/project-films/blob/main/quirq/assets/plates/run.svg) · code · 16416 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

@@ -56,4 +56,4 @@ Stands in for the model behind the agent. Classes: `Model`. Functions: `plan`.
 
 [`xo-space-architecture/lab/standin.py`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/lab/standin.py) · code · 5803 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

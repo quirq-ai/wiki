@@ -41,4 +41,4 @@ assets/plates/src/shop.mjs.
 
 [`blink/assets/plates/src/shop.mjs`](https://github.com/quirq-ai/project-films/blob/main/blink/assets/plates/src/shop.mjs) · code · 18911 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

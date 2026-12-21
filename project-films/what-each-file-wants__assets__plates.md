@@ -34,4 +34,4 @@ executable source.
 
 [`what-each-file-wants/assets/plates/shelf.svg`](https://github.com/quirq-ai/project-films/blob/main/what-each-file-wants/assets/plates/shelf.svg) · code · 16035 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

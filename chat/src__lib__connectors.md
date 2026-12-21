@@ -44,4 +44,4 @@ query. Notable exports: `listConnectors`, `getConnector`, `countConnectors`,
 
 [`src/lib/connectors/store.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/connectors/store.ts) · code · 8327 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

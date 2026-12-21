@@ -27,4 +27,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `test` | 3 | [test.md](test.md) |
 | `tools` | 2 | [tools.md](tools.md) |
 
-_Generated 2026-12-20 11:16 UTC._
+_Generated 2026-12-21 13:39 UTC._

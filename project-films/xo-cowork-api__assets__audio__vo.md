@@ -109,4 +109,4 @@ JSON document `meta.json` whose top-level keys are `10`, `11`, `12`, `13`, `14`,
 
 [`xo-cowork-api/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/xo-cowork-api/assets/audio/vo/meta.json) · code · 21345 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

@@ -53,4 +53,4 @@ recorder: HOW A RUN IS RECORDED.
 
 [`docs/assets/plates/src/recorder.mjs`](https://github.com/quirq-ai/project-films/blob/main/docs/assets/plates/src/recorder.mjs) · code · 6695 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._

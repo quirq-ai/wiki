@@ -88,4 +88,4 @@ tokens).
 
 [`minutes/web/style.css`](https://github.com/quirq-ai/minutes/blob/main/minutes/web/style.css) · code · 15342 bytes
 
-_Generated 2026-12-20 11:16 UTC from `main`._
+_Generated 2026-12-21 13:39 UTC from `main`._

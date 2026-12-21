@@ -14,4 +14,4 @@ library section for each chunk of the film and pins the chunk's edges to the fil
 
 [`what-the-parser-hears/assets/audio/music/bed.mjs`](https://github.com/quirq-ai/project-films/blob/main/what-the-parser-hears/assets/audio/music/bed.mjs) · code · 19525 bytes
 
-_Generated 2026-12-20 11:20 UTC from `main`._
+_Generated 2026-12-21 13:40 UTC from `main`._
