@@ -500,7 +500,7 @@
       "error": null,
       "files": 55,
       "fork": false,
-      "github_kb": 478,
+      "github_kb": 485,
       "repo": "release",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
       "truncated": false
@@ -555,14 +555,14 @@
     },
     {
       "archived": false,
-      "bytes": 3116007,
+      "bytes": 3133144,
       "default_branch": "main",
       "error": null,
-      "files": 326,
+      "files": 327,
       "fork": false,
-      "github_kb": 31465,
+      "github_kb": 31466,
       "repo": "space-hub",
-      "sha": "6556ca145c89f6c6091e2d4fdeec20656896474e",
+      "sha": "f6405e16024018827a92a2a1b409268b42cecf7f",
       "truncated": false
     },
     {
@@ -584,7 +584,7 @@
       "error": null,
       "files": 58,
       "fork": false,
-      "github_kb": 6309,
+      "github_kb": 6588,
       "repo": "test-pipelines",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539",
       "truncated": false
@@ -651,14 +651,14 @@
     },
     {
       "archived": false,
-      "bytes": 43076026,
+      "bytes": 43397113,
       "default_branch": "main",
       "error": null,
-      "files": 3848,
+      "files": 3850,
       "fork": false,
-      "github_kb": 23589,
+      "github_kb": 24672,
       "repo": "wiki",
-      "sha": "4238c65d75bb76ec883d62a0ac776b269037691b",
+      "sha": "851950362bcb3a83efa33c5efe111e26cfb487a7",
       "truncated": false
     },
     {
@@ -728,20 +728,20 @@
       "error": null,
       "files": 1348,
       "fork": true,
-      "github_kb": 27931,
+      "github_kb": 28341,
       "repo": "xo-space",
       "sha": "66c93482047cb7080e36edf3114c69a76917b4d6",
       "truncated": false
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-21T16:16:41Z",
+  "taken_at": "2026-12-22T14:39:19Z",
   "totals": {
-    "bytes": 3823682825,
+    "bytes": 3824021049,
     "complete": true,
-    "files": 25745,
+    "files": 25748,
     "github_complete": true,
-    "github_kb": 3717486,
+    "github_kb": 3719266,
     "left_out": 0,
     "repos": 61
   }
