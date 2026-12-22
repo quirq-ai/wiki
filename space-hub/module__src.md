@@ -71,7 +71,7 @@ pages, so they never disagree. They are drawn with the app's classes (style.ts);
 spacehub: GitHub-shaped git hosting where the database is the server. The hub has GitHub's
 two levels.
 
-[`module/src/index.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/index.ts) · code · 103120 bytes
+[`module/src/index.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/index.ts) · code · 103875 bytes
 
 ### markdown.ts
 
@@ -130,9 +130,9 @@ exports: `BUILTIN_TEMPLATE`, `BUILTIN_TITLE`, `BUILTIN_ABOUT`, `BUILTIN_FILES`.
 
 Reading git data back out of the tables; shared by the push rules and the web UI. Notable
 exports: `objectKey`, `refKey`, `memberKey`, `roleKey`, `spaceFor`, `projectFor`,
-`ownsSpace`, `inSpace`, and 7 more.
+`ownsSpace`, `inSpace`, and 12 more.
 
-[`module/src/store.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/store.ts) · code · 4589 bytes
+[`module/src/store.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/store.ts) · code · 5402 bytes
 
 ### style.ts
 
@@ -149,7 +149,7 @@ module. Pages work without JavaScript; behind the server's proxy, live pages (ho
 projects) also load /-/live.js, which swaps in each new rendering the web service streams
 when their data changes.
 
-[`module/src/ui.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/ui.ts) · code · 78730 bytes
+[`module/src/ui.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/ui.ts) · code · 78748 bytes
 
 ### workspace.ts
 
@@ -158,6 +158,6 @@ service serves at /, /<space> and /<space>/<project>. It speaks open-chat's snap
 so the app renders conversations, collections, feeds, documents and previews exactly as
 open-chat does.
 
-[`module/src/workspace.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/workspace.ts) · code · 44555 bytes
+[`module/src/workspace.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/src/workspace.ts) · code · 45960 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

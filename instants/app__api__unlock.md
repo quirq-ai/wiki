@@ -14,4 +14,4 @@ only routes accept on non-loopback hosts. Notable exports: `POST`, `DELETE`, `ru
 
 [`app/api/unlock/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/api/unlock/route.ts) · code · 1125 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

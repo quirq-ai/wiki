@@ -27,4 +27,4 @@ executable source.
 
 [`xo-builders/assets/plates/sha.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-builders/assets/plates/sha.svg) · code · 6964 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

@@ -36,7 +36,7 @@ unknown; subtitle?: unknown; messages: Record[] } Notable exports: `ChatView`.
 const href = (place: Place, tab: string, params: Record) => placeUrl(place, hashOf(tab,
 params)) Notable exports: `CodeTab`, `CommitsTab`, `CommitTab`, `BranchesTab`.
 
-[`app/src/pages/code.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/code.tsx) · code · 14784 bytes
+[`app/src/pages/code.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/code.tsx) · code · 18707 bytes
 
 ### common.tsx
 
@@ -110,7 +110,7 @@ numbe Notable exports: `InstanceRecoveryPage`, `SubhubConnectionCard`
 
 type ProjectRoute = Extract Notable exports: `ProjectPage`.
 
-[`app/src/pages/project.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/project.tsx) · code · 8234 bytes
+[`app/src/pages/project.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/project.tsx) · code · 10067 bytes
 
 ### runners.tsx
 
@@ -155,4 +155,4 @@ ai/space-hub "$d" && "$d/scripts/install-cli.sh"' Notable exports: `Welcome`.
 
 [`app/src/pages/welcome.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/welcome.tsx) · code · 5061 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

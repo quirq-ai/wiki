@@ -18,4 +18,4 @@ Jsonl file `innernet-search.jsonl`.
 
 [`tests/fixtures/raw/perf/perf-data/innernet/innernet-search.jsonl`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/perf/perf-data/innernet/innernet-search.jsonl) · code · 10519 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

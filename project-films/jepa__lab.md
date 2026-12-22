@@ -60,4 +60,4 @@ Runnable as a script via `if __name__ == '__main__'`. Classes: `Reader`. Functio
 
 [`jepa/lab/toy.py`](https://github.com/quirq-ai/project-films/blob/main/jepa/lab/toy.py) · code · 16415 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

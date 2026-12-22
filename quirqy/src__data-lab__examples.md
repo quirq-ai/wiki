@@ -28,4 +28,4 @@ inspected.
 
 [`src/data-lab/examples/xo.json`](https://github.com/quirq-ai/quirqy/blob/quirq/src/data-lab/examples/xo.json) · huge · 285980 bytes
 
-_Generated 2026-12-21 13:40 UTC from `quirq`._
+_Generated 2026-12-22 13:04 UTC from `quirq`._

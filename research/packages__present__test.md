@@ -16,4 +16,4 @@ test file.
 
 [`packages/present/test/outputs.test.mjs`](https://github.com/quirq-ai/research/blob/main/packages/present/test/outputs.test.mjs) · code · 5294 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

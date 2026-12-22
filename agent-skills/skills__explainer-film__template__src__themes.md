@@ -27,4 +27,4 @@ ghost`, `card-word`, `todo-id`. Defines or consumes CSS custom properties (desig
 
 [`skills/explainer-film/template/src/themes/quirq.css`](https://github.com/quirq-ai/agent-skills/blob/main/skills/explainer-film/template/src/themes/quirq.css) · code · 1752 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

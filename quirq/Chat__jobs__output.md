@@ -12,4 +12,4 @@ Markdown page “jobs”. An agent for the quirq organization.
 
 [`Chat/jobs/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/jobs/output/one-pager.md) · code · 263 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

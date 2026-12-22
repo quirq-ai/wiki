@@ -19,4 +19,4 @@ npm package manifest for `xo-opencode-plugin` v1.0.0. Entry `index.js`.
 
 [`services/cowork_agent/adapters/opencode/runtime/plugin/package.json`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/plugin/package.json) · code · 99 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

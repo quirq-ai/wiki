@@ -53,4 +53,4 @@ Runnable as a script via `if __name__ == '__main__'`. Classes: `WhoSaidWhat`, `B
 
 [`tests/test_transcripts.py`](https://github.com/quirq-ai/minutes/blob/main/tests/test_transcripts.py) · code · 14276 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

@@ -18,4 +18,4 @@ Extensionless file `hub`. import("../dist/cli.mjs").
 
 [`cli/bin/hub`](https://github.com/quirq-ai/hub/blob/main/cli/bin/hub) · other · 47 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

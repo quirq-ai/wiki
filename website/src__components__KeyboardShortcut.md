@@ -12,4 +12,4 @@ import React from 'react' Notable exports: `KeyboardShortcut`.
 
 [`src/components/KeyboardShortcut/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/KeyboardShortcut/index.tsx) · code · 761 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

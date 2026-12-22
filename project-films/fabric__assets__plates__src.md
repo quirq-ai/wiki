@@ -101,4 +101,4 @@ seconds after nothing (the article's own phases are marked around the dial, to s
 
 [`fabric/assets/plates/src/watch.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric/assets/plates/src/watch.mjs) · code · 3802 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

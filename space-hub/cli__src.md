@@ -421,7 +421,7 @@ the welcome page. Signed in, / is the hub's home page as before.
 
 spacehub web service: the write side of the web UI.
 
-[`cli/src/web.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/web.ts) · code · 44942 bytes
+[`cli/src/web.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/web.ts) · code · 45575 bytes
 
 ### workerclient.ts
 
@@ -456,4 +456,4 @@ this hub's xo key, answers the Clerk user id and their builder: the builder of t
 
 [`cli/src/xosignin.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/xosignin.ts) · code · 10445 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

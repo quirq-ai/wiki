@@ -12,4 +12,4 @@ The project README (“remote-build”). euler.
 
 [`Chat/quirq-ai-wiki/remote-build/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/remote-build/README.md) · code · 307 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

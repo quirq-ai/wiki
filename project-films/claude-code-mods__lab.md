@@ -36,4 +36,4 @@ dates, a scratch HOME and no system git config. Shebang `#!/usr/bin/env bash`. F
 
 [`claude-code-mods/lab/run.sh`](https://github.com/quirq-ai/project-films/blob/main/claude-code-mods/lab/run.sh) · code · 1835 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

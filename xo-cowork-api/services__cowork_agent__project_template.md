@@ -56,4 +56,4 @@ before doing project work.
 
 [`services/cowork_agent/project_template/PROJECT.md`](https://github.com/quirq-ai/xo-cowork-api/blob/main/services/cowork_agent/project_template/PROJECT.md) · code · 1259 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

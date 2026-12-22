@@ -160,4 +160,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `public/whitepaper` | 4 | [public__whitepaper.md](public__whitepaper.md) |
 | `styles` | 1 | [styles.md](styles.md) |
 
-_Generated 2026-12-21 13:41 UTC._
+_Generated 2026-12-22 13:04 UTC._

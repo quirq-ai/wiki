@@ -103,4 +103,4 @@ WireGuard path between the machines, which does not pass through the server.
 
 [`lan/assets/plates/src/stack.mjs`](https://github.com/quirq-ai/project-films/blob/main/lan/assets/plates/src/stack.mjs) · code · 6310 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

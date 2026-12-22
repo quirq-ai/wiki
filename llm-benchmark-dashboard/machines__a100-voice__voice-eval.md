@@ -38,4 +38,4 @@ Jsonl file `qwen3.5-9b.jsonl`.
 
 [`machines/a100-voice/voice-eval/qwen3.5-9b.jsonl`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/machines/a100-voice/voice-eval/qwen3.5-9b.jsonl) · code · 19377 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

@@ -13,4 +13,4 @@ data consumed by the surrounding app or tooling.
 
 [`xo-labs/assets/plates/src/data/dots.json`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/assets/plates/src/data/dots.json) · code · 37987 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

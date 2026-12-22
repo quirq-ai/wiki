@@ -29,4 +29,4 @@ Runnable as a script via `if __name__ == '__main__'`. Functions: `crc32c`, `uvar
 
 [`kafka/lab/wire.py`](https://github.com/quirq-ai/project-films/blob/main/kafka/lab/wire.py) · code · 5742 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

@@ -13,4 +13,4 @@ included. Notable exports: `GET`.
 
 [`src/app/api/admin/conversations/[id]/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/admin/conversations/[id]/route.ts) · code · 607 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

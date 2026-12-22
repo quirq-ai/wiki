@@ -540,4 +540,4 @@ blobs.
 
 [`flow-lab/assets/captures/wake.mp4`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/assets/captures/wake.mp4) · binary · 15774070 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

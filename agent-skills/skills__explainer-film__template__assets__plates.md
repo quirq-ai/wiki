@@ -13,4 +13,4 @@ executable source.
 
 [`skills/explainer-film/template/assets/plates/example.svg`](https://github.com/quirq-ai/agent-skills/blob/main/skills/explainer-film/template/assets/plates/example.svg) · code · 6627 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

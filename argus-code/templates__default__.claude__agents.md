@@ -21,4 +21,4 @@ any security-sensitive release.
 
 [`templates/default/.claude/agents/security-auditor.md`](https://github.com/quirq-ai/argus-code/blob/main/templates/default/.claude/agents/security-auditor.md) · code · 1156 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

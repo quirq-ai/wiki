@@ -16,4 +16,4 @@ Automated test file.
 
 [`test/core.test.ts`](https://github.com/quirq-ai/cli-console/blob/main/test/core.test.ts) · code · 8073 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

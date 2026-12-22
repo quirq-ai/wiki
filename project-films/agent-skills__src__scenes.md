@@ -141,4 +141,4 @@ the xo film's terminal cards. Notable exports: `promptCard`, `termCard`, `termCs
 
 [`agent-skills/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/agent-skills/src/scenes/_term.mjs) · code · 3806 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

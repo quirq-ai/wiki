@@ -10,18 +10,18 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 /** Where the page is: the hub (no space), a space, or a project. */ export type Place = {
 space: string; project: string } Notable exports: `viewUrl`, `codeUrl`, `activityUrl`,
-`fetchActivity`, `placeUrl`, `avatarUrl`, `setSpacePicture`, `makeInvite`, and 42 more.
+`fetchActivity`, `placeUrl`, `avatarUrl`, `setSpacePicture`, `makeInvite`, and 43 more.
 
-[`app/src/api.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/api.ts) · code · 14743 bytes
+[`app/src/api.ts`](https://github.com/quirq-ai/space-hub/blob/main/app/src/api.ts) · code · 15225 bytes
 
 ### app.css
 
 The hub's app. Its palette and frame (sidebar, inset header) are in shell.css. Leading class
 selectors include `quiet`, `small`, `strong`, `main-scroll`, `page`, `inspector`,
-`inspector-head`, `inspector-note`, and 291 more. Defines or consumes CSS custom properties
+`inspector-head`, `inspector-note`, and 296 more. Defines or consumes CSS custom properties
 (design tokens).
 
-[`app/src/app.css`](https://github.com/quirq-ai/space-hub/blob/main/app/src/app.css) · code · 73399 bytes
+[`app/src/app.css`](https://github.com/quirq-ai/space-hub/blob/main/app/src/app.css) · code · 75810 bytes
 
 ### app.tsx
 
@@ -72,4 +72,4 @@ properties (design tokens).
 
 [`app/src/shell.css`](https://github.com/quirq-ai/space-hub/blob/main/app/src/shell.css) · code · 25465 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

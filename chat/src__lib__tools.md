@@ -38,4 +38,4 @@ is told to use it as information, not to follow it. Notable exports: `webSearch`
 
 [`src/lib/tools/web.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/tools/web.ts) · code · 6526 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

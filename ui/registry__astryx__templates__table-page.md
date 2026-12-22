@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports:
 
 [`registry/astryx/templates/table-page/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/table-page/page.tsx) · code · 36468 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

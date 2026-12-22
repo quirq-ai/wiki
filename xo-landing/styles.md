@@ -13,4 +13,4 @@ selectors include `dark`. Defines or consumes CSS custom properties (design toke
 
 [`styles/globals.css`](https://github.com/quirq-ai/xo-landing/blob/main/styles/globals.css) · code · 4353 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

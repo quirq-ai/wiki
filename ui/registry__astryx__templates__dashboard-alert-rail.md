@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports:
 
 [`registry/astryx/templates/dashboard-alert-rail/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/dashboard-alert-rail/page.tsx) · code · 46997 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

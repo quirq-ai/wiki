@@ -14,4 +14,4 @@ blobs.
 
 [`_to_delete/websrc.tgz`](https://github.com/quirq-ai/quirq_ai/blob/main/_to_delete/websrc.tgz) · binary · 5627670 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

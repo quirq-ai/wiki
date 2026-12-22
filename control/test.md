@@ -94,4 +94,4 @@ const r = makeRedactor() Automated test file.
 
 [`test/redact.test.js`](https://github.com/quirq-ai/control/blob/main/test/redact.test.js) · code · 2321 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

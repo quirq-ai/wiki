@@ -13,4 +13,4 @@ JSON document `plugin.json` whose top-level keys are `name`, `description`, `ver
 
 [`plugins/xo-dev/.claude-plugin/plugin.json`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/.claude-plugin/plugin.json) · code · 222 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

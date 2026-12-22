@@ -12,4 +12,4 @@ Markdown page “infra-config”. The whole CI/CD system declared as config.
 
 [`Chat/quirq-ai-wiki/infra-config/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/infra-config/output/one-pager.md) · code · 2612 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

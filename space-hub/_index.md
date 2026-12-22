@@ -8,8 +8,8 @@ Create your own collaborationhub to work autonomously with agents
 - [Activity history](../_activity/repos/space-hub.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-17T14:46:06Z`
-- Snapshot SHA: `6556ca145c89`
+- Last push: `2026-12-22T12:04:48Z`
+- Snapshot SHA: `f6405e160240`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -32,7 +32,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `cli` | 4 | [cli.md](cli.md) |
 | `cli/bin` | 3 | [cli__bin.md](cli__bin.md) |
 | `cli/src` | 51 | [cli__src.md](cli__src.md) |
-| `cli/src/module_bindings` | 76 | [cli__src__module_bindings.md](cli__src__module_bindings.md) |
+| `cli/src/module_bindings` | 77 | [cli__src__module_bindings.md](cli__src__module_bindings.md) |
 | `cli/src/module_bindings/types` | 2 | [cli__src__module_bindings__types.md](cli__src__module_bindings__types.md) |
 | `cli/test` | 36 | [cli__test.md](cli__test.md) |
 | `docker` | 5 | [docker.md](docker.md) |
@@ -42,4 +42,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `module/test` | 10 | [module__test.md](module__test.md) |
 | `scripts` | 5 | [scripts.md](scripts.md) |
 
-_Generated 2026-12-21 13:41 UTC._
+_Generated 2026-12-22 13:04 UTC._

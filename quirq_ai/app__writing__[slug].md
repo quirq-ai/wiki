@@ -16,4 +16,4 @@ Notable exports: `generateStaticParams`, `generateMetadata`, `WritingEssay`.
 
 [`app/writing/[slug]/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/writing/[slug]/page.tsx) · code · 6614 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

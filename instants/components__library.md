@@ -37,4 +37,4 @@ Library URL state, shared by the server page and the client browser. Notable exp
 
 [`components/library/state.ts`](https://github.com/quirq-ai/instants/blob/main/components/library/state.ts) · code · 430 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

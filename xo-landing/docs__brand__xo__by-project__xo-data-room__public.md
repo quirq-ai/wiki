@@ -14,4 +14,4 @@ blobs.
 
 [`docs/brand/xo/by-project/xo-data-room/public/xologo.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-data-room/public/xologo.png) · binary · 3199 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

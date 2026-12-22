@@ -89,4 +89,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`space-hub/package.json`](https://github.com/quirq-ai/project-films/blob/main/space-hub/package.json) · code · 781 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

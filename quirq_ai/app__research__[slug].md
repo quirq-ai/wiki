@@ -15,4 +15,4 @@ slug: post.slug })); } Notable exports: `generateStaticParams`, `generateMetadat
 
 [`app/research/[slug]/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/research/[slug]/page.tsx) · code · 9172 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

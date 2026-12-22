@@ -21,4 +21,4 @@ executable source.
 
 [`products/xo/assets/xo-logo.svg`](https://github.com/quirq-ai/quirq-orbit/blob/main/products/xo/assets/xo-logo.svg) · code · 754 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

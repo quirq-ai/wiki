@@ -121,4 +121,4 @@ callouts. clip(): a real recorded clip in a mount.
 
 [`kurukshetra/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/src/scenes/_kit.mjs) · code · 4482 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

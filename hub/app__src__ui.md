@@ -22,4 +22,4 @@ blobatar, so it can wake up on hover.
 
 [`app/src/ui/primitives.tsx`](https://github.com/quirq-ai/hub/blob/main/app/src/ui/primitives.tsx) · code · 6787 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

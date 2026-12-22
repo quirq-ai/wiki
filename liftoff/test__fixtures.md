@@ -15,4 +15,4 @@ right login.
 
 [`test/fixtures/fake-docker.mjs`](https://github.com/quirq-ai/liftoff/blob/main/test/fixtures/fake-docker.mjs) · code · 4348 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

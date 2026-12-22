@@ -295,4 +295,4 @@ member of the hub follows the worker there.
 
 [`cli/src/workers.ts`](https://github.com/quirq-ai/hub/blob/main/cli/src/workers.ts) · code · 29275 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

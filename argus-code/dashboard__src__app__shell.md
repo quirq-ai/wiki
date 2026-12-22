@@ -59,4 +59,4 @@ export type Crumb = string | { label: string; to: string } Notable exports: `Top
 
 [`dashboard/src/app/shell/TopBar.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/app/shell/TopBar.tsx) · code · 1236 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

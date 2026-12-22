@@ -16,4 +16,4 @@ credit in place wherever it is published.
 
 [`scripts/fetch-scene.mjs`](https://github.com/quirq-ai/heartwood/blob/main/scripts/fetch-scene.mjs) · code · 2384 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:03 UTC from `main`._

@@ -125,4 +125,4 @@ the inner .cam wrapper, never the mount's clip. Notable exports: `mount`, `PL`, 
 
 [`space-drift/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/space-drift/src/scenes/_mount.mjs) · code · 1419 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

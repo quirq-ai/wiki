@@ -161,4 +161,4 @@ gate. Nothing is known here about how tall the one on the road is.
 
 [`page-registries/assets/plates/src/torii.mjs`](https://github.com/quirq-ai/project-films/blob/main/page-registries/assets/plates/src/torii.mjs) · code · 11838 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

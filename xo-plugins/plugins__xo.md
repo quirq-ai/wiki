@@ -28,4 +28,4 @@ surrounding app or tooling.
 
 [`plugins/xo/plugin.json`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo/plugin.json) · code · 1024 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

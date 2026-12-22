@@ -70,7 +70,7 @@ module harness: npm test. Automated test file.
 The app's workspace API and the append_chat reducer, in SpacetimeDB's in-process module
 harness (no server needed): npm test. Automated test file.
 
-[`module/test/workspace.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/workspace.test.ts) · code · 26092 bytes
+[`module/test/workspace.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/workspace.test.ts) · code · 28718 bytes
 
 ### xo.test.ts
 
@@ -79,4 +79,4 @@ needed): npm test. Automated test file.
 
 [`module/test/xo.test.ts`](https://github.com/quirq-ai/space-hub/blob/main/module/test/xo.test.ts) · code · 7898 bytes
 
-_Generated 2026-12-21 13:41 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._

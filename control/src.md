@@ -102,4 +102,4 @@ once). Notable exports: `JobState`.
 
 [`src/state.js`](https://github.com/quirq-ai/control/blob/main/src/state.js) · code · 976 bytes
 
-_Generated 2026-12-21 13:39 UTC from `main`._
+_Generated 2026-12-22 13:02 UTC from `main`._

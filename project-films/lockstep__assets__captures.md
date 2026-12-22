@@ -366,4 +366,4 @@ generated blobs.
 
 [`lockstep/assets/captures/start-end.png`](https://github.com/quirq-ai/project-films/blob/main/lockstep/assets/captures/start-end.png) · binary · 677280 bytes
 
-_Generated 2026-12-21 13:40 UTC from `main`._
+_Generated 2026-12-22 13:04 UTC from `main`._
