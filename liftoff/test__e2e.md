@@ -23,4 +23,4 @@ that takes the password directly.
 
 [`test/e2e/run.mjs`](https://github.com/quirq-ai/liftoff/blob/main/test/e2e/run.mjs) · code · 9270 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:47 UTC from `main`._

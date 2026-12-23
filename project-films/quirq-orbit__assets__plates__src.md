@@ -53,4 +53,4 @@ copying the folders to /srv and serving them on :3000 with "Cache-Control: no-ca
 
 [`quirq-orbit/assets/plates/src/nobuild.mjs`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/assets/plates/src/nobuild.mjs) · code · 7094 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

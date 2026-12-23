@@ -65,4 +65,4 @@ consumed by the surrounding app or tooling.
 
 [`vercel.json`](https://github.com/quirq-ai/research/blob/main/vercel.json) · code · 197 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

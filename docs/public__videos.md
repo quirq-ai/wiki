@@ -190,4 +190,4 @@ generated blobs.
 
 [`public/videos/onboard.webp`](https://github.com/quirq-ai/docs/blob/main/public/videos/onboard.webp) · binary · 44358 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

@@ -161,4 +161,4 @@ executable source.
 
 [`public/icons/xo-cowork.svg`](https://github.com/quirq-ai/docs/blob/main/public/icons/xo-cowork.svg) · code · 587 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

@@ -62,4 +62,4 @@ answered 206 Partial Content, open to any site), the catalog as JSON, and oEmbed
 
 [`tube/assets/plates/src/routes.mjs`](https://github.com/quirq-ai/project-films/blob/main/tube/assets/plates/src/routes.mjs) · code · 6500 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

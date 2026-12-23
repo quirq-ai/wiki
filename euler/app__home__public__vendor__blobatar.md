@@ -70,4 +70,4 @@ surrounding app or tooling.
 
 [`app/home/public/vendor/blobatar/provenance.json`](https://github.com/quirq-ai/euler/blob/main/app/home/public/vendor/blobatar/provenance.json) · code · 1144 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

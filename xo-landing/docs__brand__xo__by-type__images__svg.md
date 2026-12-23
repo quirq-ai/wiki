@@ -1889,4 +1889,4 @@ not executable source.
 
 [`docs/brand/xo/by-type/images/svg/xo-swarm__zed.svg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/images/svg/xo-swarm__zed.svg) · code · 904 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

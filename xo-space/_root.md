@@ -23,7 +23,7 @@ variables. Keys: `HOST`, `PORT`, `STAGE`, `UVICORN_RELOAD`, `QUIRQ_SKIP_BOOT_INS
 `QUIRQ_WATCHER_SOURCE_MODE`, `XO_RC_DIR`, `CLAUDE_CLI_PATH`, and 9 more. Copy to `.env`
 locally; never commit real credentials.
 
-[`.env.example`](https://github.com/quirq-ai/xo-space/blob/main/.env.example) · code · 18056 bytes
+[`.env.example`](https://github.com/quirq-ai/xo-space/blob/main/.env.example) · code · 18452 bytes
 
 ### .gitattributes
 
@@ -70,7 +70,7 @@ The developer guide (“Developing xo-space”). A practical guide to working in
 how it's wired, where things live, how to run and validate it, and how to add a new agent
 backend without touching core code.
 
-[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 71801 bytes
+[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 75265 bytes
 
 ### Dockerfile
 
@@ -156,7 +156,7 @@ Txt file `requirements-dev.txt`. XO Space API — development / test dependencie
 
 Txt file `requirements.txt`. XO Space API Dependencies.
 
-[`requirements.txt`](https://github.com/quirq-ai/xo-space/blob/main/requirements.txt) · code · 2896 bytes
+[`requirements.txt`](https://github.com/quirq-ai/xo-space/blob/main/requirements.txt) · code · 3607 bytes
 
 ### server.py
 
@@ -166,7 +166,7 @@ script via `if __name__ == '__main__'`. Defines the `app` application object. HT
 `POST /app/update`. Functions: `lifespan`, `root`, `health_check`, `debug_ai_auth`,
 `gateway_restart`, `app_restart`, `app_update`. Built with FastAPI.
 
-[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 48469 bytes
+[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 49340 bytes
 
 ### uninstall.sh
 
@@ -177,4 +177,4 @@ uninstall.sh — remove everything install.sh created, keeping your projects. Sh
 
 [`uninstall.sh`](https://github.com/quirq-ai/xo-space/blob/main/uninstall.sh) · code · 15758 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

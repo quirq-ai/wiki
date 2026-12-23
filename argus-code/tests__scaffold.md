@@ -69,4 +69,4 @@ Two-tier template storage: bundled (read-only) + user (~/.argus/templates).
 
 [`tests/scaffold/test_storage.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/scaffold/test_storage.py) · code · 1861 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

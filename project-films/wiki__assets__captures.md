@@ -246,4 +246,4 @@ generated blobs.
 
 [`wiki/assets/captures/sizes@2x.png`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/captures/sizes@2x.png) · binary · 384108 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

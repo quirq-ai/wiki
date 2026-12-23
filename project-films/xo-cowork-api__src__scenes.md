@@ -120,4 +120,4 @@ exports: `mount`, `term`, `PLATE_CSS`, `TERM_CSS`, `CALLOUT_CSS`, `MARK`, `MARK_
 
 [`xo-cowork-api/src/scenes/_cw.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-cowork-api/src/scenes/_cw.mjs) · code · 5930 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

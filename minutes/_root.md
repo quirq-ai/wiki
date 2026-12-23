@@ -90,4 +90,4 @@ Txt file `requirements.txt`. starlette>=0.45,=0.34,=14,=2,<3.
 
 [`requirements.txt`](https://github.com/quirq-ai/minutes/blob/main/requirements.txt) · code · 59 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:47 UTC from `main`._

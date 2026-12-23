@@ -14,4 +14,4 @@ Router or Next APIs).
 
 [`app/whitepaper/ai/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/whitepaper/ai/page.tsx) · code · 159 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -43,7 +43,7 @@ never in the project. Classes: `Edit`, `Content`, `_Log`, `Change`, `Seen`. Func
 `writer`, `now_precise`, `new_id`, `state_dir`, `content_of`, `content_from_fd`,
 `content_at`, `file_stamp`, and 23 more.
 
-[`services/project_files/edits.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_files/edits.py) · code · 37407 bytes
+[`services/project_files/edits.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_files/edits.py) · code · 37387 bytes
 
 ### events.py
 
@@ -104,4 +104,4 @@ The UI writer key: proof that a save came through the coworker UI's proxy. Funct
 
 [`services/project_files/writer_key.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_files/writer_key.py) · code · 4039 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

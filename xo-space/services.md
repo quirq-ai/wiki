@@ -74,10 +74,10 @@ Clone jobs: `POST /api/xo-projects with "wait": false`. Classes: `CloneJob`. Fun
 ### project_management.py
 
 Clone and remove local projects. Classes: `CloneError`, `CloneRequest`. Functions:
-`removal_status`, `on_removed`, `remove_project`, `prepare_clone`, `clone_project`,
+`removal_status`, `on_removing`, `remove_project`, `prepare_clone`, `clone_project`,
 `run_clone`.
 
-[`services/project_management.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_management.py) · code · 28941 bytes
+[`services/project_management.py`](https://github.com/quirq-ai/xo-space/blob/main/services/project_management.py) · code · 30650 bytes
 
 ### setup_status.py
 
@@ -129,4 +129,4 @@ The canonical `.xo/` directory every xo-project carries. Classes: `EnsureReport`
 
 [`services/xo_structure.py`](https://github.com/quirq-ai/xo-space/blob/main/services/xo_structure.py) · code · 11642 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

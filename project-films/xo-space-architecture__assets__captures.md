@@ -166,4 +166,4 @@ generated blobs.
 
 [`xo-space-architecture/assets/captures/again-forged@2x.png`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/assets/captures/again-forged@2x.png) · binary · 259383 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

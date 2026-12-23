@@ -21,4 +21,4 @@ executable source.
 
 [`assets/logo.svg`](https://github.com/quirq-ai/argus-code/blob/main/assets/logo.svg) · code · 414 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

@@ -54,4 +54,4 @@ blobs.
 
 [`agent-skills/assets/captures/qtube-home@2x.png`](https://github.com/quirq-ai/project-films/blob/main/agent-skills/assets/captures/qtube-home@2x.png) · binary · 1480481 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

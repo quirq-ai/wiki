@@ -12,4 +12,4 @@ HTML document `index.html` titled “quirq, explained”. quirq, explained.
 
 [`Chat/quirq-explainer/output/index.html`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-explainer/output/index.html) · code · 16105 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

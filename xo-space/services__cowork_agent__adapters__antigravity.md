@@ -18,7 +18,7 @@ Empty file `__init__.py` in the source tree. It is present (often as a placehold
 Antigravity (agy) adapter class: its name, its manifest and its health probe. Classes:
 `AntigravityAdapter`.
 
-[`services/cowork_agent/adapters/antigravity/adapter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/adapter.py) · code · 1800 bytes
+[`services/cowork_agent/adapters/antigravity/adapter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/adapter.py) · code · 1823 bytes
 
 ### agents.py
 
@@ -39,7 +39,7 @@ Antigravity (agy) channels-status view. Functions: `build_status_view`,
 Antigravity (agy) models-status view — the "not logged in" surface. Functions:
 `build_status_view`, `get_models_status`.
 
-[`services/cowork_agent/adapters/antigravity/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/models_status.py) · code · 1537 bytes
+[`services/cowork_agent/adapters/antigravity/models_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/models_status.py) · code · 1527 bytes
 
 ### oneshot_prompt.py
 
@@ -52,13 +52,13 @@ Capability `oneshot_prompt`: one tool-free agy completion (storm ch 01 §4.7, ch
 
 Antigravity (agy) on-disk path constants. Functions: `transcript_path`, `conversation_db`.
 
-[`services/cowork_agent/adapters/antigravity/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/paths.py) · code · 2458 bytes
+[`services/cowork_agent/adapters/antigravity/paths.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/paths.py) · code · 2501 bytes
 
 ### providers_status.py
 
 Antigravity (agy) providers-status adapter. Functions: `get_providers_status`.
 
-[`services/cowork_agent/adapters/antigravity/providers_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/providers_status.py) · code · 2190 bytes
+[`services/cowork_agent/adapters/antigravity/providers_status.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/providers_status.py) · code · 2228 bytes
 
 ### sessions.py
 
@@ -91,4 +91,4 @@ emits normalised activity events. Classes: `Source`.
 
 [`services/cowork_agent/adapters/antigravity/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/visualizer_source.py) · code · 7203 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

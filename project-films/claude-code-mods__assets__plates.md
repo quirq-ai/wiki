@@ -34,4 +34,4 @@ executable source.
 
 [`claude-code-mods/assets/plates/safe.svg`](https://github.com/quirq-ai/project-films/blob/main/claude-code-mods/assets/plates/safe.svg) · code · 9078 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -34,4 +34,4 @@ app/<id> to exactly that tree.
 
 [`scripts/sources.mjs`](https://github.com/quirq-ai/euler/blob/main/scripts/sources.mjs) · code · 12970 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

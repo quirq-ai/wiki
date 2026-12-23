@@ -35,7 +35,7 @@ client renders: Thinking, Narration, Activity group, Plan, Answer (and Shared fi
 B3's `share` event brings). Classes: `Streams`, `Out`, `_Row`, `_Block`, `_Appended`,
 `_Thinking`, `TurnPresenter`. Functions: `present`.
 
-[`services/cowork_agent/storm/stream/presenter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/presenter.py) · code · 32139 bytes
+[`services/cowork_agent/storm/stream/presenter.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/presenter.py) · code · 32376 bytes
 
 ### replay.py
 
@@ -66,6 +66,6 @@ from the tool `kind` the runtime supplies (ch 01 §5.3), the same for every CLI.
 `Wording`. Functions: `row_line`, `pending_line`, `group_header`, `thinking_header`,
 `plan_header`, `human_size`, `shared_header`.
 
-[`services/cowork_agent/storm/stream/wording.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/wording.py) · code · 7043 bytes
+[`services/cowork_agent/storm/stream/wording.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/wording.py) · code · 7160 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

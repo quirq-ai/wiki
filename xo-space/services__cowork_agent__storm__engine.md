@@ -39,7 +39,7 @@ Build API and conversation tool rows from the same model catalog. Functions: `la
 
 """The session engine: runs every storm session end to end (design ch 07).
 
-[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 140519 bytes
+[`services/cowork_agent/storm/engine/engine.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/engine.py) · code · 141202 bytes
 
 ### model.py
 
@@ -56,7 +56,7 @@ Where a session stands: its project, the policy's `Places` and `SessionRef`, and
 project session-index row observation reads. Classes: `Project`. Functions: `project_of`,
 `policy_view`, `write_index_row`.
 
-[`services/cowork_agent/storm/engine/places.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/places.py) · code · 3595 bytes
+[`services/cowork_agent/storm/engine/places.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/places.py) · code · 3744 bytes
 
 ### ports.py
 
@@ -99,4 +99,4 @@ A `SessionSpec as the store keeps it (sessions.spec`), and back. Functions:
 
 [`services/cowork_agent/storm/engine/specs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/engine/specs.py) · code · 2857 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

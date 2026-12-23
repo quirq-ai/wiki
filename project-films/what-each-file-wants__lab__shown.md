@@ -123,4 +123,4 @@ blobs.
 
 [`what-each-file-wants/lab/shown/words.zip`](https://github.com/quirq-ai/project-films/blob/main/what-each-file-wants/lab/shown/words.zip) · binary · 4507 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -75,4 +75,4 @@ saved in the chat as text. Notable exports: `VoiceMode`, `SavedTurn`.
 
 [`src/components/Voice.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Voice.tsx) · code · 11770 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

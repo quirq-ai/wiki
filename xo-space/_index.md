@@ -8,8 +8,8 @@ Build, observe and measure agentic work — locally, across every coding agent y
 - [Activity history](../_activity/repos/xo-space.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-21T16:11:02Z`
-- Snapshot SHA: `66c93482047c`
+- Last push: `2026-12-23T12:17:56Z`
+- Snapshot SHA: `03fc202f768c`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -24,6 +24,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `.agents/skills/debugger` | 1 | [.agents__skills__debugger.md](.agents__skills__debugger.md) |
 | `.agents/skills/default` | 1 | [.agents__skills__default.md](.agents__skills__default.md) |
 | `.agents/skills/reviewer` | 1 | [.agents__skills__reviewer.md](.agents__skills__reviewer.md) |
+| `.agents/skills/xo-deploy` | 1 | [.agents__skills__xo-deploy.md](.agents__skills__xo-deploy.md) |
 | `.claude-plugin` | 1 | [.claude-plugin.md](.claude-plugin.md) |
 | `.github` | 1 | [.github.md](.github.md) |
 | `.github/ISSUE_TEMPLATE` | 4 | [.github__ISSUE_TEMPLATE.md](.github__ISSUE_TEMPLATE.md) |
@@ -68,7 +69,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `routers` | 10 | [routers.md](routers.md) |
 | `routers/auth` | 2 | [routers__auth.md](routers__auth.md) |
 | `routers/cowork_agent` | 21 | [routers__cowork_agent.md](routers__cowork_agent.md) |
-| `routers/cowork_agent/bff` | 20 | [routers__cowork_agent__bff.md](routers__cowork_agent__bff.md) |
+| `routers/cowork_agent/bff` | 21 | [routers__cowork_agent__bff.md](routers__cowork_agent__bff.md) |
 | `routers/cowork_agent/connectors` | 9 | [routers__cowork_agent__connectors.md](routers__cowork_agent__connectors.md) |
 | `routers/cowork_agent/coworker` | 5 | [routers__cowork_agent__coworker.md](routers__cowork_agent__coworker.md) |
 | `routers/cowork_agent/runtimes` | 3 | [routers__cowork_agent__runtimes.md](routers__cowork_agent__runtimes.md) |
@@ -120,8 +121,8 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `services/cowork_agent/project_template` | 1 | [services__cowork_agent__project_template.md](services__cowork_agent__project_template.md) |
 | `services/cowork_agent/registry` | 6 | [services__cowork_agent__registry.md](services__cowork_agent__registry.md) |
 | `services/cowork_agent/storm` | 13 | [services__cowork_agent__storm.md](services__cowork_agent__storm.md) |
-| `services/cowork_agent/storm/chats` | 26 | [services__cowork_agent__storm__chats.md](services__cowork_agent__storm__chats.md) |
-| `services/cowork_agent/storm/comms` | 13 | [services__cowork_agent__storm__comms.md](services__cowork_agent__storm__comms.md) |
+| `services/cowork_agent/storm/chats` | 27 | [services__cowork_agent__storm__chats.md](services__cowork_agent__storm__chats.md) |
+| `services/cowork_agent/storm/comms` | 14 | [services__cowork_agent__storm__comms.md](services__cowork_agent__storm__comms.md) |
 | `services/cowork_agent/storm/control` | 5 | [services__cowork_agent__storm__control.md](services__cowork_agent__storm__control.md) |
 | `services/cowork_agent/storm/engine` | 12 | [services__cowork_agent__storm__engine.md](services__cowork_agent__storm__engine.md) |
 | `services/cowork_agent/storm/jobs` | 4 | [services__cowork_agent__storm__jobs.md](services__cowork_agent__storm__jobs.md) |
@@ -147,6 +148,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `services/decision_models/levanto` | 2 | [services__decision_models__levanto.md](services__decision_models__levanto.md) |
 | `services/doctor` | 15 | [services__doctor.md](services__doctor.md) |
 | `services/inbox` | 4 | [services__inbox.md](services__inbox.md) |
+| `services/launchpad` | 6 | [services__launchpad.md](services__launchpad.md) |
 | `services/project_files` | 13 | [services__project_files.md](services__project_files.md) |
 | `services/runtime_lifecycle` | 9 | [services__runtime_lifecycle.md](services__runtime_lifecycle.md) |
 | `services/storage` | 8 | [services__storage.md](services__storage.md) |
@@ -163,7 +165,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `space_ui/js` | 1 | [space_ui__js.md](space_ui__js.md) |
 | `space_ui/js/core` | 30 | [space_ui__js__core.md](space_ui__js__core.md) |
 | `space_ui/js/views` | 22 | [space_ui__js__views.md](space_ui__js__views.md) |
-| `tests` | 313 | [tests.md](tests.md) |
+| `tests` | 314 | [tests.md](tests.md) |
 | `tests/fakes` | 5 | [tests__fakes.md](tests__fakes.md) |
 | `tests/fakes/agy` | 2 | [tests__fakes__agy.md](tests__fakes__agy.md) |
 | `tests/fakes/claude` | 1 | [tests__fakes__claude.md](tests__fakes__claude.md) |
@@ -210,7 +212,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests/fixtures/quirq-state/sharing` | 1 | [tests__fixtures__quirq-state__sharing.md](tests__fixtures__quirq-state__sharing.md) |
 | `tests/fixtures/quirq-state/sharing/removed` | 1 | [tests__fixtures__quirq-state__sharing__removed.md](tests__fixtures__quirq-state__sharing__removed.md) |
 | `tests/fixtures/quirq-state/usage` | 1 | [tests__fixtures__quirq-state__usage.md](tests__fixtures__quirq-state__usage.md) |
-| `tests/fixtures/storm` | 2 | [tests__fixtures__storm.md](tests__fixtures__storm.md) |
+| `tests/fixtures/storm` | 3 | [tests__fixtures__storm.md](tests__fixtures__storm.md) |
 | `tests/fixtures/xo-project` | 1 | [tests__fixtures__xo-project.md](tests__fixtures__xo-project.md) |
 | `tests/fixtures/xo-project/.xo` | 4 | [tests__fixtures__xo-project__.xo.md](tests__fixtures__xo-project__.xo.md) |
 | `tests/golden` | 1 | [tests__golden.md](tests__golden.md) |
@@ -220,4 +222,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `utils` | 6 | [utils.md](utils.md) |
 | `utils/commands` | 2 | [utils__commands.md](utils__commands.md) |
 
-_Generated 2026-12-22 13:04 UTC._
+_Generated 2026-12-23 12:48 UTC._

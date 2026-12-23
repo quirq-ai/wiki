@@ -178,4 +178,4 @@ Notable exports: `heronArt`, `worldCss`, `world`, `card`, `small`, `wagon`, `not
 
 [`gh-cli/src/scenes/_world.mjs`](https://github.com/quirq-ai/project-films/blob/main/gh-cli/src/scenes/_world.mjs) · code · 12695 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

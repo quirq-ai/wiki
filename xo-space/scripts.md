@@ -19,7 +19,7 @@ disagree. Shebang `#!/usr/bin/env bash`. Functions: `compare`.
 Route-parity guard for the agent-modular broker. Runnable as a script via `if __name__ ==
 '__main__'`. Functions: `discover_agents`, `is_runtime`, `probe`, `main`.
 
-[`scripts/check_route_parity.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/check_route_parity.py) · code · 6047 bytes
+[`scripts/check_route_parity.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/check_route_parity.py) · code · 6476 bytes
 
 ### command_log_expand.py
 
@@ -74,4 +74,4 @@ __name__ == '__main__'`. Functions: `backup`, `facts`, `checks`, `open_copy`, `r
 
 [`scripts/storm_rehearse_upgrade.py`](https://github.com/quirq-ai/xo-space/blob/main/scripts/storm_rehearse_upgrade.py) · code · 7501 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

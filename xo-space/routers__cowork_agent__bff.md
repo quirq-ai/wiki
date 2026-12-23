@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 BFF (Backend-for-Frontend) layer.
 
-[`routers/cowork_agent/bff/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/__init__.py) · code · 1479 bytes
+[`routers/cowork_agent/bff/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/__init__.py) · code · 1542 bytes
 
 ### _native_usage_views.py
 
@@ -54,6 +54,16 @@ Polling drawer). Defines the `router` application object. HTTP routes: `GET
 /api/connections/{toolkit}/account`, and 1 more. Classes: `ConfigureBody`.
 
 [`routers/cowork_agent/bff/connections.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/connections.py) · code · 4186 bytes
+
+### deploy.py
+
+Deploying a project to XO Launchpad: the Deploy panel's routes. Defines the `router`
+application object. HTTP routes: `GET /api/deploy/flow`, `GET /api/deploy/sizes`, `GET
+/api/deploy/{project}/check`, `GET /api/deploy/{project}/preflight`, `POST
+/api/deploy/{project}`, `DELETE /api/deploy/{project}`, and 5 more. Classes:
+`DeployRequest`, `LinkRequest`, `AgentRequest`.
+
+[`routers/cowork_agent/bff/deploy.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/deploy.py) · code · 10496 bytes
 
 ### errors.py
 
@@ -171,4 +181,4 @@ projects/{project_id}/download`, `GET /api/xo-projects/{project_id}/file-history
 
 [`routers/cowork_agent/bff/xo_projects.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/bff/xo_projects.py) · code · 26016 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

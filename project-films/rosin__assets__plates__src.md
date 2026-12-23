@@ -64,4 +64,4 @@ at 1,500; lowpass 6 kHz), then 0.85 dry plus a 2.6 s reverb at 0.32, and a compr
 
 [`rosin/assets/plates/src/tone.mjs`](https://github.com/quirq-ai/project-films/blob/main/rosin/assets/plates/src/tone.mjs) · code · 11785 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

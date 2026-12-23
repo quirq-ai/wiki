@@ -153,4 +153,4 @@ blobs.
 
 [`docs/brand/xo/by-project/xo-landing-demo/public/logos/vercel.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-landing-demo/public/logos/vercel.png) · binary · 36091 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

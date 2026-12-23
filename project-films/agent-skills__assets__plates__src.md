@@ -82,4 +82,4 @@ of SKILL.md's run (SKILL.md:87-142) as numbered stations on one line.
 
 [`agent-skills/assets/plates/src/steps.mjs`](https://github.com/quirq-ai/project-films/blob/main/agent-skills/assets/plates/src/steps.mjs) · code · 1778 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

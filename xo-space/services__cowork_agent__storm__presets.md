@@ -25,7 +25,7 @@ instead of its name (ch 10 §5; §0.70, §0.90). Classes: `Intelligence`, `Prese
 
 The workspace and project coordinators (design ch 10 §4.2, §4.3). Functions: `build`.
 
-[`services/cowork_agent/storm/presets/coordinators.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/coordinators.py) · code · 2620 bytes
+[`services/cowork_agent/storm/presets/coordinators.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/coordinators.py) · code · 4047 bytes
 
 ### plain_chat.py
 
@@ -40,4 +40,4 @@ A thread, and a job run, which is a thread (design ch 10 §4.4, §4.5). Function
 
 [`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 2671 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`tests/fixtures/quirq/gate/tests/golden/quirq-settings-plan.json`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/quirq/gate/tests/golden/quirq-settings-plan.json) · code · 28 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

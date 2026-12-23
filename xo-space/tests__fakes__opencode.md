@@ -55,4 +55,4 @@ Fake local model servers over httpx's mock transport. Classes: `Servers`. Functi
 
 [`tests/fakes/opencode/servers.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/opencode/servers.py) · code · 1716 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

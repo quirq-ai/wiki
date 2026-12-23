@@ -21,6 +21,6 @@ XO's agy MCP relay: agy starts it as a stdio MCP server, one per name XO mounts
 socket. Runnable as a script via `if __name__ == '__main__'`. Functions: `write`, `inert`,
 `relay`, `main`.
 
-[`services/cowork_agent/adapters/antigravity/runtime/plugin/xo_agy_mcp.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/plugin/xo_agy_mcp.py) · code · 3108 bytes
+[`services/cowork_agent/adapters/antigravity/runtime/plugin/xo_agy_mcp.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/runtime/plugin/xo_agy_mcp.py) · code · 3456 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

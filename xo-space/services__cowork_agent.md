@@ -122,7 +122,7 @@ Bundled-skill installer. Classes: `SkillCopyRefused`. Functions: `install_xo_ski
 `link_global_skill`, `inside`, `canonical_dir`, `link_project_skill`, `check_copyable`,
 `copy_skill`.
 
-[`services/cowork_agent/skill_installer.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_installer.py) · code · 12975 bytes
+[`services/cowork_agent/skill_installer.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/skill_installer.py) · code · 13048 bytes
 
 ### skill_inventory.py
 
@@ -145,4 +145,4 @@ Quirq machine-local UI/installation state. Functions: `get_state`, `update_state
 
 [`services/cowork_agent/xo_cowork_state.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/xo_cowork_state.py) · code · 2499 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

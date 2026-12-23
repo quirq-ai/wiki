@@ -115,4 +115,4 @@ callouts. clip(): a real recorded clip in a mount.
 
 [`cricket/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/cricket/src/scenes/_kit.mjs) · code · 3518 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

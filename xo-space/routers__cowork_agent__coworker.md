@@ -41,7 +41,7 @@ application object. HTTP routes: `GET /api/coworker/updates/status`, `POST
 /api/coworker/updates/apply`, `GET /api/coworker/updates/runs/latest`. Classes: `ApplyBody`.
 Functions: `update_status`, `update_apply`, `update_latest_run`.
 
-[`routers/cowork_agent/coworker/updates.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/updates.py) · code · 2707 bytes
+[`routers/cowork_agent/coworker/updates.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/updates.py) · code · 2817 bytes
 
 ### versions.py
 
@@ -51,4 +51,4 @@ GET /api/coworker/xo-projects/{project_id}/version: one project file's bytes at 
 
 [`routers/cowork_agent/coworker/versions.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/coworker/versions.py) · code · 4873 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

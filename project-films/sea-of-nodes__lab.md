@@ -46,4 +46,4 @@ Functions: `behind`.
 
 [`sea-of-nodes/lab/sea.py`](https://github.com/quirq-ai/project-films/blob/main/sea-of-nodes/lab/sea.py) · code · 2000 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

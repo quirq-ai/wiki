@@ -18,8 +18,8 @@ in its manifest). Functions: `find_binary`, `landed`, `account`, `workspace`, `l
 
 OpenCode's saved logins, read from its own database without ever selecting the credential
 value. Classes: `Login`. Functions: `db_path`, `read_only_uri`, `stamp`, `active_logins`,
-`saved_logins`.
+`read_active`, `saved_logins`.
 
-[`services/cowork_agent/adapters/opencode/lifecycle/logins.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/lifecycle/logins.py) · code · 2189 bytes
+[`services/cowork_agent/adapters/opencode/lifecycle/logins.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/lifecycle/logins.py) · code · 2436 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

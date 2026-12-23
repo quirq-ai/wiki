@@ -12,7 +12,7 @@ The claude_code runtime: storm's contract (`adapters/contract.py`) on Claude Cod
 json control protocol (storm ch 02). Classes: `_Executor`, `ClaudeRuntime`. Functions:
 `runtime`. Built with FastAPI.
 
-[`services/cowork_agent/adapters/claude_code/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/__init__.py) · code · 13954 bytes
+[`services/cowork_agent/adapters/claude_code/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/__init__.py) · code · 14017 bytes
 
 ### account.py
 
@@ -28,14 +28,14 @@ The `claude` command line for one session, and the files it reads (storm ch 02 �
 Classes: `RunFiles`. Functions: `claude_mode`, `permission_mode`, `credential_ask_rules`,
 `tool_rules`, `is_comms`, `mcp_config`, `settings`, `system_text`, and 4 more.
 
-[`services/cowork_agent/adapters/claude_code/runtime/command.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/command.py) · code · 12417 bytes
+[`services/cowork_agent/adapters/claude_code/runtime/command.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/command.py) · code · 12974 bytes
 
 ### env.py
 
 The env one `claude` session runs with, built from scratch at spawn time (storm ch 02 §2.2,
 ch 16 §1). Functions: `mcp_var_names`, `session_env`.
 
-[`services/cowork_agent/adapters/claude_code/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/env.py) · code · 4011 bytes
+[`services/cowork_agent/adapters/claude_code/runtime/env.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/env.py) · code · 4061 bytes
 
 ### probe.py
 
@@ -51,14 +51,14 @@ Model-free questions to the claude CLI (storm ch 02 §7): its version, its login
 One claude session: a long-lived stream-json control-protocol process (storm ch 02 §1–§4).
 Classes: `ClaudeSession`. Functions: `_now`, `_cancel_and_wait`, `_content_blocks`.
 
-[`services/cowork_agent/adapters/claude_code/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/session.py) · code · 43334 bytes
+[`services/cowork_agent/adapters/claude_code/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/session.py) · code · 43644 bytes
 
 ### support.py
 
 What the claude runtime supports: `check(spec)` (storm ch 01 §6) and the feature list (ch 01
 §4.8, ch 02 §8). Functions: `check`, `features`.
 
-[`services/cowork_agent/adapters/claude_code/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/support.py) · code · 13920 bytes
+[`services/cowork_agent/adapters/claude_code/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/support.py) · code · 13932 bytes
 
 ### tools.py
 
@@ -90,4 +90,4 @@ claude's stream-json output as contract events (storm ch 02 §4.3–§5). Classe
 
 [`services/cowork_agent/adapters/claude_code/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/runtime/wire.py) · code · 45929 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

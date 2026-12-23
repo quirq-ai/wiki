@@ -22,4 +22,4 @@ blobs.
 
 [`public/images/system-local.png`](https://github.com/quirq-ai/docs/blob/main/public/images/system-local.png) · binary · 1928542 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

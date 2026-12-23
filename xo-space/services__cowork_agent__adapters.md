@@ -32,7 +32,7 @@ The runtime contract: the one interface storm's core runs any session through. C
 `SystemPrompt`, `ToolPolicy`, `PermissionPolicy`, `CliLimits`, `McpServer`, `HostTool`,
 `AgentDef`, `SessionSpec`, and 60 more. Functions: `effort_id_ok`, `merged_efforts`.
 
-[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 38234 bytes
+[`services/cowork_agent/adapters/contract.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/contract.py) · code · 38520 bytes
 
 ### describe_once.py
 
@@ -78,4 +78,4 @@ Functions: `resolve_tz`, `empty_tokens`, `date_from_ms`, `window_zone`, `window_
 
 [`services/cowork_agent/adapters/usage_common.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/usage_common.py) · code · 35499 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

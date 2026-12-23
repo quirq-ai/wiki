@@ -74,4 +74,4 @@ exposed to the internet, and every connection is identity-checked.
 
 [`README.md`](https://github.com/quirq-ai/lan/blob/main/README.md) · code · 2434 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:47 UTC from `main`._

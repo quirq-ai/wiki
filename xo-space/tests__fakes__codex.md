@@ -14,4 +14,4 @@ Functions: `version`, `call`, `refuse`, `notify`, `handshake`, `thread`, `thread
 
 [`tests/fakes/codex/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/codex/__init__.py) · code · 15420 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

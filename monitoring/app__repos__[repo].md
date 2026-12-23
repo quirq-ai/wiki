@@ -16,4 +16,4 @@ APIs).
 
 [`app/repos/[repo]/page.tsx`](https://github.com/quirq-ai/monitoring/blob/main/app/repos/[repo]/page.tsx) · code · 9967 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:47 UTC from `main`._

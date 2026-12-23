@@ -81,4 +81,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `test` | 1 | [test.md](test.md) |
 | `vendor` | 2 | [vendor.md](vendor.md) |
 
-_Generated 2026-12-22 13:03 UTC._
+_Generated 2026-12-23 12:47 UTC._

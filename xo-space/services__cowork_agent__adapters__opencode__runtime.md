@@ -9,9 +9,9 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### __init__.py
 
 OpenCode over ACP (opencode acp), with XO's plugin and gate in front of its tool calls.
-Classes: `OpencodeRuntime`. Functions: `role_file`, `runtime`.
+Classes: `OpencodeRuntime`. Functions: `config_fingerprint`, `role_file`, `runtime`.
 
-[`services/cowork_agent/adapters/opencode/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/__init__.py) · code · 9745 bytes
+[`services/cowork_agent/adapters/opencode/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/__init__.py) · code · 11425 bytes
 
 ### config.py
 
@@ -47,15 +47,15 @@ OpenCode's own API. Functions: `snapshot`, `read`.
 OpenCode's model list: a short-lived ACP session with no plugin and no prompt, deleted
 again. Functions: `option`, `effort_options`, `models`.
 
-[`services/cowork_agent/adapters/opencode/runtime/probe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/probe.py) · code · 4883 bytes
+[`services/cowork_agent/adapters/opencode/runtime/probe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/probe.py) · code · 5490 bytes
 
 ### session.py
 
 OpenCode over ACP: the gate's calls decided here, and its permission requests answered by
-mode. Classes: `_Run`, `_Injected`, `_Wire`, `OpencodeSession`. Functions: `acp_usage`,
-`elicit`, `steer`.
+mode. Classes: `_Run`, `_Injected`, `_Wire`, `OpencodeSession`. Functions: `api_failure`,
+`retry_notice`, `acp_usage`, `elicit`, `steer`.
 
-[`services/cowork_agent/adapters/opencode/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/session.py) · code · 28270 bytes
+[`services/cowork_agent/adapters/opencode/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/session.py) · code · 30157 bytes
 
 ### support.py
 
@@ -71,4 +71,4 @@ OpenCode's tool calls (the gate's evaluate messages) as XO's permission requests
 
 [`services/cowork_agent/adapters/opencode/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/tools.py) · code · 5654 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

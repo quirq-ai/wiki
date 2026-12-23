@@ -43,11 +43,11 @@ read (mixed-runtime plan, step 3). Classes: `Health`. Functions: `check`, `descr
 
 ### made.py
 
-What a chat's threads made (shared or written files, reply links, branches), one `made` row
-each. Classes: `MadeRefused`, `Made`. Functions: `current`, `item_id`, `shared_path`,
-`file_id`, `links`, `address`. Contains tests.
+What a chat's threads handed the owner on purpose, one `made` row each. Classes:
+`MadeRefused`, `Made`. Functions: `current`, `item_id`, `shared_path`, `file_id`, `link_id`,
+`is_code`, `links`, `write_items`, and 3 more. Contains tests.
 
-[`services/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/made.py) · code · 24478 bytes
+[`services/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/made.py) · code · 31788 bytes
 
 ### notices.py
 
@@ -105,4 +105,4 @@ W6). Classes: `TimerLoop`. Functions: `_release`, `_processes`.
 
 [`services/cowork_agent/storm/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/timers.py) · code · 17806 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

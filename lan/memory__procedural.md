@@ -13,4 +13,4 @@ how-to knowledge. Read only via the skill-finder subagent.
 
 [`memory/procedural/README.md`](https://github.com/quirq-ai/lan/blob/main/memory/procedural/README.md) · code · 1219 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:47 UTC from `main`._

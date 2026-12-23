@@ -38,4 +38,4 @@ blobs.
 
 [`docs/brand/xo/by-type/videos/xo-main__demo-video.mp4`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/videos/xo-main__demo-video.mp4) · binary · 8556000 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

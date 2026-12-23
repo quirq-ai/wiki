@@ -144,4 +144,4 @@ and one straight wire is left.
 
 [`coder/assets/plates/src/wires.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/assets/plates/src/wires.mjs) · code · 8407 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -13,4 +13,4 @@ import React from 'react' import { useWindowLayoutAttributes } from
 
 [`src/components/AppContainer/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/AppContainer/index.tsx) · code · 908 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

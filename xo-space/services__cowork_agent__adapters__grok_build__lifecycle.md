@@ -9,10 +9,10 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### __init__.py
 
 grok's lifecycle (the `lifecycle` capability): where its CLI is, its login check and its
-sign-in. Functions: `find_binary`, `authenticated`, `decided`, `login_files`, `own_login`,
-`signed_in_email`, `auth_url`.
+sign-in. Functions: `find_binary`, `authenticated`, `decided`, `login_files`,
+`login_fingerprint`, `own_login`, `signed_in_email`, `auth_url`.
 
-[`services/cowork_agent/adapters/grok_build/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/lifecycle/__init__.py) · code · 5376 bytes
+[`services/cowork_agent/adapters/grok_build/lifecycle/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/lifecycle/__init__.py) · code · 6334 bytes
 
 ### sign_out.py
 
@@ -21,4 +21,4 @@ __name__ == '__main__'`. Functions: `main`.
 
 [`services/cowork_agent/adapters/grok_build/lifecycle/sign_out.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/lifecycle/sign_out.py) · code · 580 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

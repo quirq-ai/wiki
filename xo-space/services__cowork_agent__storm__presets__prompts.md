@@ -12,7 +12,7 @@ Markdown document `project_coordinator.md`. You are the coordinator of one proje
 Space: one long-running chat with the project's owner. You see only this project; for
 anything outside it, use ask with to "workspace".
 
-[`services/cowork_agent/storm/presets/prompts/project_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/project_coordinator.md) · code · 7605 bytes
+[`services/cowork_agent/storm/presets/prompts/project_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/project_coordinator.md) · code · 8105 bytes
 
 ### thread.md
 
@@ -23,10 +23,12 @@ own working folder (usually your own git worktree, on your own branch).
 
 ### workspace_coordinator.md
 
-Markdown document `workspace_coordinator.md`. You are the workspace coordinator of XO Space:
-one long-running chat with the owner of this workspace, whose folder holds one sub-folder
-per project.
+Markdown document `workspace_coordinator.md`. You are the workspace coordinator of XO Space.
+You run this Space for its owner: the owner talks to you, and you answer them, organize the
+workspace and direct the work in every project. Your working folder is the workspace, with
+one sub-folder per project; your file, shell and web tools work there and beyond it, as the
+owner's machine allows.
 
-[`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 6176 bytes
+[`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 8113 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

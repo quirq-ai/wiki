@@ -45,4 +45,4 @@ Functions: `not_found`, `bytes_at_commit`.
 
 [`services/coworker/versions.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/versions.py) · code · 4951 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

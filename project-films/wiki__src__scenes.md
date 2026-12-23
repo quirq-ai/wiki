@@ -131,4 +131,4 @@ places, in the film's ink instead of its grey gradient, so it can draw itself on
 
 [`wiki/src/scenes/_wiki.mjs`](https://github.com/quirq-ai/project-films/blob/main/wiki/src/scenes/_wiki.mjs) · code · 3157 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

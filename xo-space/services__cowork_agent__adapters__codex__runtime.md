@@ -42,7 +42,7 @@ The app-server parameters for one session (storm ch 03 §3.2, §4). Functions:
 `thread_permissions`, `turn_permissions`, `is_comms`, `mcp_servers`, `instructions`,
 `web_search`, `thread_params`, `resume_params`, and 4 more.
 
-[`services/cowork_agent/adapters/codex/runtime/params.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/params.py) · code · 11463 bytes
+[`services/cowork_agent/adapters/codex/runtime/params.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/params.py) · code · 11455 bytes
 
 ### rpc.py
 
@@ -58,14 +58,14 @@ and its sub-agents' threads (storm ch 03 §1–§5; one process per session, own
 so the engine sees codex exactly as it sees claude). Classes: `CodexSession`. Functions:
 `_now`, `_native`, `_elicited_tool`, `_refusal`, `_cancel_and_wait`.
 
-[`services/cowork_agent/adapters/codex/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/session.py) · code · 56654 bytes
+[`services/cowork_agent/adapters/codex/runtime/session.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/session.py) · code · 56963 bytes
 
 ### support.py
 
 What the codex runtime supports: `check(spec)` (storm ch 01 §6) and the feature list (ch 01
 §4.8, ch 03 §2–§10). Functions: `check`, `features`.
 
-[`services/cowork_agent/adapters/codex/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/support.py) · code · 14156 bytes
+[`services/cowork_agent/adapters/codex/runtime/support.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/support.py) · code · 14248 bytes
 
 ### tools.py
 
@@ -90,4 +90,4 @@ codex's app-server notifications as contract events (storm ch 03 §5, §8). Clas
 
 [`services/cowork_agent/adapters/codex/runtime/wire.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/runtime/wire.py) · code · 49274 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

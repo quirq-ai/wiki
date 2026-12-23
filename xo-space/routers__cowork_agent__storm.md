@@ -62,10 +62,10 @@ Classes: `Held`, `Lifted`, `PaidMode`. Functions: `list_intents`, `stop`, `pause
 What a chat's threads made (v2; `services/cowork_agent/storm/made.py`) Defines the `router`
 application object. HTTP routes: `GET /api/chat/chats/{chat_id}/made`, `PUT
 /api/chat/chats/{chat_id}/made/{made_id}/pin`, `DELETE
-/api/chat/chats/{chat_id}/made/{made_id}/pin`. Functions: `list_made`, `pin_made`,
-`unpin_made`.
+/api/chat/chats/{chat_id}/made/{made_id}/pin`, `DELETE
+/api/chat/chats/{chat_id}/made/{made_id}`.
 
-[`routers/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/made.py) · code · 2490 bytes
+[`routers/cowork_agent/storm/made.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/made.py) · code · 3118 bytes
 
 ### personas.py
 
@@ -165,6 +165,6 @@ routes: `GET /api/chat/worktrees`, `POST /api/chat/worktrees/{chat_id}/{thread_t
 `DELETE /api/chat/worktrees/{chat_id}/{thread_ts}`. Functions: `list_worktrees`,
 `check_worktree`, `remove_worktree`.
 
-[`routers/cowork_agent/storm/worktrees.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/worktrees.py) · code · 3295 bytes
+[`routers/cowork_agent/storm/worktrees.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/storm/worktrees.py) · code · 3362 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -20,4 +20,11 @@ data consumed by the surrounding app or tooling.
 
 [`tests/fixtures/storm/policy-corpus.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/storm/policy-corpus.json) · code · 50667 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+### workspace_messages.json
+
+JSON document `workspace_messages.json` whose top-level keys are `about`, `projects`,
+`messages`. Structured data consumed by the surrounding app or tooling.
+
+[`tests/fixtures/storm/workspace_messages.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/storm/workspace_messages.json) · code · 2398 bytes
+
+_Generated 2026-12-23 12:48 UTC from `main`._

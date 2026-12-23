@@ -24,7 +24,7 @@ Moved to services.git_safe; this import path stays valid.
 Storm's worktrees in the engine's life (design ch 13 §2, §4–§6). Classes: `WouldLoseWork`,
 `NotFound`, `CheckTimeout`, `Worktrees`. Functions: `current`.
 
-[`services/cowork_agent/storm/worktrees/service.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/service.py) · code · 41712 bytes
+[`services/cowork_agent/storm/worktrees/service.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/service.py) · code · 42053 bytes
 
 ### state.py
 
@@ -38,7 +38,7 @@ A thread branch's git state, as a person catching up reads it (v2). Functions: `
 Keeping each thread's git state in the store, so a read never runs git. Classes: `_Mark`,
 `Tracker`. Functions: `pr_due`, `ttl`.
 
-[`services/cowork_agent/storm/worktrees/tracking.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/tracking.py) · code · 22514 bytes
+[`services/cowork_agent/storm/worktrees/tracking.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/tracking.py) · code · 22697 bytes
 
 ### trees.py
 
@@ -47,6 +47,6 @@ A thread's git worktree on disk, its whole life (design ch 13 §1–§6). Classe
 `worktrees_root`, `tree_path`, `thread_of`, `lock_for`, `snapshot`, `find`, `ensure`, and 7
 more. Contains tests.
 
-[`services/cowork_agent/storm/worktrees/trees.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/trees.py) · code · 31339 bytes
+[`services/cowork_agent/storm/worktrees/trees.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/worktrees/trees.py) · code · 31318 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

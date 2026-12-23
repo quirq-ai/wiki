@@ -94,7 +94,7 @@ The review queue: everything only the person can settle (design ch 15 §5–§9;
 ch 11 §10). Classes: `Conversation`, `ReviewQueue`. Functions: `boot`, `shutdown`,
 `current`.
 
-[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 41530 bytes
+[`services/cowork_agent/storm/review/queue.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/queue.py) · code · 42483 bytes
 
 ### rule_store.py
 
@@ -127,4 +127,4 @@ A small shell parser for the policy engine (design ch 15 §2.1; decision §0.61)
 
 [`services/cowork_agent/storm/review/tiers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/review/tiers.py) · code · 92984 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

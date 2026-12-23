@@ -48,4 +48,4 @@ Window; hasErrors: boolean; agent?: string | null } Notable exports: `applyFilte
 
 [`dashboard/src/features/sessions/filters.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/sessions/filters.ts) · code · 1089 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

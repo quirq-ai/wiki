@@ -1541,4 +1541,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `xo/src/scenes` | 13 | [xo__src__scenes.md](xo__src__scenes.md) |
 | `xo/src/themes` | 3 | [xo__src__themes.md](xo__src__themes.md) |
 
-_Generated 2026-12-22 13:04 UTC._
+_Generated 2026-12-23 12:48 UTC._

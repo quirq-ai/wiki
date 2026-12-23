@@ -42,4 +42,4 @@ Functions: `run_foreground`.
 
 [`python/argus/daemon/service.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/daemon/service.py) · code · 2707 bytes
 
-_Generated 2026-12-22 13:02 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

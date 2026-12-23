@@ -13,4 +13,4 @@ The names to make ahead of time, one page each. Notable exports: `generateStatic
 
 [`nextjs-routing/lab/site/app/stars/[name]/page.js`](https://github.com/quirq-ai/project-films/blob/main/nextjs-routing/lab/site/app/stars/[name]/page.js) · code · 757 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

@@ -27,4 +27,4 @@ self.__SSG_MANIFEST=new Set([]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
 
 [`out/_next/static/qq-setup/_ssgManifest.js`](https://github.com/quirq-ai/setup/blob/main/out/_next/static/qq-setup/_ssgManifest.js) · code · 80 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

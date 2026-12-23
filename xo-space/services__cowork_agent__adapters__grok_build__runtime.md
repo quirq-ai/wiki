@@ -12,7 +12,7 @@ grok over ACP (`grok agent stdio`), checked live on 11-27 with its subscription 
 tool names, its question request and its mid-turn messages are its own additions to ACP,
 declared here. Classes: `GrokRuntime`. Functions: `runtime`.
 
-[`services/cowork_agent/adapters/grok_build/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/runtime/__init__.py) · code · 7408 bytes
+[`services/cowork_agent/adapters/grok_build/runtime/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/runtime/__init__.py) · code · 9039 bytes
 
 ### model_probe.py
 
@@ -21,4 +21,4 @@ again. Functions: `models_from`, `models`.
 
 [`services/cowork_agent/adapters/grok_build/runtime/model_probe.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/grok_build/runtime/model_probe.py) · code · 3312 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._

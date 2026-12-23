@@ -143,4 +143,4 @@ renders conversations, collections, feeds, documents and previews exactly as ope
 
 [`module/src/workspace.ts`](https://github.com/quirq-ai/hub/blob/main/module/src/workspace.ts) · code · 35902 bytes
 
-_Generated 2026-12-22 13:03 UTC from `main`._
+_Generated 2026-12-23 12:46 UTC from `main`._

@@ -12,7 +12,7 @@ Settings > Updates in the coworker UI: check the installed xo-space and xo-cowor
 a branch of their GitHub repositories, and update both. Functions: `running`, `status`,
 `apply`, `latest_run`.
 
-[`services/coworker/updates/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/__init__.py) · code · 7006 bytes
+[`services/coworker/updates/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/__init__.py) · code · 7117 bytes
 
 ### runner.sh
 
@@ -22,6 +22,6 @@ Updates) in its own session, so it outlives the backend it restarts; it can also
 hand Shebang `#!/usr/bin/env bash`. Functions: `state`, `finish`, `before`, `after`, `git_`,
 `differs`, `listener`, `stop`, `serving`, `up`.
 
-[`services/coworker/updates/runner.sh`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/runner.sh) · code · 8659 bytes
+[`services/coworker/updates/runner.sh`](https://github.com/quirq-ai/xo-space/blob/main/services/coworker/updates/runner.sh) · code · 9322 bytes
 
-_Generated 2026-12-22 13:04 UTC from `main`._
+_Generated 2026-12-23 12:48 UTC from `main`._
