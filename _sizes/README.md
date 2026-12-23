@@ -2,7 +2,7 @@
 
 Files and bytes in each public repository's default branch at HEAD, measured daily from its Git tree. GitHub's size counts the whole history as stored on GitHub.
 
-**Snapshot:** 2026-12-22T14:39:19Z · **Repositories:** 61 · **Files:** 25,748 · **Size:** 3.8 GB · **On GitHub:** 3.8 GB
+**Snapshot:** 2026-12-23T14:23:26Z · **Repositories:** 61 · **Files:** 25,764 · **Size:** 3.8 GB · **On GitHub:** 3.8 GB
 
 Files are Git blobs: a symlink counts as a file sized by its target path, a Git LFS file at its pointer size, and submodules are left out. The total includes forks, archived repositories and this wiki. Private repositories are never measured; one that later turns private keeps its earlier public rows in history.jsonl and in Git history until removed with `python -m quirq_wiki sizes --forget <repo>`.
 
@@ -13,10 +13,10 @@ Files are Git blobs: a symlink counts as a file sized by its target path, a Git 
 | [project-films](https://github.com/quirq-ai/project-films) | 12,456 | 3.1 GB | 2.6 GB | main |
 | [xo-landing](https://github.com/quirq-ai/xo-landing) | 1,827 | 377.6 MB | 89.4 MB | main |
 | [innernet](https://github.com/quirq-ai/innernet) | 361 | 103.3 MB | 100.7 MB | main |
-| [wiki](https://github.com/quirq-ai/wiki) | 3,850 | 43.4 MB | 25.3 MB | main |
+| [wiki](https://github.com/quirq-ai/wiki) | 3,854 | 43.8 MB | 26.4 MB | main |
 | [quirqy](https://github.com/quirq-ai/quirqy) | 233 | 34.7 MB | 28.4 MB | quirq |
 | [docs](https://github.com/quirq-ai/docs) | 164 | 20.6 MB | 162.4 MB | main |
-| [xo-space](https://github.com/quirq-ai/xo-space) | 1,348 | 19.6 MB | 29.0 MB | main |
+| [xo-space](https://github.com/quirq-ai/xo-space) | 1,360 | 20.0 MB | 30.2 MB | main |
 | [quirq_ai](https://github.com/quirq-ai/quirq_ai) | 285 | 17.9 MB | 19.5 MB | main |
 | [quirq-orbit](https://github.com/quirq-ai/quirq-orbit) | 178 | 15.6 MB | 13.4 MB | main |
 | [argus-code](https://github.com/quirq-ai/argus-code) | 398 | 13.6 MB | 27.4 MB | main |
@@ -36,7 +36,7 @@ Files are Git blobs: a symlink counts as a file sized by its target path, a Git 
 | [.github](https://github.com/quirq-ai/.github) | 17 | 1.3 MB | 1.3 MB | main |
 | [chat](https://github.com/quirq-ai/chat) | 80 | 737.2 kB | 389.1 kB | main |
 | [quitter](https://github.com/quirq-ai/quitter) | 41 | 690.4 kB | 500.7 kB | main |
-| [test-pipelines](https://github.com/quirq-ai/test-pipelines) | 58 | 602.5 kB | 6.7 MB | main |
+| [test-pipelines](https://github.com/quirq-ai/test-pipelines) | 58 | 602.5 kB | 7.0 MB | main |
 | [minutes](https://github.com/quirq-ai/minutes) | 43 | 577.9 kB | 415.7 kB | main |
 | [book](https://github.com/quirq-ai/book) | 34 | 467.0 kB | 392.2 kB | main |
 | [infra-config](https://github.com/quirq-ai/infra-config) | 76 | 461.7 kB | 321.5 kB | main |
@@ -46,9 +46,9 @@ Files are Git blobs: a symlink counts as a file sized by its target path, a Git 
 | [agent-skills](https://github.com/quirq-ai/agent-skills) | 68 | 378.7 kB | 718.8 kB | main |
 | [quirq](https://github.com/quirq-ai/quirq) | 170 | 366.1 kB | 325.6 kB | main |
 | [liftoff](https://github.com/quirq-ai/liftoff) | 34 | 340.9 kB | 108.5 kB | main |
-| [gardener](https://github.com/quirq-ai/gardener) | 52 | 310.5 kB | 260.1 kB | main |
+| [gardener](https://github.com/quirq-ai/gardener) | 52 | 310.5 kB | 240.6 kB | main |
 | [github-activity](https://github.com/quirq-ai/github-activity) | 24 | 302.3 kB | 73.7 kB | main |
-| [release](https://github.com/quirq-ai/release) | 55 | 295.0 kB | 496.6 kB | main |
+| [release](https://github.com/quirq-ai/release) | 55 | 295.0 kB | 510.0 kB | main |
 | [vercel-activity](https://github.com/quirq-ai/vercel-activity) | 24 | 292.3 kB | 72.7 kB | main |
 | [qq](https://github.com/quirq-ai/qq) | 44 | 278.8 kB | 236.5 kB | main |
 | [sync](https://github.com/quirq-ai/sync) | 49 | 247.9 kB | 163.8 kB | main |
@@ -57,7 +57,7 @@ Files are Git blobs: a symlink counts as a file sized by its target path, a Git 
 | [galileo](https://github.com/quirq-ai/galileo) | 33 | 197.2 kB | 275.5 kB | main |
 | [cli-console](https://github.com/quirq-ai/cli-console) | 22 | 150.7 kB | 46.1 kB | main |
 | [installer](https://github.com/quirq-ai/installer) | 29 | 134.0 kB | 134.1 kB | main |
-| [perf](https://github.com/quirq-ai/perf) | 31 | 125.1 kB | 155.6 kB | main |
+| [perf](https://github.com/quirq-ai/perf) | 31 | 125.1 kB | 156.7 kB | main |
 | [toolchains](https://github.com/quirq-ai/toolchains) | 22 | 122.2 kB | 81.9 kB | main |
 | [lan](https://github.com/quirq-ai/lan) | 41 | 120.1 kB | 55.3 kB | main |
 | [launchpad](https://github.com/quirq-ai/launchpad) | 17 | 118.6 kB | 43.0 kB | main |
@@ -76,6 +76,7 @@ Files are Git blobs: a symlink counts as a file sized by its target path, a Git 
 
 | Date (UTC) | Repositories | Files | Size | On GitHub |
 | --- | ---: | ---: | ---: | ---: |
+| 2026-12-23 | 61 | 25,764 | 3.8 GB | 3.8 GB |
 | 2026-12-22 | 61 | 25,748 | 3.8 GB | 3.8 GB |
 | 2026-12-21 | 61 | 25,745 | 3.8 GB | 3.8 GB |
 | 2026-12-20 | 61 | 25,743 | 3.8 GB | 3.8 GB |
