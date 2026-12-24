@@ -139,4 +139,4 @@ import.meta.url)), }, }, test: { include: process.env.LIVE ? ["tests/live-check.
 
 [`vitest.config.ts`](https://github.com/quirq-ai/monitoring/blob/main/vitest.config.ts) · code · 567 bytes
 
-_Generated 2026-12-23 12:47 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

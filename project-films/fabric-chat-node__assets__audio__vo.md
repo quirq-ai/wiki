@@ -85,4 +85,4 @@ JSON document `meta.json` whose top-level keys are `10`, `11`, `01`, `02`, `04`,
 
 [`fabric-chat-node/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/assets/audio/vo/meta.json) · code · 19722 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

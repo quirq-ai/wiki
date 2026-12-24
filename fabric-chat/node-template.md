@@ -62,4 +62,4 @@ server.
 
 [`node-template/compose.yaml`](https://github.com/quirq-ai/fabric-chat/blob/main/node-template/compose.yaml) · code · 11605 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

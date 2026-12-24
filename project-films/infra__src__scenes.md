@@ -123,4 +123,4 @@ crop). X and Y map capture pixels to screen pixels for callouts.
 
 [`infra/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/infra/src/scenes/_kit.mjs) · code · 5309 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

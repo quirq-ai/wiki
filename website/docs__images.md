@@ -22,4 +22,4 @@ blobs.
 
 [`docs/images/home-base-light.jpg`](https://github.com/quirq-ai/website/blob/main/docs/images/home-base-light.jpg) · binary · 69870 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._

@@ -142,4 +142,4 @@ tooling.
 
 [`bash-parsing/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/bash-parsing/assets/audio/vo/meta.json) · code · 50363 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

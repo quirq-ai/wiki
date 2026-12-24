@@ -21,4 +21,4 @@ unit = 100 km. Wedge-cut globe, layers at PREM radii. Notable exports: `EarthLab
 
 [`src/earth/earthlab.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/earth/earthlab.js) · code · 4596 bytes
 
-_Generated 2026-12-23 12:48 UTC from `quirq`._
+_Generated 2026-12-24 12:53 UTC from `quirq`._

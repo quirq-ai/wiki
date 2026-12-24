@@ -69,4 +69,4 @@ Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; let pending = false.
 
 [`public/status.js`](https://github.com/quirq-ai/book/blob/main/public/status.js) · code · 2726 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

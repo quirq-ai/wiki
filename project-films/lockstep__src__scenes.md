@@ -114,4 +114,4 @@ clip (1600 x 1000, 30 fps) in a mount, cropped the same way.
 
 [`lockstep/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/lockstep/src/scenes/_mount.mjs) · code · 5227 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

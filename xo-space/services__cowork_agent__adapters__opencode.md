@@ -111,4 +111,4 @@ cursor. Classes: `Source`. Functions: `_old_cursors_file`, `_valid`.
 
 [`services/cowork_agent/adapters/opencode/visualizer_source.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/visualizer_source.py) · code · 3529 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._

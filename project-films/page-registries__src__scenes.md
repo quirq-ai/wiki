@@ -161,4 +161,4 @@ Notable exports: `without`, `PLAN`, `shoreCss`, `over`.
 
 [`page-registries/src/scenes/_shore.mjs`](https://github.com/quirq-ai/project-films/blob/main/page-registries/src/scenes/_shore.mjs) · code · 2407 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

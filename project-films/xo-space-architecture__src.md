@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`xo-space-architecture/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/src/script.mjs) · code · 3531 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

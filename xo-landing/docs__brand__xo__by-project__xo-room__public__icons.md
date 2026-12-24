@@ -97,4 +97,4 @@ or brand; not executable source.
 
 [`docs/brand/xo/by-project/xo-room/public/icons/vercel.svg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-room/public/icons/vercel.svg) · code · 225 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._

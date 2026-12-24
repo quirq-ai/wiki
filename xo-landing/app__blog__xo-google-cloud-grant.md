@@ -13,4 +13,4 @@ The grant announcement now lives on the XO × Google journey page. Notable expor
 
 [`app/blog/xo-google-cloud-grant/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/blog/xo-google-cloud-grant/page.tsx) · code · 190 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._

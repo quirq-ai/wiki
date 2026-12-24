@@ -88,4 +88,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`kurukshetra/package.json`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/package.json) · code · 781 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`claude-code-session/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/claude-code-session/src/script.mjs) · code · 3722 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

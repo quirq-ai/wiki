@@ -16,4 +16,4 @@ true)); } Notable exports: `GET`.
 
 [`src/app/api/models/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/models/route.ts) · code · 1003 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

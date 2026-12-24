@@ -79,4 +79,4 @@ to 7 and 9; w5-w7-design W6). Classes: `Timer`. Functions: `on`, `get`, `by_key`
 
 [`services/cowork_agent/storm/records/timers.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/records/timers.py) · code · 16733 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._

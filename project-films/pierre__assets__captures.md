@@ -78,4 +78,4 @@ generated blobs.
 
 [`pierre/assets/captures/race-small.png`](https://github.com/quirq-ai/project-films/blob/main/pierre/assets/captures/race-small.png) · binary · 114746 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

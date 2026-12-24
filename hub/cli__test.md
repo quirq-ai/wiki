@@ -153,4 +153,4 @@ worker/1 and scope tokens like the Agents Hub (npm test). Automated test file.
 
 [`cli/test/workers.test.ts`](https://github.com/quirq-ai/hub/blob/main/cli/test/workers.test.ts) · code · 31234 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

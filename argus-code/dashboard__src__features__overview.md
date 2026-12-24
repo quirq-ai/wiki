@@ -47,4 +47,4 @@ exports: `overviewTiles`, `useOverviewModel`, `Tiles`.
 
 [`dashboard/src/features/overview/useOverviewModel.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/overview/useOverviewModel.ts) · code · 2687 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

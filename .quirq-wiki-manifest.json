@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-23T12:48:43.395990+00:00",
+  "generated_at": "2026-12-24T12:54:15.595460+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -301,7 +301,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-12-22T16:57:35Z",
+      "pushed_at": "2026-12-23T16:44:25Z",
       "sha": "d2d594b6464ffbf0802f66f88265e916975c554c"
     },
     {
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-23T08:09:30Z",
+      "pushed_at": "2026-12-24T08:09:39Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-23T06:15:40Z",
+      "pushed_at": "2026-12-24T06:22:58Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -544,7 +544,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-23T12:17:56Z",
+      "pushed_at": "2026-12-24T08:09:03Z",
       "sha": "03fc202f768c58488641f25b780a6f3470857b67"
     }
   ]

@@ -16,4 +16,4 @@ tools/plant-break.sh DIR [N=12] [BREAK=7] Shebang `#!/usr/bin/env bash`. Fails f
 
 [`tools/plant-break.sh`](https://github.com/quirq-ai/gardener/blob/main/tools/plant-break.sh) · code · 1057 bytes
 
-_Generated 2026-12-23 12:46 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

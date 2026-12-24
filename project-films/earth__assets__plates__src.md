@@ -67,4 +67,4 @@ Simmon"). A copy of the served file sits in .src/served/media/earth.jpg (FACTS.m
 
 [`earth/assets/plates/src/trace-coast.mjs`](https://github.com/quirq-ai/project-films/blob/main/earth/assets/plates/src/trace-coast.mjs) · code · 6180 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/phonellm-mini-alpha-2__swe-mini__20261209-151610/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/phonellm-mini-alpha-2__swe-mini__20261209-151610/results.csv) · code · 7707 bytes
 
-_Generated 2026-12-23 12:47 UTC from `main`._
+_Generated 2026-12-24 12:52 UTC from `main`._

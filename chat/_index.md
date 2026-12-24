@@ -50,4 +50,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/lib/connectors` | 4 | [src__lib__connectors.md](src__lib__connectors.md) |
 | `src/lib/tools` | 4 | [src__lib__tools.md](src__lib__tools.md) |
 
-_Generated 2026-12-23 12:46 UTC._
+_Generated 2026-12-24 12:52 UTC._

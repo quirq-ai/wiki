@@ -390,4 +390,4 @@ generated blobs.
 
 [`ui/assets/captures/rt-tpl-dashboard@2x.png`](https://github.com/quirq-ai/project-films/blob/main/ui/assets/captures/rt-tpl-dashboard@2x.png) · binary · 237137 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

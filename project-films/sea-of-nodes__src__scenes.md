@@ -187,4 +187,4 @@ thick chain ("must wait"), and the motion helpers. Notable exports: `stage`, `wo
 
 [`sea-of-nodes/src/scenes/_world.mjs`](https://github.com/quirq-ai/project-films/blob/main/sea-of-nodes/src/scenes/_world.mjs) · code · 12267 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

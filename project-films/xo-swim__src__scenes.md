@@ -96,4 +96,4 @@ screen pixels for callouts. A camera moves the inner .cam, never the mount.
 
 [`xo-swim/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-swim/src/scenes/_kit.mjs) · code · 2485 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:53 UTC from `main`._

@@ -39,4 +39,4 @@ npm package manifest for `llm-serving`. Scripts: `build`, `dev`.
 
 [`llm-serving/package.json`](https://github.com/quirq-ai/research/blob/main/llm-serving/package.json) · code · 215 bytes
 
-_Generated 2026-12-23 12:48 UTC from `main`._
+_Generated 2026-12-24 12:54 UTC from `main`._
