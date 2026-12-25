@@ -19,4 +19,4 @@ own cost. Functions: `source_identity`, `discover`, `sources`, `read_source`.
 
 [`services/cowork_agent/adapters/opencode/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/usage/reader.py) · code · 3665 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

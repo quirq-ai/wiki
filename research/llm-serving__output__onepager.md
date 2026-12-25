@@ -29,4 +29,4 @@ a couple of minutes.
 
 [`llm-serving/output/onepager/README.md`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/onepager/README.md) · code · 361 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

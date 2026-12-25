@@ -406,4 +406,4 @@ blobs.
 
 [`assets/work/xo.mp4`](https://github.com/quirq-ai/quirq-orbit/blob/main/assets/work/xo.mp4) · binary · 21761 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

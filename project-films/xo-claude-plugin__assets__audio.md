@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`xo-claude-plugin/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/assets/audio/audio.json) · code · 4418 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

@@ -22,4 +22,4 @@ generated blobs.
 
 [`xo/assets/captures/status-utc@2x.png`](https://github.com/quirq-ai/project-films/blob/main/xo/assets/captures/status-utc@2x.png) · binary · 131891 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

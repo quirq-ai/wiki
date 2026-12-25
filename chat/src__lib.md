@@ -80,4 +80,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`src/lib/voice.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/voice.ts) · code · 2495 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:43 UTC from `main`._

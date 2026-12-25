@@ -34,4 +34,4 @@ executable source.
 
 [`where-the-json-lives/assets/plates/wall.svg`](https://github.com/quirq-ai/project-films/blob/main/where-the-json-lives/assets/plates/wall.svg) · code · 35407 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

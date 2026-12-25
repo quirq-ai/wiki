@@ -14,4 +14,4 @@ a Next.js app (App Router or Next APIs).
 
 [`app/privacy/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/privacy/page.tsx) · code · 25927 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

@@ -55,4 +55,4 @@ executable source.
 
 [`docker/assets/plates/separate.svg`](https://github.com/quirq-ai/project-films/blob/main/docker/assets/plates/separate.svg) · code · 16664 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

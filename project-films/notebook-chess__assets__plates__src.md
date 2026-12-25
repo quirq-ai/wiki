@@ -76,4 +76,4 @@ gets (Math.random() * 2 - 1) * noise (engine.js:614) and the highest wins (engin
 
 [`notebook-chess/assets/plates/src/search.mjs`](https://github.com/quirq-ai/project-films/blob/main/notebook-chess/assets/plates/src/search.mjs) · code · 5439 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

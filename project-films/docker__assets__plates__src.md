@@ -131,4 +131,4 @@ relay: DOCKER RUN IS FIVE PROGRAMS.
 
 [`docker/assets/plates/src/relay.mjs`](https://github.com/quirq-ai/project-films/blob/main/docker/assets/plates/src/relay.mjs) · code · 12032 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

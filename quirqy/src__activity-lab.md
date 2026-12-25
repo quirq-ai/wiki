@@ -160,4 +160,4 @@ button`, `activity-guide-actions`, and 20 more. Defines or consumes CSS custom p
 
 [`src/activity-lab/style.css`](https://github.com/quirq-ai/quirqy/blob/quirq/src/activity-lab/style.css) · code · 14586 bytes
 
-_Generated 2026-12-24 12:53 UTC from `quirq`._
+_Generated 2026-12-25 12:45 UTC from `quirq`._

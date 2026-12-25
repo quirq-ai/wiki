@@ -13,4 +13,4 @@ for AI agents.
 
 [`products/xo/index.html`](https://github.com/quirq-ai/quirq-orbit/blob/main/products/xo/index.html) · code · 6229 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

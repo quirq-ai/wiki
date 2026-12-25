@@ -16,4 +16,4 @@ uses value of enum object instead of its name. django__django-11848,django/djang
 
 [`swe/tasks.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/tasks.csv) · code · 7139 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:44 UTC from `main`._

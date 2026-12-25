@@ -192,7 +192,7 @@ whatever runtime threads prefer. Runnable as a script via `if __name__ == '__mai
 Classes: `SeamGuardTests`, `SeamOrderTests`. Functions: `_sources`, `_reads_env`. Contains
 tests.
 
-[`tests/test_agent_seams.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agent_seams.py) · code · 5956 bytes
+[`tests/test_agent_seams.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_agent_seams.py) · code · 5605 bytes
 
 ### test_agy_acp.py
 
@@ -524,7 +524,7 @@ The streamable-HTTP JSON-RPC client behind the connections poller. Runnable as a
 identity and scope failure paths, and the tick summary. Runnable as a script via `if
 __name__ == '__main__'`. Contains tests.
 
-[`tests/test_connections_poller.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connections_poller.py) · code · 72760 bytes
+[`tests/test_connections_poller.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_connections_poller.py) · code · 72091 bytes
 
 ### test_connections_store.py
 
@@ -943,7 +943,7 @@ The modularity invariant (DEVELOPING.md §6): core code never names an agent. Ru
 script via `if __name__ == '__main__'`. Classes: `ModularityTests`. Functions: `agents`,
 `word_pattern`, `core_files`, `namings`, `scan`. Contains tests.
 
-[`tests/test_modularity.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_modularity.py) · code · 10405 bytes
+[`tests/test_modularity.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_modularity.py) · code · 10402 bytes
 
 ### test_no_skip_flags.py
 
@@ -1388,7 +1388,7 @@ change recorded as `runtimes.changed`, recycling the project coordinators it con
 told at their next turn; aliases; the first signed-in runtime as the default. Runnable as a
 script via `if __name__ == '__main__'`.
 
-[`tests/test_runtime_facts.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_facts.py) · code · 13353 bytes
+[`tests/test_runtime_facts.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_facts.py) · code · 12851 bytes
 
 ### test_runtime_lifecycle.py
 
@@ -1398,7 +1398,7 @@ via `if __name__ == '__main__'`. Classes: `Fake`, `SignInTest`, `AttachTest`,
 `PasteCodeTest`, `JobTest`, `StateTest`, `GuardTest`. Functions: `_url`, `_next`, `_frame`,
 `_event`, `_imports`. Contains tests.
 
-[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 28989 bytes
+[`tests/test_runtime_lifecycle.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_runtime_lifecycle.py) · code · 31014 bytes
 
 ### test_runtime_model_servers.py
 
@@ -2623,4 +2623,4 @@ Pin the usage dashboard's "today" for a test. Functions: `frozen_today`. Contain
 
 [`tests/usage_clock.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/usage_clock.py) · code · 1061 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

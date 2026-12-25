@@ -48,4 +48,4 @@ executable source.
 
 [`what-compression-keeps/assets/plates/tower.svg`](https://github.com/quirq-ai/project-films/blob/main/what-compression-keeps/assets/plates/tower.svg) · code · 23557 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

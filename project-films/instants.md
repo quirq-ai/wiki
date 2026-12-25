@@ -90,4 +90,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`instants/package.json`](https://github.com/quirq-ai/project-films/blob/main/instants/package.json) · code · 781 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

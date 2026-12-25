@@ -70,4 +70,4 @@ living C = leaf + 0.4 root + 0.06 wood + reserve (:623 to :627).
 
 [`trees/assets/plates/src/sugar.mjs`](https://github.com/quirq-ai/project-films/blob/main/trees/assets/plates/src/sugar.mjs) · code · 4284 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

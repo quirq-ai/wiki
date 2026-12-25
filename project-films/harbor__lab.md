@@ -41,4 +41,4 @@ their final form.
 
 [`harbor/lab/tables.sql`](https://github.com/quirq-ai/project-films/blob/main/harbor/lab/tables.sql) · code · 3161 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

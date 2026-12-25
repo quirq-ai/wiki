@@ -17,4 +17,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | --- | ---: | --- |
 | (repository root) | 7 | [_root.md](_root.md) |
 
-_Generated 2026-12-24 12:52 UTC._
+_Generated 2026-12-25 12:44 UTC._

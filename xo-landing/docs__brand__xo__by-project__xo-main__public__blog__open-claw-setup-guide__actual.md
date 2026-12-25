@@ -173,4 +173,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-main/public/blog/open-claw-setup-guide/actual/step9-setup-instructions.webp`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-main/public/blog/open-claw-setup-guide/actual/step9-setup-instructions.webp) · binary · 90560 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

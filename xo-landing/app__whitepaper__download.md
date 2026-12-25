@@ -14,4 +14,4 @@ Router or Next APIs).
 
 [`app/whitepaper/download/route.ts`](https://github.com/quirq-ai/xo-landing/blob/main/app/whitepaper/download/route.ts) · code · 704 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

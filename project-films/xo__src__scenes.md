@@ -127,4 +127,4 @@ the close (13), so all three build it here with their own id prefix. Notable exp
 
 [`xo/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo/src/scenes/_term.mjs) · code · 4605 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

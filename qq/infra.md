@@ -16,4 +16,4 @@ pins: toolchains move only with qqsync pin.
 
 [`infra/repo.toml`](https://github.com/quirq-ai/qq/blob/main/infra/repo.toml) · code · 1415 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

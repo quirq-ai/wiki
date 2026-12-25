@@ -27,4 +27,4 @@ executable source.
 
 [`out/brand/quirq/wordmark.svg`](https://github.com/quirq-ai/setup/blob/main/out/brand/quirq/wordmark.svg) · code · 2063 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

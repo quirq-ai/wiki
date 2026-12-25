@@ -52,4 +52,4 @@ blobs.
 
 [`public/assets/readme-banner.png`](https://github.com/quirq-ai/quirq_ai/blob/main/public/assets/readme-banner.png) · binary · 1305696 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

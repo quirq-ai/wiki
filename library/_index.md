@@ -19,4 +19,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `infra` | 1 | [infra.md](infra.md) |
 | `test` | 1 | [test.md](test.md) |
 
-_Generated 2026-12-24 12:52 UTC._
+_Generated 2026-12-25 12:44 UTC._

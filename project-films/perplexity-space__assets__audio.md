@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`perplexity-space/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/perplexity-space/assets/audio/audio.json) · code · 5114 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

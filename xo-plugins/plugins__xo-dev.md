@@ -13,4 +13,4 @@ the surrounding app or tooling.
 
 [`plugins/xo-dev/.mcp.json`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo-dev/.mcp.json) · code · 109 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

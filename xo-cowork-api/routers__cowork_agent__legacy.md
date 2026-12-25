@@ -19,4 +19,4 @@ application object.
 
 [`routers/cowork_agent/legacy/openclaw_usage.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/routers/cowork_agent/legacy/openclaw_usage.py) · code · 1115 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

@@ -54,4 +54,4 @@ JSON array `zoomtest.json` with 16 items; first item keys: `waitFor`.
 
 [`rosin/tools/steps/zoomtest.json`](https://github.com/quirq-ai/project-films/blob/main/rosin/tools/steps/zoomtest.json) · code · 351 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

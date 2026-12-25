@@ -35,7 +35,7 @@ Install, update, uninstall and sign-out, each a background job running its runti
 from the manifest (never from a request), one at a time per runtime. Classes: `Job`.
 Functions: `get`, `last`, `start`, `boot_install`, `boot_install_required`, `in_use`.
 
-[`services/runtime_lifecycle/jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/jobs.py) · code · 10434 bytes
+[`services/runtime_lifecycle/jobs.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/jobs.py) · code · 10649 bytes
 
 ### legacy.py
 
@@ -78,4 +78,4 @@ The sign-in's events as the engine's own frames (`standard`), and the pieces a r
 
 [`services/runtime_lifecycle/views.py`](https://github.com/quirq-ai/xo-space/blob/main/services/runtime_lifecycle/views.py) · code · 1619 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

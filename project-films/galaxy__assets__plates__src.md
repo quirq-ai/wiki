@@ -70,4 +70,4 @@ the new velocity (semi-implicit Euler, sim.ts:527 to :530).
 
 [`galaxy/assets/plates/src/step.mjs`](https://github.com/quirq-ai/project-films/blob/main/galaxy/assets/plates/src/step.mjs) · code · 5241 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

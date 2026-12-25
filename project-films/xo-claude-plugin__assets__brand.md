@@ -14,4 +14,4 @@ generated blobs.
 
 [`xo-claude-plugin/assets/brand/plugin-icon.png`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/assets/brand/plugin-icon.png) · binary · 156069 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

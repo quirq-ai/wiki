@@ -14,4 +14,4 @@ conversations: listConversations(userId) }); } Notable exports: `GET`.
 
 [`src/app/api/conversations/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/conversations/route.ts) · code · 312 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:43 UTC from `main`._

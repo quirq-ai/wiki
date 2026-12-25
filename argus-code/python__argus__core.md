@@ -20,4 +20,4 @@ Shared core runtime: DB + repo + first-pass ingest + watcher + scheduler. Classe
 
 [`python/argus/core/runtime.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/core/runtime.py) · code · 7659 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:43 UTC from `main`._

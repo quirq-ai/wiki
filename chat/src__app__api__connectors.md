@@ -15,4 +15,4 @@ Notable exports: `GET`, `POST`.
 
 [`src/app/api/connectors/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/connectors/route.ts) · code · 1071 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:43 UTC from `main`._

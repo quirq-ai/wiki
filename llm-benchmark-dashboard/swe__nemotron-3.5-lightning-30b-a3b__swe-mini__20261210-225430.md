@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/nemotron-3.5-lightning-30b-a3b__swe-mini__20261210-225430/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/nemotron-3.5-lightning-30b-a3b__swe-mini__20261210-225430/results.csv) · code · 7353 bytes
 
-_Generated 2026-12-24 12:52 UTC from `main`._
+_Generated 2026-12-25 12:44 UTC from `main`._

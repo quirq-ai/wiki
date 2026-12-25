@@ -22,4 +22,4 @@ surrounding app or tooling.
 
 [`plugins/xo/.claude-plugin/plugin.json`](https://github.com/quirq-ai/xo-claude-plugin/blob/main/plugins/xo/.claude-plugin/plugin.json) · code · 500 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

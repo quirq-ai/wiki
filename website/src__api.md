@@ -16,4 +16,4 @@ public, so it can't be pointed at a private network.
 
 [`src/api/frame-check.ts`](https://github.com/quirq-ai/website/blob/main/src/api/frame-check.ts) · code · 4500 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

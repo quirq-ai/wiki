@@ -13,4 +13,4 @@ file for the full document.
 
 [`earth/assets/plates/src/data/coast.json`](https://github.com/quirq-ai/project-films/blob/main/earth/assets/plates/src/data/coast.json) · code · 87204 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

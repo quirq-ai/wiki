@@ -23,7 +23,7 @@ variables. Keys: `HOST`, `PORT`, `STAGE`, `UVICORN_RELOAD`, `QUIRQ_SKIP_BOOT_INS
 `QUIRQ_WATCHER_SOURCE_MODE`, `XO_RC_DIR`, `CLAUDE_CLI_PATH`, and 9 more. Copy to `.env`
 locally; never commit real credentials.
 
-[`.env.example`](https://github.com/quirq-ai/xo-space/blob/main/.env.example) · code · 18452 bytes
+[`.env.example`](https://github.com/quirq-ai/xo-space/blob/main/.env.example) · code · 18507 bytes
 
 ### .gitattributes
 
@@ -47,7 +47,7 @@ The agent/workspace instructions (“XO Cowork API - Project Instructions”). T
 instruction file for every coding agent in this repo. CLAUDE.md only imports this file, so
 edit here.
 
-[`AGENTS.md`](https://github.com/quirq-ai/xo-space/blob/main/AGENTS.md) · code · 5725 bytes
+[`AGENTS.md`](https://github.com/quirq-ai/xo-space/blob/main/AGENTS.md) · code · 5722 bytes
 
 ### CLAUDE.md
 
@@ -62,7 +62,7 @@ open-source local control plane for AI coding agents — Claude Code, Codex, Ope
 Antigravity, and Grok Build — plus the Space UI that shows what those agents did to your
 projects. This guide is the short path from "I found something" to "it's merged".
 
-[`CONTRIBUTING.md`](https://github.com/quirq-ai/xo-space/blob/main/CONTRIBUTING.md) · code · 17714 bytes
+[`CONTRIBUTING.md`](https://github.com/quirq-ai/xo-space/blob/main/CONTRIBUTING.md) · code · 17711 bytes
 
 ### DEVELOPING.md
 
@@ -70,7 +70,7 @@ The developer guide (“Developing xo-space”). A practical guide to working in
 how it's wired, where things live, how to run and validate it, and how to add a new agent
 backend without touching core code.
 
-[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 75265 bytes
+[`DEVELOPING.md`](https://github.com/quirq-ai/xo-space/blob/main/DEVELOPING.md) · code · 75345 bytes
 
 ### Dockerfile
 
@@ -102,7 +102,7 @@ redistribution.
 The project README (“XO Space”). Build, observe and measure agentic work — locally, across
 every coding agent you use.
 
-[`README.md`](https://github.com/quirq-ai/xo-space/blob/main/README.md) · code · 27395 bytes
+[`README.md`](https://github.com/quirq-ai/xo-space/blob/main/README.md) · code · 27524 bytes
 
 ### RELEASING.md
 
@@ -166,7 +166,7 @@ script via `if __name__ == '__main__'`. Defines the `app` application object. HT
 `POST /app/update`. Functions: `lifespan`, `root`, `health_check`, `debug_ai_auth`,
 `gateway_restart`, `app_restart`, `app_update`. Built with FastAPI.
 
-[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 49340 bytes
+[`server.py`](https://github.com/quirq-ai/xo-space/blob/main/server.py) · code · 50292 bytes
 
 ### uninstall.sh
 
@@ -177,4 +177,4 @@ uninstall.sh — remove everything install.sh created, keeping your projects. Sh
 
 [`uninstall.sh`](https://github.com/quirq-ai/xo-space/blob/main/uninstall.sh) · code · 15758 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

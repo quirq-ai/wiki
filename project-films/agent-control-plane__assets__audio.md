@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`agent-control-plane/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/assets/audio/audio.json) · code · 4842 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

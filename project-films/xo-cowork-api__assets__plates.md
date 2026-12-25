@@ -34,4 +34,4 @@ executable source.
 
 [`xo-cowork-api/assets/plates/skills.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-cowork-api/assets/plates/skills.svg) · code · 8635 bytes
 
-_Generated 2026-12-24 12:53 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._

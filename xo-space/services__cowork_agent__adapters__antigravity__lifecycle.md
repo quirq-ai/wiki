@@ -30,4 +30,4 @@ to sign in with Google:`` and a Google OAuth URL, then reads the pasted authoriz
 
 [`services/cowork_agent/adapters/antigravity/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/antigravity/lifecycle/signin.py) · code · 2000 bytes
 
-_Generated 2026-12-24 12:54 UTC from `main`._
+_Generated 2026-12-25 12:45 UTC from `main`._
