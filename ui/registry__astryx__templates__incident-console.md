@@ -13,4 +13,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`registry/astryx/templates/incident-console/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/incident-console/page.tsx) · code · 17209 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

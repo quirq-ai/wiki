@@ -69,4 +69,4 @@ checking library is).
 
 [`what-the-parser-hears/lab/website.cjs`](https://github.com/quirq-ai/project-films/blob/main/what-the-parser-hears/lab/website.cjs) · code · 895 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

@@ -8,7 +8,7 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/perf.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-23T16:44:25Z`
+- Last push: `2026-12-25T16:41:21Z`
 - Snapshot SHA: `d2d594b6464f`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -24,4 +24,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests` | 10 | [tests.md](tests.md) |
 | `tools` | 3 | [tools.md](tools.md) |
 
-_Generated 2026-12-25 12:44 UTC._
+_Generated 2026-12-26 12:00 UTC._

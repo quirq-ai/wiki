@@ -27,4 +27,4 @@ string } Notable exports: `SearchPalette`.
 
 [`app/src/shell/shell.tsx`](https://github.com/quirq-ai/hub/blob/main/app/src/shell/shell.tsx) · code · 15561 bytes
 
-_Generated 2026-12-25 12:44 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

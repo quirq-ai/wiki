@@ -72,4 +72,4 @@ plan. Classes: `WindowState`, `AccountState`, `UsageBook`. Functions: `reset_sec
 
 [`services/advisory/usage.py`](https://github.com/quirq-ai/xo-space/blob/main/services/advisory/usage.py) · code · 10347 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

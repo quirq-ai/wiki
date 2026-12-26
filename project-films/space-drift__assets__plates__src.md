@@ -59,4 +59,4 @@ folders and key files are skipped (folder-source.js:6 to :12).
 
 [`space-drift/assets/plates/src/privacy.mjs`](https://github.com/quirq-ai/project-films/blob/main/space-drift/assets/plates/src/privacy.mjs) · code · 5985 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

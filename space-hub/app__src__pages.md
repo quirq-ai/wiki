@@ -155,4 +155,4 @@ ai/space-hub "$d" && "$d/scripts/install-cli.sh"' Notable exports: `Welcome`.
 
 [`app/src/pages/welcome.tsx`](https://github.com/quirq-ai/space-hub/blob/main/app/src/pages/welcome.tsx) · code · 5061 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

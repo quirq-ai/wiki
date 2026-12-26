@@ -246,4 +246,4 @@ generated blobs.
 
 [`space-hub/assets/captures/live-space-md@2x.png`](https://github.com/quirq-ai/project-films/blob/main/space-hub/assets/captures/live-space-md@2x.png) · binary · 562950 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

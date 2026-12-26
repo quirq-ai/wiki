@@ -61,4 +61,4 @@ little with the zip version. Shebang `#!/usr/bin/env bash`. Functions: `say`, `s
 
 [`what-compression-keeps/lab/run.sh`](https://github.com/quirq-ai/project-films/blob/main/what-compression-keeps/lab/run.sh) · code · 4363 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

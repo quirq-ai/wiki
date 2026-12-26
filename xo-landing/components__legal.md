@@ -14,4 +14,4 @@ exports: `LegalPage`, `Section`, `Subheading`, `List`, `Term`, `KeyTerm`, `Callo
 
 [`components/legal/legal-page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/components/legal/legal-page.tsx) · code · 3972 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

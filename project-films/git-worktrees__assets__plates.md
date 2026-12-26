@@ -69,4 +69,4 @@ executable source.
 
 [`git-worktrees/assets/plates/pile.svg`](https://github.com/quirq-ai/project-films/blob/main/git-worktrees/assets/plates/pile.svg) · code · 2726 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

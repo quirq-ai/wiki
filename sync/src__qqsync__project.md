@@ -74,4 +74,4 @@ Functions: `update_clone`, `update`.
 
 [`src/qqsync/project/update.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/project/update.py) · code · 3185 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

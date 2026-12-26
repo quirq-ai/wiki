@@ -294,4 +294,4 @@ blobs.
 
 [`earth/assets/captures/spin.mp4`](https://github.com/quirq-ai/project-films/blob/main/earth/assets/captures/spin.mp4) · binary · 10897662 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

@@ -165,4 +165,4 @@ positions; motion() runs on its own, so it writes the numbers.
 
 [`coder/src/scenes/_world.mjs`](https://github.com/quirq-ai/project-films/blob/main/coder/src/scenes/_world.mjs) · code · 4527 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

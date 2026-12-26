@@ -23,4 +23,4 @@ tests.
 
 [`tests/adapters/test_registry.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/adapters/test_registry.py) · code · 2029 bytes
 
-_Generated 2026-12-25 12:43 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

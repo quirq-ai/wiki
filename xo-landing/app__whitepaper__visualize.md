@@ -15,4 +15,4 @@ quarterly ledger, and the two meters of agentic work.", } Notable exports: `Visu
 
 [`app/whitepaper/visualize/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/whitepaper/visualize/page.tsx) · code · 428 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

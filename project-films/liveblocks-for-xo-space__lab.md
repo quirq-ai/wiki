@@ -76,4 +76,4 @@ One seat in the room. It writes down what it is told, and when. Functions: `sit`
 
 [`liveblocks-for-xo-space/lab/seat.py`](https://github.com/quirq-ai/project-films/blob/main/liveblocks-for-xo-space/lab/seat.py) · code · 676 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

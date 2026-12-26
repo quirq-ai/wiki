@@ -16,4 +16,4 @@ Notable exports: `POST`.
 
 [`src/app/api/voice/session/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/voice/session/route.ts) · code · 1619 bytes
 
-_Generated 2026-12-25 12:43 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

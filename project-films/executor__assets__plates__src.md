@@ -59,4 +59,4 @@ folder, and a user to run them as.
 
 [`executor/assets/plates/src/turns.mjs`](https://github.com/quirq-ai/project-films/blob/main/executor/assets/plates/src/turns.mjs) · code · 5116 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

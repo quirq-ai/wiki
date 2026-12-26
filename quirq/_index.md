@@ -8,7 +8,7 @@ The quirq team's workspace, run in the open by people and AI agents together. Ev
 - [Activity history](../_activity/repos/quirq.md)
 - Default branch: `main`
 - Primary language (GitHub): HTML
-- Last push: `2026-12-10T03:48:49Z`
+- Last push: `2026-12-25T18:29:47Z`
 - Snapshot SHA: `876b5980f045`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -147,4 +147,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `Library` | 2 | [Library.md](Library.md) |
 | `Vision` | 2 | [Vision.md](Vision.md) |
 
-_Generated 2026-12-25 12:45 UTC._
+_Generated 2026-12-26 12:01 UTC._

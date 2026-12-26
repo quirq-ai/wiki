@@ -28,4 +28,4 @@ Mml file `project.mml`. Various parts to be included later on.
 
 [`page-registries/lab/data/v6.1.0/project.mml`](https://github.com/quirq-ai/project-films/blob/main/page-registries/lab/data/v6.1.0/project.mml) · code · 99688 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

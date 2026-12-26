@@ -326,4 +326,4 @@ generated blobs.
 
 [`docs/brand/xo/by-type/images/raster/webp/xo-room__vs-code-server-2.webp`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/images/raster/webp/xo-room__vs-code-server-2.webp) · binary · 64062 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

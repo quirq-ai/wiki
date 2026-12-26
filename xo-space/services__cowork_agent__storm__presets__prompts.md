@@ -31,4 +31,4 @@ owner's machine allows.
 
 [`services/cowork_agent/storm/presets/prompts/workspace_coordinator.md`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/prompts/workspace_coordinator.md) · code · 8113 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

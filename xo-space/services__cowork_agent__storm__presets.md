@@ -40,4 +40,4 @@ A thread, and a job run, which is a thread (design ch 10 §4.4, §4.5). Function
 
 [`services/cowork_agent/storm/presets/thread.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/presets/thread.py) · code · 2671 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

@@ -99,4 +99,4 @@ function. Functions: `body`, `steps`, `blocks`.
 
 [`llvm/lab/versions.py`](https://github.com/quirq-ai/project-films/blob/main/llvm/lab/versions.py) · code · 5811 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

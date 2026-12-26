@@ -50,4 +50,4 @@ limits along the bottom are runner.ts's own. The command is the local run's.
 
 [`cli-console/assets/plates/src/run.mjs`](https://github.com/quirq-ai/project-films/blob/main/cli-console/assets/plates/src/run.mjs) · code · 5266 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

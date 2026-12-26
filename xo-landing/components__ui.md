@@ -420,4 +420,4 @@ Inspired by react-hot-toast library Notable exports: `reducer`, `useToast`, `toa
 
 [`components/ui/use-toast.ts`](https://github.com/quirq-ai/xo-landing/blob/main/components/ui/use-toast.ts) · code · 3945 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

@@ -16,4 +16,4 @@ APIs). Marked `'use client'` so it runs in the browser.
 
 [`components/search/command-palette.tsx`](https://github.com/quirq-ai/instants/blob/main/components/search/command-palette.tsx) · code · 3758 bytes
 
-_Generated 2026-12-25 12:44 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

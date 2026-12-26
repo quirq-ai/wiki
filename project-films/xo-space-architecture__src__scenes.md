@@ -183,4 +183,4 @@ exports: `square`, `squareCss`, `withLight`, `small`.
 
 [`xo-space-architecture/src/scenes/_square.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-space-architecture/src/scenes/_square.mjs) · code · 3899 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

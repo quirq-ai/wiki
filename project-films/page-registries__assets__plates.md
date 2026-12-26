@@ -70,4 +70,4 @@ executable source.
 
 [`page-registries/assets/plates/shore.svg`](https://github.com/quirq-ai/project-films/blob/main/page-registries/assets/plates/shore.svg) · code · 107518 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

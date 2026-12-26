@@ -85,4 +85,4 @@ JSON document `meta.json` whose top-level keys are `10`, `11`, `01`, `02`, `04`,
 
 [`galaxy/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/galaxy/assets/audio/vo/meta.json) · code · 17412 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

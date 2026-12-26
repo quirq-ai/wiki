@@ -41,4 +41,4 @@ executable source.
 
 [`public/window.svg`](https://github.com/quirq-ai/instants/blob/main/public/window.svg) · code · 386 bytes
 
-_Generated 2026-12-25 12:44 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

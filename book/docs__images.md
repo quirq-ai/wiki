@@ -14,4 +14,4 @@ blobs.
 
 [`docs/images/booking-week.png`](https://github.com/quirq-ai/book/blob/main/docs/images/booking-week.png) · binary · 92174 bytes
 
-_Generated 2026-12-25 12:43 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

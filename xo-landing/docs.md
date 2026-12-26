@@ -58,4 +58,4 @@ the landing-page hero.
 
 [`docs/hero-background-video.md`](https://github.com/quirq-ai/xo-landing/blob/main/docs/hero-background-video.md) · code · 5869 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

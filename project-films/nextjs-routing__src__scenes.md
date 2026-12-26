@@ -163,4 +163,4 @@ name. win() a browser window around a real picture of the site (assets/captures)
 
 [`nextjs-routing/src/scenes/_parts.mjs`](https://github.com/quirq-ai/project-films/blob/main/nextjs-routing/src/scenes/_parts.mjs) · code · 18660 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

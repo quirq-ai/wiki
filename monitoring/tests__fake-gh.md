@@ -16,4 +16,4 @@ editor, or the script it prints, would have sent.
 
 [`tests/fake-gh/gh`](https://github.com/quirq-ai/monitoring/blob/main/tests/fake-gh/gh) · other · 4812 bytes
 
-_Generated 2026-12-25 12:44 UTC from `main`._
+_Generated 2026-12-26 12:00 UTC from `main`._

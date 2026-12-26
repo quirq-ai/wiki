@@ -20,4 +20,4 @@ executable source.
 
 [`cli-console/assets/plates/run.svg`](https://github.com/quirq-ai/project-films/blob/main/cli-console/assets/plates/run.svg) · code · 9275 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

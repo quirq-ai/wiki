@@ -30,4 +30,4 @@ A runtime's local model servers, from its optional `model_servers` capability. D
 
 [`routers/cowork_agent/runtimes/model_servers.py`](https://github.com/quirq-ai/xo-space/blob/main/routers/cowork_agent/runtimes/model_servers.py) · code · 3358 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

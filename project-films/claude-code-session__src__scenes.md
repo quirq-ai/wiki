@@ -194,4 +194,4 @@ exports: `splitCss`, `split`, `LAMP_IDS`.
 
 [`claude-code-session/src/scenes/_split.mjs`](https://github.com/quirq-ai/project-films/blob/main/claude-code-session/src/scenes/_split.mjs) · code · 2357 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

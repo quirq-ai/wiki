@@ -150,4 +150,4 @@ world: the things this film is made of, each drawn once and used at any size.
 
 [`kafka/assets/plates/src/world.mjs`](https://github.com/quirq-ai/project-films/blob/main/kafka/assets/plates/src/world.mjs) · code · 12510 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

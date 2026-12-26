@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`argus-code/assets/audio/audio.json`](https://github.com/quirq-ai/project-films/blob/main/argus-code/assets/audio/audio.json) · code · 4356 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

@@ -206,4 +206,4 @@ frames in between, at the top of the screen beside the counter.
 
 [`unit-of-work/src/scenes/_wall.mjs`](https://github.com/quirq-ai/project-films/blob/main/unit-of-work/src/scenes/_wall.mjs) · code · 11442 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

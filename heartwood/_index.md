@@ -21,4 +21,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `scripts` | 1 | [scripts.md](scripts.md) |
 | `src` | 12 | [src.md](src.md) |
 
-_Generated 2026-12-25 12:44 UTC._
+_Generated 2026-12-26 12:00 UTC._

@@ -71,4 +71,4 @@ OpenCode's tool calls (the gate's evaluate messages) as XO's permission requests
 
 [`services/cowork_agent/adapters/opencode/runtime/tools.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/runtime/tools.py) · code · 5654 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

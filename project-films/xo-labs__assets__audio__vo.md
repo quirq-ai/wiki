@@ -77,4 +77,4 @@ JSON document `meta.json` whose top-level keys are `01`, `02`, `04`, `05`, `06`,
 
 [`xo-labs/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/assets/audio/vo/meta.json) · code · 14503 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

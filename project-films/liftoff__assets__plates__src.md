@@ -56,4 +56,4 @@ and the stored blob is IV, then the 16-byte auth tag, then the ciphertext (vault
 
 [`liftoff/assets/plates/src/vault.mjs`](https://github.com/quirq-ai/project-films/blob/main/liftoff/assets/plates/src/vault.mjs) · code · 8900 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

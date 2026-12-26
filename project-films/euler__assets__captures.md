@@ -30,4 +30,4 @@ blobs.
 
 [`euler/assets/captures/repo-home.png`](https://github.com/quirq-ai/project-films/blob/main/euler/assets/captures/repo-home.png) · binary · 1108383 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

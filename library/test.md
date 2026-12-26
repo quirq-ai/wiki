@@ -13,4 +13,4 @@ run against them through file:// URLs. Automated test file.
 
 [`test/library.test.js`](https://github.com/quirq-ai/library/blob/claude/project-thread-152nwx/test/library.test.js) · code · 13223 bytes
 
-_Generated 2026-12-25 12:44 UTC from `claude/project-thread-152nwx`._
+_Generated 2026-12-26 12:00 UTC from `claude/project-thread-152nwx`._

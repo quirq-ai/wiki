@@ -68,4 +68,4 @@ from the tool `kind` the runtime supplies (ch 01 §5.3), the same for every CLI.
 
 [`services/cowork_agent/storm/stream/wording.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/stream/wording.py) · code · 7160 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

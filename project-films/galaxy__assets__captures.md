@@ -174,4 +174,4 @@ blobs.
 
 [`galaxy/assets/captures/trio-full@2x.png`](https://github.com/quirq-ai/project-films/blob/main/galaxy/assets/captures/trio-full@2x.png) · binary · 1547472 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

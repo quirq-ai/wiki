@@ -230,4 +230,4 @@ generated blobs.
 
 [`galileo/assets/captures/c3-back@2x.png`](https://github.com/quirq-ai/project-films/blob/main/galileo/assets/captures/c3-back@2x.png) · binary · 210268 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._

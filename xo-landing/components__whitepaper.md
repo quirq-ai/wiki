@@ -101,4 +101,4 @@ client'` so it runs in the browser.
 
 [`components/whitepaper/visualize-shell.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/components/whitepaper/visualize-shell.tsx) · code · 638 bytes
 
-_Generated 2026-12-25 12:45 UTC from `main`._
+_Generated 2026-12-26 12:01 UTC from `main`._
