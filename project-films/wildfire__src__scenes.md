@@ -109,4 +109,4 @@ clip(): a real recorded clip in a mount.
 
 [`wildfire/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/wildfire/src/scenes/_kit.mjs) · code · 6346 bytes
 
-_Generated 2026-12-26 12:01 UTC from `main`._
+_Generated 2026-12-27 12:15 UTC from `main`._

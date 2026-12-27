@@ -86,4 +86,4 @@ generated blobs.
 
 [`fabric-chat/assets/captures/repo-side-by-side.png`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat/assets/captures/repo-side-by-side.png) · binary · 418598 bytes
 
-_Generated 2026-12-26 12:01 UTC from `main`._
+_Generated 2026-12-27 12:15 UTC from `main`._

@@ -77,4 +77,4 @@ JSON document `meta.json` whose top-level keys are `01`, `02`, `04`, `05`, `06`,
 
 [`euler/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/euler/assets/audio/vo/meta.json) · code · 14601 bytes
 
-_Generated 2026-12-26 12:01 UTC from `main`._
+_Generated 2026-12-27 12:15 UTC from `main`._

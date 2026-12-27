@@ -222,4 +222,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `utils` | 6 | [utils.md](utils.md) |
 | `utils/commands` | 2 | [utils__commands.md](utils__commands.md) |
 
-_Generated 2026-12-26 12:01 UTC._
+_Generated 2026-12-27 12:15 UTC._

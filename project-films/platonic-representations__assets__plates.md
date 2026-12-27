@@ -27,4 +27,4 @@ executable source.
 
 [`platonic-representations/assets/plates/room.svg`](https://github.com/quirq-ai/project-films/blob/main/platonic-representations/assets/plates/room.svg) · code · 12860 bytes
 
-_Generated 2026-12-26 12:01 UTC from `main`._
+_Generated 2026-12-27 12:15 UTC from `main`._

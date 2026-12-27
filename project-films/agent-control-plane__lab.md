@@ -77,4 +77,4 @@ Stands in front of a real program and copies every line in and out of it. Functi
 
 [`agent-control-plane/lab/tap.py`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/lab/tap.py) · code · 895 bytes
 
-_Generated 2026-12-26 12:01 UTC from `main`._
+_Generated 2026-12-27 12:15 UTC from `main`._
