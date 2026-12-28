@@ -52,4 +52,4 @@ A toy browser, to test the film's idea on this Mac. Functions: `run`, `write_pro
 
 [`chromium-deps/lab/shelf.py`](https://github.com/quirq-ai/project-films/blob/main/chromium-deps/lab/shelf.py) · code · 7239 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

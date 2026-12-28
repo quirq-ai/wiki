@@ -13,4 +13,4 @@ a couple of minutes.
 
 [`_template/output/onepager/README.md`](https://github.com/quirq-ai/research/blob/main/_template/output/onepager/README.md) · code · 361 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

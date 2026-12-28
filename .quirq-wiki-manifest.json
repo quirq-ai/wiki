@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-27T12:15:33.529811+00:00",
+  "generated_at": "2026-12-28T14:58:40.222910+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -40,7 +40,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/book",
-      "pushed_at": "2026-12-24T15:55:06Z",
+      "pushed_at": "2026-12-28T14:17:20Z",
       "sha": "3eee1d3c27d46521ac84e27986c4ac7599800a63"
     },
     {
@@ -148,7 +148,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/gardener",
-      "pushed_at": "2026-12-25T09:49:09Z",
+      "pushed_at": "2026-12-28T12:22:34Z",
       "sha": "8681a0562de4197aec801371ed18f9ab75686e0f"
     },
     {
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-27T07:40:10Z",
+      "pushed_at": "2026-12-28T07:40:45Z",
       "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147"
     },
     {
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-27T05:59:26Z",
+      "pushed_at": "2026-12-28T06:56:07Z",
       "sha": "b26a369800ed9ac4d9d9041374736889a773e539"
     },
     {
@@ -544,8 +544,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-25T15:14:51Z",
-      "sha": "d87a1e20d3ce04a3061e5f5b5134db76cb9ec59e"
+      "pushed_at": "2026-12-28T12:07:22Z",
+      "sha": "57f16ca302f2720ecd04eda68f795c5f40559fff"
     }
   ]
 }

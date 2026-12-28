@@ -103,4 +103,4 @@ only; a scene's motion() is serialised on its own and can import nothing.
 
 [`xo-labs/src/scenes/_orbit.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-labs/src/scenes/_orbit.mjs) · code · 3523 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

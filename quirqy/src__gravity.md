@@ -42,4 +42,4 @@ exports: `runningGAt`, `qgAccelFromTo`, `qgAccelAt`, `qgPotentialAt`, `hawkingMa
 
 [`src/gravity/quantum.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/gravity/quantum.js) · code · 7477 bytes
 
-_Generated 2026-12-27 12:15 UTC from `quirq`._
+_Generated 2026-12-28 14:58 UTC from `quirq`._

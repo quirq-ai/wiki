@@ -13,4 +13,4 @@ across every coding agent.
 
 [`Chat/quirq-ai-wiki/xo-space/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/xo-space/output/one-pager.md) · code · 2479 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

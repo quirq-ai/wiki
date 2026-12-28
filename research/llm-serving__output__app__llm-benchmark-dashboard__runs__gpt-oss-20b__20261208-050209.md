@@ -46,4 +46,4 @@ Csv file `users.csv`.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/runs/gpt-oss-20b__20261208-050209/users.csv`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/runs/gpt-oss-20b__20261208-050209/users.csv) · code · 1660 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

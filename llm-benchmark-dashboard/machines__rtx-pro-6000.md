@@ -13,4 +13,4 @@ Structured data consumed by the surrounding app or tooling.
 
 [`machines/rtx-pro-6000/meta.json`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/machines/rtx-pro-6000/meta.json) · code · 164 bytes
 
-_Generated 2026-12-27 12:13 UTC from `main`._
+_Generated 2026-12-28 14:57 UTC from `main`._

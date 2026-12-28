@@ -116,4 +116,4 @@ exports: `termBody`, `geometry`, `termCss`, `bar`.
 
 [`fabric-chat-node/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/fabric-chat-node/src/scenes/_term.mjs) · code · 3246 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

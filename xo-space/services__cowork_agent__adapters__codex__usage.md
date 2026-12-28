@@ -19,4 +19,4 @@ Codex's usage: where it lives and how it counts. Functions: `discover`, `read_li
 
 [`services/cowork_agent/adapters/codex/usage/reader.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/codex/usage/reader.py) · code · 11328 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

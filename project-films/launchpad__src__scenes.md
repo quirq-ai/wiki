@@ -105,4 +105,4 @@ CLI's own formatter on made-up names. The hook card (01) returns as a ghost unde
 
 [`launchpad/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/launchpad/src/scenes/_term.mjs) · code · 6367 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

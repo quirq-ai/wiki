@@ -36,4 +36,4 @@ import type { GlyphPart } from './GlassIcon' Notable exports: `HOME_SILHOUETTE`,
 
 [`src/components/OSIcons/glyphs.ts`](https://github.com/quirq-ai/website/blob/main/src/components/OSIcons/glyphs.ts) · code · 4756 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

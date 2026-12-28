@@ -28,4 +28,4 @@ panel (expected vs actual). Notable exports: `createRecorder`, `RECORD_MAX_MS`.
 
 [`src/capture/recorder.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/capture/recorder.js) · code · 7397 bytes
 
-_Generated 2026-12-27 12:15 UTC from `quirq`._
+_Generated 2026-12-28 14:58 UTC from `quirq`._

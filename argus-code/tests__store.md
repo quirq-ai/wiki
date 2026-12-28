@@ -35,4 +35,4 @@ Write batches are atomic and the shared connection's transactions don't leak (H4
 
 [`tests/store/test_transactions.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/store/test_transactions.py) · code · 4354 bytes
 
-_Generated 2026-12-27 12:13 UTC from `main`._
+_Generated 2026-12-28 14:56 UTC from `main`._

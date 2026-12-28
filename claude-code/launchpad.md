@@ -12,4 +12,4 @@ YAML file `template.yaml`. Top-level keys: `apiVersion`, `kind`, `metadata`, `sp
 
 [`launchpad/template.yaml`](https://github.com/quirq-ai/claude-code/blob/main/launchpad/template.yaml) · code · 1233 bytes
 
-_Generated 2026-12-27 12:13 UTC from `main`._
+_Generated 2026-12-28 14:56 UTC from `main`._

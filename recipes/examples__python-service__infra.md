@@ -13,4 +13,4 @@ the adapters in CI. Sections: `qq`, `toolchains.python`, `[targets`.
 
 [`examples/python-service/infra/repo.toml`](https://github.com/quirq-ai/recipes/blob/main/examples/python-service/infra/repo.toml) · code · 742 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

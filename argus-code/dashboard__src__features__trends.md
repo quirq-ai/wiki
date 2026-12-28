@@ -13,4 +13,4 @@ type By = 'model' | 'agent'; type Field = 'tokens' | 'cost'; const LABEL: Record
 
 [`dashboard/src/features/trends/TrendsPage.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/trends/TrendsPage.tsx) · code · 6955 bytes
 
-_Generated 2026-12-27 12:13 UTC from `main`._
+_Generated 2026-12-28 14:56 UTC from `main`._

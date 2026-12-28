@@ -93,7 +93,7 @@ advisory of its own on that clock, whose model-free read (`request_read`) answer
 the account the runtime is logged in as, nothing used, no paid usage. Classes:
 `ManualClock`, `Recorder`, `Desk`, `Kit`. Functions: `message`. Contains tests.
 
-[`tests/storm_engine_kit.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/storm_engine_kit.py) · code · 17541 bytes
+[`tests/storm_engine_kit.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/storm_engine_kit.py) · code · 17959 bytes
 
 ### storm_review_kit.py
 
@@ -339,7 +339,7 @@ tests.
 """The claude_code runtime against its fake CLI (storm ch 02; ch 18 §2 PR 6). Contains
 tests.
 
-[`tests/test_claude_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_claude_runtime.py) · code · 117531 bytes
+[`tests/test_claude_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_claude_runtime.py) · code · 117589 bytes
 
 ### test_claude_usage.py
 
@@ -420,7 +420,7 @@ Contains tests.
 
 """The codex runtime against its fake app-server (storm ch 03; C1). Contains tests.
 
-[`tests/test_codex_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_codex_runtime.py) · code · 93716 bytes
+[`tests/test_codex_runtime.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_codex_runtime.py) · code · 93920 bytes
 
 ### test_command_executor.py
 
@@ -1934,14 +1934,14 @@ turn end to end, idle release at 10 minutes, Stop, hold and answer, park and wak
 fencing a stale process, boot recovery, wake idempotency and batching, the admission gates.
 Runnable as a script via `if __name__ == '__main__'`.
 
-[`tests/test_storm_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine.py) · code · 61348 bytes
+[`tests/test_storm_engine.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine.py) · code · 61410 bytes
 
 ### test_storm_engine_failures.py
 
 """Storm's engine on its failure paths, and the seams PR 8 and PR 9 use (the PR 7 review's
 must-fixes, should-fixes and seams). Contains tests.
 
-[`tests/test_storm_engine_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_failures.py) · code · 87821 bytes
+[`tests/test_storm_engine_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_engine_failures.py) · code · 87852 bytes
 
 ### test_storm_engine_inputs.py
 
@@ -2173,7 +2173,7 @@ Redaction of what storm stores (design ch 16 §3; §0.76) and the raw per-turn C
 `WakeScrubTests`, `TypedTextTests`, and 3 more. Functions: `leaky`, `consume`. Contains
 tests.
 
-[`tests/test_storm_redact.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_redact.py) · code · 53387 bytes
+[`tests/test_storm_redact.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_redact.py) · code · 53418 bytes
 
 ### test_storm_replacement.py
 
@@ -2201,7 +2201,7 @@ and the route's decision goes into the call; `decided_by` is the server's; a dec
 single-use and bound to its input's hash; a call that is gone gets a grant the retry spends
 once; scope limits by tier; "make it a rule" needs the server's sentence; revoking a default
 
-[`tests/test_storm_review.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_review.py) · code · 25279 bytes
+[`tests/test_storm_review.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_review.py) · code · 25341 bytes
 
 ### test_storm_review_queue.py
 
@@ -2238,7 +2238,7 @@ aggregate a second, a sub-agent's held call moving its run to `waiting` and back
 stopped and confirmed only by its end event, a runtime without `runs.stop`, boot after a
 crash (lost runs, the resume note), reconcile with the CLI's files, and transcript paging
 
-[`tests/test_storm_runs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_runs.py) · code · 43171 bytes
+[`tests/test_storm_runs.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_runs.py) · code · 43202 bytes
 
 ### test_storm_runs_routes.py
 
@@ -2623,4 +2623,4 @@ Pin the usage dashboard's "today" for a test. Functions: `frozen_today`. Contain
 
 [`tests/usage_clock.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/usage_clock.py) · code · 1061 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

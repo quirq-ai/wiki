@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports: `LoginSimple
 
 [`registry/astryx/templates/login-card/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/login-card/page.tsx) · code · 6802 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

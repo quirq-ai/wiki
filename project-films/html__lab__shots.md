@@ -270,4 +270,4 @@ blobs.
 
 [`html/lab/shots/firefox-two-fixed.png`](https://github.com/quirq-ai/project-films/blob/main/html/lab/shots/firefox-two-fixed.png) · binary · 25176 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

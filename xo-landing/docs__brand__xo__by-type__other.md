@@ -14,4 +14,4 @@ public API.
 
 [`docs/brand/xo/by-type/other/xo-main__step1-add-new-project-dialog.svg+xml`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/other/xo-main__step1-add-new-project-dialog.svg+xml) · code · 2105 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

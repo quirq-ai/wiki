@@ -13,4 +13,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`registry/astryx/templates/mixed-gallery/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/mixed-gallery/page.tsx) · code · 6391 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

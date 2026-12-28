@@ -27,4 +27,4 @@ executable source.
 
 [`quitter/assets/plates/record.svg`](https://github.com/quirq-ai/project-films/blob/main/quitter/assets/plates/record.svg) · code · 3712 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

@@ -16,4 +16,4 @@ before the state root had folders is moved into them.
 
 [`tests/fixtures/quirq-state/README.md`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/quirq-state/README.md) · code · 7722 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

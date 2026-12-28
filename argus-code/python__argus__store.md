@@ -35,4 +35,4 @@ Repository — all SQL lives here. Classes: `_TxState`, `Repository`. Functions:
 
 [`python/argus/store/repository.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/store/repository.py) · code · 61909 bytes
 
-_Generated 2026-12-27 12:13 UTC from `main`._
+_Generated 2026-12-28 14:56 UTC from `main`._

@@ -22,4 +22,4 @@ generated blobs.
 
 [`xo-claude-plugin/assets/captures/gh-readme@2x.png`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/assets/captures/gh-readme@2x.png) · binary · 968847 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

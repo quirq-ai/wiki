@@ -246,4 +246,4 @@ blobs.
 
 [`quirq-orbit/assets/captures/xo-site@2x.png`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/assets/captures/xo-site@2x.png) · binary · 1945584 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

@@ -70,4 +70,4 @@ Python module `test_worker.py`. Functions: `write_request`,
 
 [`tests/test_worker.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_worker.py) · code · 2953 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

@@ -14,4 +14,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-internal/public/gtm/april/daily-active-user-chart.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-internal/public/gtm/april/daily-active-user-chart.png) · binary · 134644 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

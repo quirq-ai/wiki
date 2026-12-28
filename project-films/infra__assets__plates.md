@@ -27,4 +27,4 @@ executable source.
 
 [`infra/assets/plates/tools.svg`](https://github.com/quirq-ai/project-films/blob/main/infra/assets/plates/tools.svg) · code · 7438 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

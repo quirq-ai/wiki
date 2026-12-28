@@ -41,4 +41,4 @@ executable source.
 
 [`control/assets/plates/gates.svg`](https://github.com/quirq-ai/project-films/blob/main/control/assets/plates/gates.svg) · code · 11280 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._

@@ -638,4 +638,4 @@ blobs.
 
 [`quantum-lab/assets/captures/unc-squeezed@2x.png`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/assets/captures/unc-squeezed@2x.png) · binary · 1085735 bytes
 
-_Generated 2026-12-27 12:15 UTC from `main`._
+_Generated 2026-12-28 14:58 UTC from `main`._
