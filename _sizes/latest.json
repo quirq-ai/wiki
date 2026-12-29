@@ -39,14 +39,14 @@
     },
     {
       "archived": false,
-      "bytes": 466971,
+      "bytes": 541843,
       "default_branch": "main",
       "error": null,
-      "files": 34,
+      "files": 44,
       "fork": false,
-      "github_kb": 402,
+      "github_kb": 407,
       "repo": "book",
-      "sha": "3eee1d3c27d46521ac84e27986c4ac7599800a63",
+      "sha": "87b87d5c297187c97482c9f67ffd63095f590dbd",
       "truncated": false
     },
     {
@@ -99,14 +99,14 @@
     },
     {
       "archived": false,
-      "bytes": 20626472,
+      "bytes": 20628058,
       "default_branch": "main",
       "error": null,
-      "files": 164,
+      "files": 165,
       "fork": false,
-      "github_kb": 158547,
+      "github_kb": 158551,
       "repo": "docs",
-      "sha": "fe0349a255570e5343205e553016bd74d17ccf7d",
+      "sha": "78a1ac0ed50c968bc13ee211da950621f897b1e2",
       "truncated": false
     },
     {
@@ -188,7 +188,7 @@
       "error": null,
       "files": 52,
       "fork": false,
-      "github_kb": 244,
+      "github_kb": 287,
       "repo": "gardener",
       "sha": "8681a0562de4197aec801371ed18f9ab75686e0f",
       "truncated": false
@@ -200,7 +200,7 @@
       "error": null,
       "files": 43,
       "fork": false,
-      "github_kb": 388,
+      "github_kb": 417,
       "repo": "gate",
       "sha": "766b94b54786b7821e3a14ac380508c0e021e3af",
       "truncated": false
@@ -248,7 +248,7 @@
       "error": null,
       "files": 76,
       "fork": false,
-      "github_kb": 314,
+      "github_kb": 389,
       "repo": "infra-config",
       "sha": "36fdd2b566004b680712a2209be34edec99eddce",
       "truncated": false
@@ -279,14 +279,14 @@
     },
     {
       "archived": false,
-      "bytes": 3616185,
+      "bytes": 3731826,
       "default_branch": "main",
       "error": null,
-      "files": 204,
+      "files": 285,
       "fork": false,
-      "github_kb": 34012,
+      "github_kb": 34013,
       "repo": "instants",
-      "sha": "655b08b7d5282ae8d8f6e4cdfef543ee4bcc92f4",
+      "sha": "6900082eff8fc6991e749511dbf71031e42655aa",
       "truncated": false
     },
     {
@@ -387,14 +387,14 @@
     },
     {
       "archived": false,
-      "bytes": 125137,
+      "bytes": 180875,
       "default_branch": "main",
       "error": null,
-      "files": 31,
+      "files": 38,
       "fork": false,
-      "github_kb": 154,
+      "github_kb": 163,
       "repo": "perf",
-      "sha": "d2d594b6464ffbf0802f66f88265e916975c554c",
+      "sha": "4224c0e2773ea898e924f9173a55daa8ed2a064d",
       "truncated": false
     },
     {
@@ -416,7 +416,7 @@
       "error": null,
       "files": 44,
       "fork": false,
-      "github_kb": 231,
+      "github_kb": 222,
       "repo": "qq",
       "sha": "af16f390a8b88ed7f4aa2dd50f1b683d2bc8c749",
       "truncated": false
@@ -483,38 +483,38 @@
     },
     {
       "archived": false,
-      "bytes": 209734,
+      "bytes": 353740,
       "default_branch": "main",
       "error": null,
-      "files": 65,
+      "files": 85,
       "fork": false,
-      "github_kb": 201,
+      "github_kb": 213,
       "repo": "recipes",
-      "sha": "c72b0846bb54ffbbc596b48132c11d8b2fec96f2",
+      "sha": "91c68f48958b220a67eb6302b9109086865881ac",
       "truncated": false
     },
     {
       "archived": false,
-      "bytes": 294999,
+      "bytes": 452925,
       "default_branch": "main",
       "error": null,
-      "files": 55,
+      "files": 62,
       "fork": false,
-      "github_kb": 519,
+      "github_kb": 655,
       "repo": "release",
-      "sha": "b3f6ee5622fa3dc60745fcd71c9a790501146147",
+      "sha": "94c9d9b90fe71488d33c0d88d3e5337fd1a58a10",
       "truncated": false
     },
     {
       "archived": false,
-      "bytes": 112580,
+      "bytes": 134017,
       "default_branch": "main",
       "error": null,
-      "files": 29,
+      "files": 31,
       "fork": false,
-      "github_kb": 49,
+      "github_kb": 84,
       "repo": "remote-build",
-      "sha": "e0fb71cbb16f390e839e6868524da9345c8ac3a0",
+      "sha": "ded132b7b1cbac6e3646259e0fc3113a97365d5b",
       "truncated": false
     },
     {
@@ -531,14 +531,14 @@
     },
     {
       "archived": false,
-      "bytes": 431207,
+      "bytes": 480563,
       "default_branch": "main",
       "error": null,
-      "files": 38,
+      "files": 41,
       "fork": false,
-      "github_kb": 248,
+      "github_kb": 279,
       "repo": "rollers",
-      "sha": "70972dfcd7504a95fc567376c79f4f8efc75892d",
+      "sha": "53482fb03ccea5e38fe1a62790222dfc6d761a4e",
       "truncated": false
     },
     {
@@ -567,26 +567,26 @@
     },
     {
       "archived": false,
-      "bytes": 247878,
+      "bytes": 316234,
       "default_branch": "main",
       "error": null,
-      "files": 49,
+      "files": 54,
       "fork": false,
-      "github_kb": 160,
+      "github_kb": 204,
       "repo": "sync",
-      "sha": "5b12be6458e99be4e9e7dff178574c003666a2aa",
+      "sha": "61121b5d0af357f0faea6397d656ce0adc6bc5c8",
       "truncated": false
     },
     {
       "archived": false,
-      "bytes": 602457,
+      "bytes": 753327,
       "default_branch": "main",
       "error": null,
-      "files": 58,
+      "files": 68,
       "fork": false,
-      "github_kb": 6498,
+      "github_kb": 7507,
       "repo": "test-pipelines",
-      "sha": "b26a369800ed9ac4d9d9041374736889a773e539",
+      "sha": "e1ec337034475d6ac682c993f2bc78f07275f619",
       "truncated": false
     },
     {
@@ -596,7 +596,7 @@
       "error": null,
       "files": 22,
       "fork": false,
-      "github_kb": 80,
+      "github_kb": 110,
       "repo": "toolchains",
       "sha": "c401fb18fa87af18910349442f0846444a884143",
       "truncated": false
@@ -651,14 +651,14 @@
     },
     {
       "archived": false,
-      "bytes": 45556716,
+      "bytes": 46275668,
       "default_branch": "main",
       "error": null,
-      "files": 3864,
+      "files": 3894,
       "fork": false,
-      "github_kb": 31184,
+      "github_kb": 32300,
       "repo": "wiki",
-      "sha": "01f6512922832b3cddcb51572a6541ec1f263e51",
+      "sha": "ae2e385e6c8aff56239ebc927638e46ea70dabef",
       "truncated": false
     },
     {
@@ -728,20 +728,20 @@
       "error": null,
       "files": 1360,
       "fork": true,
-      "github_kb": 28655,
+      "github_kb": 28684,
       "repo": "xo-space",
       "sha": "57f16ca302f2720ecd04eda68f795c5f40559fff",
       "truncated": false
     }
   ],
   "schema_version": 1,
-  "taken_at": "2026-12-28T17:16:42Z",
+  "taken_at": "2026-12-29T15:28:09Z",
   "totals": {
-    "bytes": 3826571910,
+    "bytes": 3828130650,
     "complete": true,
-    "files": 25774,
+    "files": 25950,
     "github_complete": true,
-    "github_kb": 3726058,
+    "github_kb": 3728657,
     "left_out": 0,
     "repos": 61
   }
