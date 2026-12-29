@@ -67,4 +67,4 @@ the screen. Classes: `Screen`, `Window`.
 
 [`codex-session/lab/window.py`](https://github.com/quirq-ai/project-films/blob/main/codex-session/lab/window.py) · code · 7217 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

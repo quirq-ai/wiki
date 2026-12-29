@@ -12,4 +12,4 @@ Markdown page “quirq_ai”. The original cinematic quirq.ai marketing site.
 
 [`Chat/quirq-ai-wiki/quirq-ai/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/quirq-ai/output/one-pager.md) · code · 1964 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

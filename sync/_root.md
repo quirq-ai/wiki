@@ -34,7 +34,7 @@ The project README (“sync”). sync owns the quirq infra (qq) repo manifest, i
 its versioned schema, the only library that reads and edits it (qqsync), and the checks that
 keep pins honest.
 
-[`README.md`](https://github.com/quirq-ai/sync/blob/main/README.md) · code · 13912 bytes
+[`README.md`](https://github.com/quirq-ai/sync/blob/main/README.md) · code · 17017 bytes
 
 ### pyproject.toml
 
@@ -42,6 +42,6 @@ TOML config `pyproject.toml`. Sections: `build-system`, `project`, `project.opti
 dependencies`, `project.scripts`, `tool.setuptools.packages.find`, `tool.setuptools.package-
 data`, `tool.pytest.ini_options`. Python project metadata and tool configuration.
 
-[`pyproject.toml`](https://github.com/quirq-ai/sync/blob/main/pyproject.toml) · code · 642 bytes
+[`pyproject.toml`](https://github.com/quirq-ai/sync/blob/main/pyproject.toml) · code · 660 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

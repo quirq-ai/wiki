@@ -48,4 +48,4 @@ _template/README.md:7). The three states the hub shows, with the README's own me
 
 [`research/assets/plates/src/state.mjs`](https://github.com/quirq-ai/project-films/blob/main/research/assets/plates/src/state.mjs) · code · 4565 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

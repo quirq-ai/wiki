@@ -10,6 +10,6 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 A stand-in test runner for the retry tests: reads cases.txt in the current directory.
 
-[`tests/fixtures/fake_runner.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/fixtures/fake_runner.py) · code · 1358 bytes
+[`tests/fixtures/fake_runner.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/fixtures/fake_runner.py) · code · 1654 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

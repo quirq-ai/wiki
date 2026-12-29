@@ -25,6 +25,6 @@ export const metadata = { title: "Sources" }; export const dynamic = "force-dyna
 exports: `SourcesPage`, `metadata`, `dynamic`. Wired into a Next.js app (App Router or Next
 APIs).
 
-[`app/sources/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/sources/page.tsx) · code · 1071 bytes
+[`app/sources/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/sources/page.tsx) · code · 1190 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

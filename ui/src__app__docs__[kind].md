@@ -13,4 +13,4 @@ type Params = PageProps["params"] Notable exports: `generateStaticParams`,
 
 [`src/app/docs/[kind]/page.tsx`](https://github.com/quirq-ai/ui/blob/main/src/app/docs/[kind]/page.tsx) · code · 1433 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -36,7 +36,7 @@ The project README (“remote-build”). Part of quirq infra ("qq"), quirq-ai's 
 repos in any language. This repo is where actions run and how their results are reused: the
 executor interface and the action cache.
 
-[`README.md`](https://github.com/quirq-ai/remote-build/blob/main/README.md) · code · 4812 bytes
+[`README.md`](https://github.com/quirq-ai/remote-build/blob/main/README.md) · code · 7549 bytes
 
 ### pyproject.toml
 
@@ -44,6 +44,6 @@ TOML config `pyproject.toml`. Sections: `build-system`, `project`, `project.opti
 dependencies`, `project.scripts`, `tool.setuptools.packages.find`,
 `tool.pytest.ini_options`. Python project metadata and tool configuration.
 
-[`pyproject.toml`](https://github.com/quirq-ai/remote-build/blob/main/pyproject.toml) · code · 796 bytes
+[`pyproject.toml`](https://github.com/quirq-ai/remote-build/blob/main/pyproject.toml) · code · 1104 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

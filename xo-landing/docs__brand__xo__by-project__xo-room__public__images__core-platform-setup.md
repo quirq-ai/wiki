@@ -166,4 +166,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-room/public/images/core-platform-setup/vs-code-server-9.jpeg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-room/public/images/core-platform-setup/vs-code-server-9.jpeg) · binary · 71697 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -16,8 +16,15 @@ The adapters: one module or package per target kind, named after the kind with -
 
 Shared by the Python kinds (python-service, pytest): one virtualenv per repo checkout, made
 from the pinned CPython, under .qq/venv so it is never an input. Functions:
-`pinned_version`, `version_check`, `venv_actions`, `install`. Contains tests.
+`pinned_version`, `version_check`, `venv_actions`, `requirements_file`, `install`, `vendor`.
+Contains tests.
 
-[`src/qqrecipes/adapters/_python.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/_python.py) · code · 3608 bytes
+[`src/qqrecipes/adapters/_python.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/_python.py) · code · 7345 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+### _vendor_python.py
+
+Scripts that vendor and offline fetch run with the target's own interpreter.
+
+[`src/qqrecipes/adapters/_vendor_python.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/_vendor_python.py) · code · 19740 bytes
+
+_Generated 2026-12-29 14:06 UTC from `main`._

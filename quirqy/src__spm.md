@@ -52,4 +52,4 @@ Sway Fy, Yaw moment N about the vessel CG (N, N·m). World frame: +x east, +z no
 
 [`src/spm/tanker.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/spm/tanker.js) · code · 6697 bytes
 
-_Generated 2026-12-28 14:58 UTC from `quirq`._
+_Generated 2026-12-29 14:06 UTC from `quirq`._

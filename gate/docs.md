@@ -15,4 +15,4 @@ command, from the gate commit the coordinator names.
 
 [`docs/apply-settings.md`](https://github.com/quirq-ai/gate/blob/main/docs/apply-settings.md) · code · 23942 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

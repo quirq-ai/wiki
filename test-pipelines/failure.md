@@ -12,6 +12,6 @@ GitHub Action metadata (`action.yml`). Open a failure record (V0-TST-04, plan §
 mirror it to one labelled GitHub issue. For the canary pipeline (held canary, rollback) and
 the gardener (auto-revert).
 
-[`failure/action.yml`](https://github.com/quirq-ai/test-pipelines/blob/main/failure/action.yml) · code · 7931 bytes
+[`failure/action.yml`](https://github.com/quirq-ai/test-pipelines/blob/main/failure/action.yml) · code · 8317 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

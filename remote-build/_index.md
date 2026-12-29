@@ -8,8 +8,8 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/remote-build.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-10-21T19:07:17Z`
-- Snapshot SHA: `e0fb71cbb16f`
+- Last push: `2026-12-29T05:03:29Z`
+- Snapshot SHA: `ded132b7b1cb`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -18,6 +18,9 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | (repository root) | 5 | [_root.md](_root.md) |
 | `.github` | 1 | [.github.md](.github.md) |
 | `.github/workflows` | 2 | [.github__workflows.md](.github__workflows.md) |
+| `cache` | 0 | [cache.md](cache.md) |
+| `cache/restore` | 1 | [cache__restore.md](cache__restore.md) |
+| `cache/save` | 1 | [cache__save.md](cache__save.md) |
 | `infra` | 1 | [infra.md](infra.md) |
 | `selftest` | 1 | [selftest.md](selftest.md) |
 | `src` | 0 | [src.md](src.md) |
@@ -25,4 +28,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/qqrbe/backends` | 3 | [src__qqrbe__backends.md](src__qqrbe__backends.md) |
 | `tests` | 8 | [tests.md](tests.md) |
 
-_Generated 2026-12-28 14:58 UTC._
+_Generated 2026-12-29 14:06 UTC._

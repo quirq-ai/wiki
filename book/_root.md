@@ -23,12 +23,26 @@ Extensionless file `.gitattributes`. text=auto eol=lf *.png binary *.woff2 binar
 
 ### .gitignore
 
-`.gitignore` tells git or Docker which paths to omit. It currently lists 13 pattern(s)
-including `node_modules/`, `data/`, `config/booking.json`, `config/agent-token`, `.test-
-tmp/`, `.deploy-*`, `.env*`, `config/service-account*.json`, and 5 more. Generated and
+`.gitignore` tells git or Docker which paths to omit. It currently lists 15 pattern(s)
+including `node_modules/`, `data/`, `config/booking.json`, `config/agent-token`,
+`config/calendar-url`, `config/logo.*`, `.test-tmp/`, `.deploy-*`, and 7 more. Generated and
 secret files matching these patterns are not in the clone the wiki summarizes.
 
-[`.gitignore`](https://github.com/quirq-ai/book/blob/main/.gitignore) · other · 173 bytes
+[`.gitignore`](https://github.com/quirq-ai/book/blob/main/.gitignore) · other · 207 bytes
+
+### AGENTS.md
+
+The agent/workspace instructions (“Book: instructions for coding agents”). Book is a self-
+hosted booking page. One Node.js process, no dependencies, no build step. README.md explains
+the product, docs/agents.md the HTTP API, docs/deployment.md hosting.
+
+[`AGENTS.md`](https://github.com/quirq-ai/book/blob/main/AGENTS.md) · code · 3890 bytes
+
+### CLAUDE.md
+
+The Claude Code instructions. @AGENTS.md.
+
+[`CLAUDE.md`](https://github.com/quirq-ai/book/blob/main/CLAUDE.md) · code · 11 bytes
 
 ### Dockerfile
 
@@ -50,7 +64,7 @@ redistribution.
 
 The project README (“Book”). Self-hosted booking for people and agents, by Quirq.
 
-[`README.md`](https://github.com/quirq-ai/book/blob/main/README.md) · code · 7921 bytes
+[`README.md`](https://github.com/quirq-ai/book/blob/main/README.md) · code · 10843 bytes
 
 ### THIRD_PARTY_NOTICES.md
 
@@ -58,7 +72,7 @@ Markdown page “Third-party notices”. public/fonts/Inter-roman.var.woff2 is I
 Inter Project Authors, distributed under the SIL Open Font License 1.1. Its complete license
 and copyright notice are in [public/fonts/LICENSE.txt](public/fonts/LICENSE.txt).
 
-[`THIRD_PARTY_NOTICES.md`](https://github.com/quirq-ai/book/blob/main/THIRD_PARTY_NOTICES.md) · code · 540 bytes
+[`THIRD_PARTY_NOTICES.md`](https://github.com/quirq-ai/book/blob/main/THIRD_PARTY_NOTICES.md) · code · 635 bytes
 
 ### package.json
 
@@ -68,4 +82,4 @@ with month and week calendars and a dependency-free scheduling API. Scripts: `st
 
 [`package.json`](https://github.com/quirq-ai/book/blob/main/package.json) · code · 578 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

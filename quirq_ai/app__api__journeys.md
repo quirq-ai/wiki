@@ -23,4 +23,4 @@ deliberatel Notable exports: `GET`, `POST`, `dynamic`.
 
 [`app/api/journeys/route.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/api/journeys/route.ts) · code · 3380 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

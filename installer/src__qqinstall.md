@@ -48,4 +48,4 @@ V0-INS-01: read the channel manifest and resolve a channel to a commit and diges
 
 [`src/qqinstall/manifest.py`](https://github.com/quirq-ai/installer/blob/main/src/qqinstall/manifest.py) · code · 8501 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

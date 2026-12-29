@@ -158,4 +158,4 @@ folder. Notable exports: `mapHtml`, `map`, `mapCss`, `marks`, `PDF`.
 
 [`chromium-deps/src/scenes/_map.mjs`](https://github.com/quirq-ai/project-films/blob/main/chromium-deps/src/scenes/_map.mjs) · code · 2442 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

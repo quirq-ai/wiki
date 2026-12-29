@@ -22,6 +22,16 @@ Small static visuals for the post page. Server and client safe. Notable exports:
 
 [`components/post/charts.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/charts.tsx) · code · 2481 bytes
 
+### delete-post.tsx
+
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent,
+AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle,
+AlertDialogTrigger, } from "@/components/ui/alert-dialog" Notable exports: `deletePost`,
+`DeletePostDialog`, `DeletePostButton`. Wired into a Next.js app (App Router or Next APIs).
+Marked `'use client'` so it runs in the browser.
+
+[`components/post/delete-post.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/delete-post.tsx) · code · 3267 bytes
+
 ### markdown.tsx
 
 A tiny, safe markdown renderer: builds React elements, never raw HTML. Supports headings,
@@ -51,7 +61,15 @@ function Pill({ label, onClick, active = false, children, }: { label: string; on
 void; active?: boolean; children: React.ReactNode; }) { return ( Notable exports: `Section`,
 `PostView`. Marked `'use client'` so it runs in the browser.
 
-[`components/post/post-view.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/post-view.tsx) · code · 10651 bytes
+[`components/post/post-view.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/post-view.tsx) · code · 10905 bytes
+
+### reactions.tsx
+
+type Vote = "up" | "down"; type Summary = { up: number; down: number; mine: Vote | null;
+canReact: boolean } Notable exports: `Reactions`. Marked `'use client'` so it runs in the
+browser.
+
+[`components/post/reactions.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/reactions.tsx) · code · 2837 bytes
 
 ### regenerate.tsx
 
@@ -71,4 +89,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`components/post/share.tsx`](https://github.com/quirq-ai/instants/blob/main/components/post/share.tsx) · code · 4268 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

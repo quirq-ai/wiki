@@ -34,4 +34,4 @@ executable source.
 
 [`tube/assets/plates/routes.svg`](https://github.com/quirq-ai/project-films/blob/main/tube/assets/plates/routes.svg) · code · 17711 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

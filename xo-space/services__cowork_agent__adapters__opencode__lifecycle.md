@@ -22,4 +22,4 @@ value. Classes: `Login`. Functions: `db_path`, `read_only_uri`, `stamp`, `active
 
 [`services/cowork_agent/adapters/opencode/lifecycle/logins.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/opencode/lifecycle/logins.py) · code · 2436 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

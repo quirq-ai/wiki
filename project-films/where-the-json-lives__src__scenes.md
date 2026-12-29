@@ -267,4 +267,4 @@ Notable exports: `TS`, `cabinet`, `rotor`.
 
 [`where-the-json-lives/src/scenes/_turnstile.mjs`](https://github.com/quirq-ai/project-films/blob/main/where-the-json-lives/src/scenes/_turnstile.mjs) · code · 2180 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -12,4 +12,4 @@ Markdown page “wiki”. The generated wiki of every public repo's code.
 
 [`Chat/quirq-ai-wiki/wiki/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/wiki/output/one-pager.md) · code · 1928 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

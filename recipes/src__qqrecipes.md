@@ -23,10 +23,10 @@ Run a bench action: start its service, measure, tear it down (V0-PRF-01). Classe
 
 qqrecipes: list adapters, check them against infra-config, plan and run a goal. Runnable as
 a script via `if __name__ == '__main__'`. Functions: `cmd_kinds`, `check_kinds`,
-`cmd_check_kinds`, `cmd_plan`, `parse_toolchains`, `cmd_execute`, `serve_foreground`,
-`main`.
+`cmd_check_kinds`, `cmd_plan`, `parse_toolchains`, `check_out_folder`, `cmd_execute`,
+`serve_foreground`, and 1 more.
 
-[`src/qqrecipes/cli.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/cli.py) · code · 10580 bytes
+[`src/qqrecipes/cli.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/cli.py) · code · 12165 bytes
 
 ### contract.py
 
@@ -35,7 +35,7 @@ Classes: `State`, `ContractError`, `Target`, `Context`, `Service`, `Bench`, `Act
 `Plan`, and 1 more. Functions: `is_placeholder_digest`, `host_platform`,
 `recipes_fingerprint`.
 
-[`src/qqrecipes/contract.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/contract.py) · code · 14482 bytes
+[`src/qqrecipes/contract.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/contract.py) · code · 14850 bytes
 
 ### digest.py
 
@@ -56,15 +56,15 @@ The one loader: a kind name resolves to its adapter. Classes: `AdapterNotFound`.
 From a manifest and a goal to an ordered list of Plans. Functions: `stages`, `context`,
 `order`, `plan`.
 
-[`src/qqrecipes/plan.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/plan.py) · code · 2735 bytes
+[`src/qqrecipes/plan.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/plan.py) · code · 2913 bytes
 
 ### runner.py
 
 Run actions on this machine. Core file: names no language or tool. Classes: `Env`,
-`ActionResult`. Functions: `slug`, `run`, `junit_path`, `native_junit`,
+`ActionResult`. Functions: `slug`, `run`, `stop_group`, `junit_path`, `native_junit`,
 `junit_has_failures`, `write_junit`.
 
-[`src/qqrecipes/runner.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/runner.py) · code · 6553 bytes
+[`src/qqrecipes/runner.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/runner.py) · code · 7824 bytes
 
 ### service.py
 
@@ -74,4 +74,4 @@ Classes: `Probe`, `Deployment`, `_SameHostRedirects`. Functions: `free_port`, `g
 
 [`src/qqrecipes/service.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/service.py) · code · 9195 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

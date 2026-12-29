@@ -12,4 +12,4 @@ Markdown page “gates”. Claude's working agent for suraj's Claude Duet projec
 
 [`Chat/gates/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/gates/output/one-pager.md) · code · 492 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

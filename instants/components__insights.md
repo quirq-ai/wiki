@@ -10,8 +10,8 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Hand-built, accessible SVG and HTML charts for the insights dashboard. Server-renderable.
 Notable exports: `Section`, `Stat`, `ColumnChart`, `BarList`, `StackedBar`, `Ring`,
-`seriesColor`. Wired into a Next.js app (App Router or Next APIs).
+`RatioList`, `seriesColor`. Wired into a Next.js app (App Router or Next APIs).
 
-[`components/insights/charts.tsx`](https://github.com/quirq-ai/instants/blob/main/components/insights/charts.tsx) · code · 7006 bytes
+[`components/insights/charts.tsx`](https://github.com/quirq-ai/instants/blob/main/components/insights/charts.tsx) · code · 8018 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

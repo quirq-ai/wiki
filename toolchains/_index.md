@@ -8,7 +8,7 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/toolchains.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-10-21T19:07:07Z`
+- Last push: `2026-12-28T22:50:47Z`
 - Snapshot SHA: `c401fb18fa87`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -25,4 +25,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `toolchains/python` | 2 | [toolchains__python.md](toolchains__python.md) |
 | `tools` | 3 | [tools.md](tools.md) |
 
-_Generated 2026-12-28 14:58 UTC._
+_Generated 2026-12-29 14:06 UTC._

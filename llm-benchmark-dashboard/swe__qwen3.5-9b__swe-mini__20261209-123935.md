@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/qwen3.5-9b__swe-mini__20261209-123935/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/qwen3.5-9b__swe-mini__20261209-123935/results.csv) · code · 7088 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

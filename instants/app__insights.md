@@ -26,6 +26,6 @@ export const metadata = { title: "Insights" }; export const dynamic = "force-dyn
 Notable exports: `InsightsPage`, `metadata`, `dynamic`. Wired into a Next.js app (App Router
 or Next APIs).
 
-[`app/insights/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/insights/page.tsx) · code · 9914 bytes
+[`app/insights/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/insights/page.tsx) · code · 10662 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

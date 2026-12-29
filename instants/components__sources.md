@@ -23,7 +23,7 @@ AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, 
 Folder = SourceStatus["folders"][number] & { root: string } Notable exports: `SourcesView`,
 `STATE_STYLE`. Wired into a Next.js app (App Router or Next APIs).
 
-[`components/sources/sources-view.tsx`](https://github.com/quirq-ai/instants/blob/main/components/sources/sources-view.tsx) · code · 12997 bytes
+[`components/sources/sources-view.tsx`](https://github.com/quirq-ai/instants/blob/main/components/sources/sources-view.tsx) · code · 14862 bytes
 
 ### space-card.tsx
 
@@ -44,4 +44,4 @@ browser.
 
 [`components/sources/use-generate.ts`](https://github.com/quirq-ai/instants/blob/main/components/sources/use-generate.ts) · code · 4966 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

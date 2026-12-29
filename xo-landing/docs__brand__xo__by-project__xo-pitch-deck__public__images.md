@@ -49,4 +49,4 @@ blobs.
 
 [`docs/brand/xo/by-project/xo-pitch-deck/public/images/xo-launch.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-pitch-deck/public/images/xo-launch.png) · binary · 96620 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

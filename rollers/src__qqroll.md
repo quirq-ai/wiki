@@ -15,9 +15,10 @@ qqroll: rollers for quirq infra (qq).
 ### cli.py
 
 The qqroll command line. Runnable as a script via `if __name__ == '__main__'`. Functions:
-`cmd_dependabot`, `cmd_roll`, `cmd_rotation`, `cmd_repos`, `build_parser`, `main`.
+`cmd_dependabot`, `cmd_roll`, `cmd_rotation`, `cmd_pins`, `cmd_pins_rotation`, `cmd_repos`,
+`build_parser`, `main`.
 
-[`src/qqroll/cli.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/cli.py) · code · 10401 bytes
+[`src/qqroll/cli.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/cli.py) · code · 15119 bytes
 
 ### config.py
 
@@ -44,6 +45,14 @@ more.
 
 [`src/qqroll/land_check.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/land_check.py) · code · 45594 bytes
 
+### pins.py
+
+Commit pins: roll the qq repos that other repos use by pinned commit (V1-ROL-01,
+"adapters"). Classes: `PinError`, `Pin`, `Change`, `Plan`. Functions: `scan_lines`, `scan`,
+`apply`, `plan`, `file_modes`, `is_example`, `tracked_files`, `title`, and 3 more.
+
+[`src/qqroll/pins.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/pins.py) · code · 14700 bytes
+
 ### promoted.py
 
 The toolchains quirq-ai/toolchains promoted: the pins the toolchain roller moves repos to.
@@ -66,4 +75,4 @@ roll its manifest to the promoted digests and open (or refresh) one roll PR. Cla
 
 [`src/qqroll/rotation.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/rotation.py) · code · 6187 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

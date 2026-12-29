@@ -45,4 +45,4 @@ each push the moment the hub reports it, push; default every 3 s).
 
 [`space-hub/assets/plates/src/sync.mjs`](https://github.com/quirq-ai/project-films/blob/main/space-hub/assets/plates/src/sync.mjs) · code · 7085 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

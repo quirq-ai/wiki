@@ -19,7 +19,7 @@ Turn local research folders into Instants posts. npm run research every folder u
 default roots (cached) npm run research -- --force regenerate everything npm run research --
 <path...> only these folders or files npm run research -- --concurrency 2.
 
-[`scripts/research.mjs`](https://github.com/quirq-ai/instants/blob/main/scripts/research.mjs) · code · 1804 bytes
+[`scripts/research.mjs`](https://github.com/quirq-ai/instants/blob/main/scripts/research.mjs) · code · 1829 bytes
 
 ### vendor-spacehub.mjs
 
@@ -36,4 +36,4 @@ simulated agent, tiny test mp4.
 
 [`scripts/video.mjs`](https://github.com/quirq-ai/instants/blob/main/scripts/video.mjs) · code · 1284 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

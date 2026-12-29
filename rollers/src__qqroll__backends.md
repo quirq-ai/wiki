@@ -18,6 +18,6 @@ launchpad (quirq's own cloud) later. Classes: `BackendError`. Functions: `load`.
 The github backend: read a file from a repo and open or update a roll PR, over the REST API.
 Classes: `Backend`. Functions: `_urllib_request`, `_tool_env`, `_run`.
 
-[`src/qqroll/backends/github.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/backends/github.py) · code · 10593 bytes
+[`src/qqroll/backends/github.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/backends/github.py) · code · 13286 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

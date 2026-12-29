@@ -23,6 +23,20 @@ Automated test file.
 
 [`test/flow.test.js`](https://github.com/quirq-ai/book/blob/main/test/flow.test.js) · code · 16115 bytes
 
+### ics.test.js
+
+Shaped like Google Calendar's "Secret address in iCal format": CRLF lines, folding,
+VTIMEZONE, attendees. Automated test file.
+
+[`test/ics.test.js`](https://github.com/quirq-ai/book/blob/main/test/ics.test.js) · code · 8437 bytes
+
+### setup.test.js
+
+const TOKEN = 'agent-token-0123456789abcdefghijkl'; const quiet = { info() {}, error() {} };
+const SVG = '' Automated test file.
+
+[`test/setup.test.js`](https://github.com/quirq-ai/book/blob/main/test/setup.test.js) · code · 7417 bytes
+
 ### slots.test.js
 
 test('time zones: Kolkata has no DST, New York does', () => {
@@ -33,4 +47,12 @@ Date('2026-12-01T12:00:00Z')), -300); assert.equal(zon Automated test file.
 
 [`test/slots.test.js`](https://github.com/quirq-ai/book/blob/main/test/slots.test.js) · code · 2689 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+### sync.test.js
+
+const TOKEN = 'agent-token-0123456789abcdefghijkl'; const SECRET = 'https://calendar.google.
+com/calendar/ical/suraj%40quirq.ai/private-0123456789abcdef0123456789abcdef/basic.ics';
+const quiet = { info() {}, error() {} } Automated test file.
+
+[`test/sync.test.js`](https://github.com/quirq-ai/book/blob/main/test/sync.test.js) · code · 9300 bytes
+
+_Generated 2026-12-29 14:04 UTC from `main`._

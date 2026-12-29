@@ -35,7 +35,15 @@ The project README (“perf”). Part of quirq infra ("qq"), quirq-ai's CI/CD sy
 in any language. This repo records performance on every post-submit commit, so v1 can alert
 on regressions and v2 can bisect them.
 
-[`README.md`](https://github.com/quirq-ai/perf/blob/main/README.md) · code · 6175 bytes
+[`README.md`](https://github.com/quirq-ai/perf/blob/main/README.md) · code · 10332 bytes
+
+### pins.toml
+
+TOML config `pins.toml`. Other qq repos this one reads, by pinned commit (never copied).
+Policy comes from infra-config. TODO(expert): let rollers move these pins. Sections: `infra-
+config`.
+
+[`pins.toml`](https://github.com/quirq-ai/perf/blob/main/pins.toml) · code · 330 bytes
 
 ### pyproject.toml
 
@@ -46,4 +54,4 @@ configuration.
 
 [`pyproject.toml`](https://github.com/quirq-ai/perf/blob/main/pyproject.toml) · code · 1374 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

@@ -8,8 +8,8 @@ Instants turns folders of past research and experiments into Instagram-style car
 - [Activity history](../_activity/repos/instants.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-11-27T07:54:25Z`
-- Snapshot SHA: `655b08b7d528`
+- Last push: `2026-12-28T19:35:28Z`
+- Snapshot SHA: `6900082eff8f`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -25,6 +25,10 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `app/api/activity` | 1 | [app__api__activity.md](app__api__activity.md) |
 | `app/api/generate` | 1 | [app__api__generate.md](app__api__generate.md) |
 | `app/api/open` | 1 | [app__api__open.md](app__api__open.md) |
+| `app/api/posts` | 0 | [app__api__posts.md](app__api__posts.md) |
+| `app/api/posts/[slug]` | 1 | [app__api__posts__[slug].md](app__api__posts__[slug].md) |
+| `app/api/reactions` | 0 | [app__api__reactions.md](app__api__reactions.md) |
+| `app/api/reactions/[slug]` | 1 | [app__api__reactions__[slug].md](app__api__reactions__[slug].md) |
 | `app/api/sources` | 1 | [app__api__sources.md](app__api__sources.md) |
 | `app/api/space` | 1 | [app__api__space.md](app__api__space.md) |
 | `app/api/unlock` | 1 | [app__api__unlock.md](app__api__unlock.md) |
@@ -47,7 +51,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `components/feed` | 3 | [components__feed.md](components__feed.md) |
 | `components/insights` | 1 | [components__insights.md](components__insights.md) |
 | `components/library` | 4 | [components__library.md](components__library.md) |
-| `components/post` | 8 | [components__post.md](components__post.md) |
+| `components/post` | 10 | [components__post.md](components__post.md) |
 | `components/search` | 1 | [components__search.md](components__search.md) |
 | `components/shell` | 4 | [components__shell.md](components__shell.md) |
 | `components/slides` | 9 | [components__slides.md](components__slides.md) |
@@ -59,12 +63,15 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `docs/media` | 5 | [docs__media.md](docs__media.md) |
 | `hooks` | 1 | [hooks.md](hooks.md) |
 | `lib` | 1 | [lib.md](lib.md) |
+| `lib/hub` | 1 | [lib__hub.md](lib__hub.md) |
+| `lib/hub/module_bindings` | 73 | [lib__hub__module_bindings.md](lib__hub__module_bindings.md) |
+| `lib/hub/module_bindings/types` | 2 | [lib__hub__module_bindings__types.md](lib__hub__module_bindings__types.md) |
 | `lib/research` | 5 | [lib__research.md](lib__research.md) |
-| `lib/server` | 4 | [lib__server.md](lib__server.md) |
+| `lib/server` | 5 | [lib__server.md](lib__server.md) |
 | `public` | 5 | [public.md](public.md) |
 | `public/work` | 6 | [public__work.md](public__work.md) |
 | `research` | 10 | [research.md](research.md) |
 | `scripts` | 4 | [scripts.md](scripts.md) |
 | `vendor` | 2 | [vendor.md](vendor.md) |
 
-_Generated 2026-12-28 14:57 UTC._
+_Generated 2026-12-29 14:04 UTC._

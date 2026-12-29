@@ -13,4 +13,4 @@ import type { PrismTheme } from 'prism-react-renderer' Notable exports: `lightTh
 
 [`src/components/CodeBlock/theme.ts`](https://github.com/quirq-ai/website/blob/main/src/components/CodeBlock/theme.ts) · code · 4048 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

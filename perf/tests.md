@@ -8,9 +8,16 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### conftest.py
 
-Python module `conftest.py`. Functions: `next_dist`, `git`, `product_repo`. Contains tests.
+Python module `conftest.py`. Functions: `next_dist`, `git`, `product_repo`, `config_root`.
+Contains tests.
 
-[`tests/conftest.py`](https://github.com/quirq-ai/perf/blob/main/tests/conftest.py) · code · 2068 bytes
+[`tests/conftest.py`](https://github.com/quirq-ai/perf/blob/main/tests/conftest.py) · code · 2525 bytes
+
+### test_alerts.py
+
+V1-PRF-01: a sustained regression on a stored benchmark alerts the gardener.
+
+[`tests/test_alerts.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_alerts.py) · code · 16771 bytes
 
 ### test_bench.py
 
@@ -18,6 +25,16 @@ Python module `test_bench.py`. Functions: `write`, `test_read_values_sorted`,
 `test_read_errors`. Contains tests.
 
 [`tests/test_bench.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_bench.py) · code · 1181 bytes
+
+### test_budget.py
+
+V1-PRF-02: a planted size jump fails the bundle-size budget. Functions: `limits_for`,
+`test_within_budget_passes`, `test_planted_size_jump_fails_the_check`,
+`test_a_budgeted_value_that_cannot_be_measured_fails`, `test_bad_limits_are_refused`,
+`test_not_a_build_fails`, `test_the_action_runs_qqperf_from_source`,
+`test_one_value_over_fails_even_when_the_other_is_within`. Contains tests.
+
+[`tests/test_budget.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_budget.py) · code · 3981 bytes
 
 ### test_cli.py
 
@@ -77,11 +94,8 @@ Python module `test_store.py`. Functions: `rec`, `test_put_and_read`,
 
 ### test_workflows.py
 
-Python module `test_workflows.py`. Functions: `test_tools_qqperf_runs_from_source`,
-`test_publish_uses_the_qqresults_pin`, `test_trusted_jobs_install_nothing`,
-`test_store_downloads_each_leg_by_name`, `test_store_skips_an_empty_ledger_directory`.
-Contains tests.
+Python module `test_workflows.py`.
 
-[`tests/test_workflows.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_workflows.py) · code · 2649 bytes
+[`tests/test_workflows.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_workflows.py) · code · 3900 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

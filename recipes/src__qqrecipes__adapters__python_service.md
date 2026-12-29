@@ -11,6 +11,6 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 python-service: a Python server or app run from source on the pinned CPython. Classes:
 `PythonService`. Functions: `compile_roots`.
 
-[`src/qqrecipes/adapters/python_service/__init__.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/python_service/__init__.py) · code · 3492 bytes
+[`src/qqrecipes/adapters/python_service/__init__.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/python_service/__init__.py) · code · 3598 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -10,16 +10,21 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Tiny client for the booking page's agent API. Claude's 10-minute monitor runs it.
 
-[`tools/agent.mjs`](https://github.com/quirq-ai/book/blob/main/tools/agent.mjs) · code · 3319 bytes
+[`tools/agent.mjs`](https://github.com/quirq-ai/book/blob/main/tools/agent.mjs) · code · 3754 bytes
+
+### calendar.mjs
+
+Connect your Google Calendar: paste its secret iCal address once. This checks it from your
+computer, shows what it read, and saves it to config/calendar-url (ignored by Git, included
+in your built image).
+
+[`tools/calendar.mjs`](https://github.com/quirq-ai/book/blob/main/tools/calendar.mjs) · code · 3815 bytes
 
 ### setup.mjs
 
-const tokenFile = new URL('../config/agent-token', import.meta.url); const configFile = new
-URL('../config/booking.json', import.meta.url); const example = new
-URL('../config/booking.example.json', import.meta.url); if (!fs.existsSync(tokenFile))
-fs.writeFileSync(tokenFile, crypto.randomBytes(32).toString('base64url') + '\n', { mode:
-0o600, flag: 'wx' }); co.
+Prepares config/booking.json and the agent token. Coding agents run it with the host's
+answers (see AGENTS.md); it can be run again at any time and only changes what you pass.
 
-[`tools/setup.mjs`](https://github.com/quirq-ai/book/blob/main/tools/setup.mjs) · code · 1021 bytes
+[`tools/setup.mjs`](https://github.com/quirq-ai/book/blob/main/tools/setup.mjs) · code · 7558 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

@@ -12,4 +12,4 @@ The project README (“internal-docs”). euler.
 
 [`Chat/quirq-ai-wiki/internal-docs/README.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/internal-docs/README.md) · code · 434 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

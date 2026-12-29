@@ -20,4 +20,4 @@ const location = path => new URL(path, 'https://quirqy.example') Automated test 
 
 [`src/nav/routes.test.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/nav/routes.test.js) · code · 3173 bytes
 
-_Generated 2026-12-28 14:58 UTC from `quirq`._
+_Generated 2026-12-29 14:06 UTC from `quirq`._

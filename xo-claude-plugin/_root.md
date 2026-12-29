@@ -31,4 +31,4 @@ registry.xo.builders, waits for the release and gives you the URL.
 
 [`README.md`](https://github.com/quirq-ai/xo-claude-plugin/blob/main/README.md) · code · 3904 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

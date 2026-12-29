@@ -18,15 +18,15 @@ The local action cache and the fallback counters (V0-RBE-02). Classes: `Fallback
 `ActionCache`, `CachingExecutor`, `FallbackExecutor`. Functions: `_hex`, `_note`,
 `_atomic_write`.
 
-[`src/qqrbe/cache.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/cache.py) · code · 11601 bytes
+[`src/qqrbe/cache.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/cache.py) · code · 14221 bytes
 
 ### cli.py
 
 qqrbe: run REAPI-shaped actions on an executor backend. Runnable as a script via `if
 __name__ == '__main__'`. Functions: `parse_options`, `cache_dir`, `build_executor`,
-`cmd_exec`, `cmd_selftest`, `cmd_compare`, `cmd_worker`, `cmd_worker_source`, and 3 more.
+`cmd_exec`, `cmd_selftest`, `cmd_compare`, `cmd_worker`, `cmd_worker_source`, and 4 more.
 
-[`src/qqrbe/cli.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/cli.py) · code · 7776 bytes
+[`src/qqrbe/cli.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/cli.py) · code · 9436 bytes
 
 ### errors.py
 
@@ -65,4 +65,4 @@ Functions: `read_request`, `run`, `source_outputs`.
 
 [`src/qqrbe/worker.py`](https://github.com/quirq-ai/remote-build/blob/main/src/qqrbe/worker.py) · code · 4088 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

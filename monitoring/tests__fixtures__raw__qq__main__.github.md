@@ -15,4 +15,4 @@ never change them. workflows and this file.
 
 [`tests/fixtures/raw/qq/main/.github/CODEOWNERS`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/qq/main/.github/CODEOWNERS) · other · 650 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

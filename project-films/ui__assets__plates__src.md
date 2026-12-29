@@ -42,4 +42,4 @@ Shared toolkit for the engraved plates. Plain Node, no dependencies, determinist
 
 [`ui/assets/plates/src/lib.mjs`](https://github.com/quirq-ai/project-films/blob/main/ui/assets/plates/src/lib.mjs) · code · 9082 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

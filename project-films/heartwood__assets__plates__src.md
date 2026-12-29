@@ -60,4 +60,4 @@ to 905.
 
 [`heartwood/assets/plates/src/splat.mjs`](https://github.com/quirq-ai/project-films/blob/main/heartwood/assets/plates/src/splat.mjs) · code · 6630 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

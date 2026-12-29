@@ -8,8 +8,8 @@ rollers moves pinned dependencies and toolchains forward for quirq infra (qq), t
 - [Activity history](../_activity/repos/rollers.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-10-21T19:07:33Z`
-- Snapshot SHA: `70972dfcd750`
+- Last push: `2026-12-28T22:50:24Z`
+- Snapshot SHA: `53482fb03cce`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -17,7 +17,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | --- | ---: | --- |
 | (repository root) | 6 | [_root.md](_root.md) |
 | `.github` | 1 | [.github.md](.github.md) |
-| `.github/workflows` | 2 | [.github__workflows.md](.github__workflows.md) |
+| `.github/workflows` | 3 | [.github__workflows.md](.github__workflows.md) |
 | `generated` | 0 | [generated.md](generated.md) |
 | `generated/github` | 0 | [generated__github.md](generated__github.md) |
 | `generated/github/innernet` | 0 | [generated__github__innernet.md](generated__github__innernet.md) |
@@ -29,9 +29,9 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `infra` | 1 | [infra.md](infra.md) |
 | `requirements` | 2 | [requirements.md](requirements.md) |
 | `src` | 0 | [src.md](src.md) |
-| `src/qqroll` | 8 | [src__qqroll.md](src__qqroll.md) |
+| `src/qqroll` | 9 | [src__qqroll.md](src__qqroll.md) |
 | `src/qqroll/backends` | 2 | [src__qqroll__backends.md](src__qqroll__backends.md) |
-| `tests` | 9 | [tests.md](tests.md) |
+| `tests` | 10 | [tests.md](tests.md) |
 | `tests/fixtures` | 3 | [tests__fixtures.md](tests__fixtures.md) |
 
-_Generated 2026-12-28 14:58 UTC._
+_Generated 2026-12-29 14:06 UTC._

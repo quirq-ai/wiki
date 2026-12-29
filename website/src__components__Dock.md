@@ -23,4 +23,4 @@ from 'components/Link' import ActiveWindowsPanel from 'components/ActiveWindowsP
 
 [`src/components/Dock/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/Dock/index.tsx) · code · 6921 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

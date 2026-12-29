@@ -63,4 +63,4 @@ annotate -o requirements.txt.
 
 [`requirements.txt`](https://github.com/quirq-ai/infra-config/blob/main/requirements.txt) · code · 18298 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

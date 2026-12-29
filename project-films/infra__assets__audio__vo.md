@@ -101,4 +101,4 @@ JSON document `meta.json` whose top-level keys are `11`, `12`, `13`, `14`, `01`,
 
 [`infra/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/infra/assets/audio/vo/meta.json) · code · 23284 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

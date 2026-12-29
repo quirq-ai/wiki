@@ -11,7 +11,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 pytest: a Python test suite run with pytest on the pinned CPython, writing JUnit XML.
 Classes: `Pytest`. Contains tests.
 
-[`src/qqrecipes/adapters/pytest/__init__.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/pytest/__init__.py) · code · 1735 bytes
+[`src/qqrecipes/adapters/pytest/__init__.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/pytest/__init__.py) · code · 1845 bytes
 
 ### qq_hypothesis.py
 
@@ -21,4 +21,4 @@ ordinary tests in every gate run, deterministic and bounded (plan §5.9). Functi
 
 [`src/qqrecipes/adapters/pytest/qq_hypothesis.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/pytest/qq_hypothesis.py) · code · 1535 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -126,4 +126,4 @@ tooling.
 
 [`chromium-deps/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/chromium-deps/assets/audio/vo/meta.json) · code · 47024 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

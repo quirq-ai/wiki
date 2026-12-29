@@ -32,4 +32,4 @@ __name__ == '__main__'`. Classes: `Handler`.
 
 [`tests/fixtures/canary_app/server.py`](https://github.com/quirq-ai/release/blob/main/tests/fixtures/canary_app/server.py) · code · 1151 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

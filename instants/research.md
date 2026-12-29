@@ -19,16 +19,16 @@ more.
 
 export declare const CACHE_DIR: string; export declare const DEFAULT_ROOTS: string[].
 
-[`research/engine.d.mts`](https://github.com/quirq-ai/instants/blob/main/research/engine.d.mts) · code · 1079 bytes
+[`research/engine.d.mts`](https://github.com/quirq-ai/instants/blob/main/research/engine.d.mts) · code · 1582 bytes
 
 ### engine.mjs
 
 Instants engine: scan roots, collect material, generate posts with Claude, copy media, and
-write ResearchRecord JSON into the content store (store.mjs). Notable exports: `scanRoots`,
-`cachedScan`, `resolveWatchedTarget`, `runGeneration`, `ingestUpload`, `deleteRecord`,
-`CACHE_DIR`, `DEFAULT_ROOTS`, and 1 more.
+write ResearchRecord JSON into the content store (store.mjs). Notable exports:
+`readDeleted`, `restoreFolder`, `scanRoots`, `cachedScan`, `resolveWatchedTarget`,
+`runGeneration`, `ingestUpload`, `deletePost`, and 4 more.
 
-[`research/engine.mjs`](https://github.com/quirq-ai/instants/blob/main/research/engine.mjs) · code · 17278 bytes
+[`research/engine.mjs`](https://github.com/quirq-ai/instants/blob/main/research/engine.mjs) · code · 25077 bytes
 
 ### generate.mjs
 
@@ -93,4 +93,4 @@ machines see it).
 
 [`research/video.mjs`](https://github.com/quirq-ai/instants/blob/main/research/video.mjs) · code · 20845 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

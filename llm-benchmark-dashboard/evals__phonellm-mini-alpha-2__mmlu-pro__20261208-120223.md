@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/phonellm-mini-alpha-2__mmlu-pro__20261208-120223/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/phonellm-mini-alpha-2__mmlu-pro__20261208-120223/subjects.csv) · code · 576 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

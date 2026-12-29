@@ -25,6 +25,16 @@ INSTANTS_ADMIN_TOKEN.
 
 [`lib/server/local-only.ts`](https://github.com/quirq-ai/instants/blob/main/lib/server/local-only.ts) · code · 3033 bytes
 
+### reactions.ts
+
+Thumbs up and down on posts. Each post's reactions live in the space project as
+reactions/<slug>.json, one vote per visitor (a hashed browser id), so the hub site commits
+them to Spacehub and local mode sees them after a sync. Notable exports: `getReactions`,
+`setReaction`, `Vote`, `ReactionFile`, `ReactionSummary`, `VOTER_COOKIE`, `voterKey`,
+`canReact`.
+
+[`lib/server/reactions.ts`](https://github.com/quirq-ai/instants/blob/main/lib/server/reactions.ts) · code · 3006 bytes
+
 ### space.ts
 
 Space supervisor: connects the content store to a Spacehub project, keeps `spacehub project
@@ -43,4 +53,4 @@ reloads; a job older than STALE_MS is dead. Notable exports: `videoJob`.
 
 [`lib/server/video-job.ts`](https://github.com/quirq-ai/instants/blob/main/lib/server/video-job.ts) · code · 3906 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

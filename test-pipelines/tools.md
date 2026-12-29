@@ -11,9 +11,9 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 V0-TST-03 done-when, end to end with a real test runner: a planted failure that also fails
 on base does not block, while a change that breaks a test (through the test or through the
 code under test) does. Builds throwaway git repos, runs their tests, then lets qqresults
-sink --rerun ... --fail-on-verdict decide. A last case uses Rust's libtest (AUDIT-R5 N1):
-one fixed failure type must not exonerate.
+sink --rerun ... --fail-on-verdict decide. Then V1-TST-01's quarantine with expiry,
+V1-TST-02's known flakes and V1-TST-03's new tests.
 
-[`tools/planted_demo.sh`](https://github.com/quirq-ai/test-pipelines/blob/main/tools/planted_demo.sh) · code · 5602 bytes
+[`tools/planted_demo.sh`](https://github.com/quirq-ai/test-pipelines/blob/main/tools/planted_demo.sh) · code · 11982 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

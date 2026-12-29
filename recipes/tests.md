@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Python module `conftest.py`. Functions: `repo`. Contains tests.
 
-[`tests/conftest.py`](https://github.com/quirq-ai/recipes/blob/main/tests/conftest.py) · code · 1175 bytes
+[`tests/conftest.py`](https://github.com/quirq-ai/recipes/blob/main/tests/conftest.py) · code · 1521 bytes
 
 ### test_bench.py
 
@@ -26,9 +26,20 @@ Python module `test_bench.py`. Functions: `bench_action`,
 Python module `test_cli.py`. Functions: `use_fake`,
 `test_execute_runs_the_goal_and_writes_results`, `test_execute_fails_on_a_failing_test`,
 `test_plan_json_shows_declared_missing`, `test_bad_manifest_is_a_clear_error`,
-`test_check_kinds`. Contains tests.
+`test_check_kinds`, `test_execute_refuses_an_output_folder_before_writing_to_it`,
+`test_execute_accepts_an_untracked_output_folder`, and 3 more. Contains tests.
 
-[`tests/test_cli.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_cli.py) · code · 2336 bytes
+[`tests/test_cli.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_cli.py) · code · 5567 bytes
+
+### test_container_image.py
+
+Python module `test_container_image.py`. Functions: `docker_works`, `manifest`, `actions`,
+`repo`, `test_capabilities_match_kinds_toml`,
+`test_build_exports_every_platform_and_pushes_nothing`,
+`test_package_pushes_by_digest_to_the_named_image`, `test_package_needs_an_image`, and 25
+more. Contains tests.
+
+[`tests/test_container_image.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_container_image.py) · code · 21651 bytes
 
 ### test_digest.py
 
@@ -62,6 +73,14 @@ Python module `test_node_app.py`. Functions: `manifest`, `app`, `step`,
 
 [`tests/test_node_app.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_node_app.py) · code · 5925 bytes
 
+### test_package_data.py
+
+The installed package carries every file an adapter runs from {adapter}/ (presubmit installs
+with -e, which would hide a file the wheel leaves out). Functions: `referenced`,
+`test_the_wheel_holds_every_adapter_helper`. Contains tests.
+
+[`tests/test_package_data.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_package_data.py) · code · 1413 bytes
+
 ### test_plan.py
 
 Python module `test_plan.py`.
@@ -85,7 +104,7 @@ Python module `test_python_adapters.py`. Functions: `manifest`, `actions`,
 `test_missing_requirements_is_a_clear_error`, `test_bad_pytest_args`, `test_compile_roots`,
 and 4 more. Contains tests.
 
-[`tests/test_python_adapters.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_python_adapters.py) · code · 6187 bytes
+[`tests/test_python_adapters.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_python_adapters.py) · code · 6300 bytes
 
 ### test_repo.py
 
@@ -99,7 +118,7 @@ Repo-shape checks that hold from the first commit. Functions:
 
 Python module `test_runner.py`.
 
-[`tests/test_runner.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_runner.py) · code · 4375 bytes
+[`tests/test_runner.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_runner.py) · code · 9376 bytes
 
 ### test_service.py
 
@@ -110,4 +129,23 @@ Python module `test_service.py`. Functions: `svc`, `test_deploy_probe_teardown`,
 
 [`tests/test_service.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_service.py) · code · 5961 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+### test_static_docs.py
+
+Python module `test_static_docs.py`. Functions: `manifest`, `build_actions`, `npm_repo`,
+`test_capabilities_match_kinds_toml`, `test_npm_site_installs_builds_then_checks_links`,
+`test_plain_site_is_only_link_checked_and_cacheable`, `test_params_site_base_and_dir`,
+`test_bad_params_are_contract_errors`, and 18 more. Contains tests.
+
+[`tests/test_static_docs.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_static_docs.py) · code · 13372 bytes
+
+### test_vendor.py
+
+vendor (V1-SYN-01): a target's dependencies and their licences into {out}/vendor/, and fetch
+installing from that bundle alone. Functions: `wheel`, `repo`,
+`test_vendor_is_optional_and_runs_alone`, `test_check_kinds_notes_vendor_without_failing`,
+`test_vendor_plan_downloads_then_reports`, `test_vendor_then_offline_fetch`,
+`test_a_git_dependency_is_marked_vcs`, `run_script`, and 17 more. Contains tests.
+
+[`tests/test_vendor.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_vendor.py) · code · 20793 bytes
+
+_Generated 2026-12-29 14:06 UTC from `main`._

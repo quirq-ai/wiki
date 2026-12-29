@@ -13,6 +13,6 @@ JSON document `booking.example.json` whose top-level keys are `title`, `hostName
 `staleMinutes`, `invitesFrom`, `accessCode`, and 2 more. Structured data consumed by the
 surrounding app or tooling.
 
-[`config/booking.example.json`](https://github.com/quirq-ai/book/blob/main/config/booking.example.json) · code · 392 bytes
+[`config/booking.example.json`](https://github.com/quirq-ai/book/blob/main/config/booking.example.json) · code · 376 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

@@ -26,4 +26,4 @@ useQuirqAvatar, } from 'lib/quirqAvatar' Notable exports: `QuirqAvatar`, `QuirqA
 
 [`src/components/QuirqAvatar/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/QuirqAvatar/index.tsx) · code · 19992 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

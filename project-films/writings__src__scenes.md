@@ -133,4 +133,4 @@ the inner .cam wrapper, never the mount's clip. Notable exports: `mount`, `loupe
 
 [`writings/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/writings/src/scenes/_mount.mjs) · code · 2370 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

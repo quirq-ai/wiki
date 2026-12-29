@@ -55,4 +55,4 @@ executable source.
 
 [`harbor/assets/plates/ship.svg`](https://github.com/quirq-ai/project-films/blob/main/harbor/assets/plates/ship.svg) · code · 8368 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

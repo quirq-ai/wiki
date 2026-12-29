@@ -12,4 +12,4 @@ Markdown page “liftoff”. Deploys apps to XO Launchpad from the queue in quir
 
 [`Chat/liftoff/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/liftoff/output/one-pager.md) · code · 249 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

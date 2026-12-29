@@ -34,4 +34,4 @@ executable source.
 
 [`claude-code/assets/plates/path.svg`](https://github.com/quirq-ai/project-films/blob/main/claude-code/assets/plates/path.svg) · code · 9806 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

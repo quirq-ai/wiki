@@ -10,10 +10,10 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Stylesheet `app.css` for layout and visual treatment in this folder. Leading class selectors
 include `booking-card`, `meeting-details`, `avatar`, `host-name`, `description`, `meeting-
-meta`, `meta-row`, `icon`, and 59 more. Defines or consumes CSS custom properties (design
+meta`, `meta-row`, `icon`, and 61 more. Defines or consumes CSS custom properties (design
 tokens).
 
-[`public/app.css`](https://github.com/quirq-ai/book/blob/main/public/app.css) · code · 17082 bytes
+[`public/app.css`](https://github.com/quirq-ai/book/blob/main/public/app.css) · code · 17330 bytes
 
 ### app.js
 
@@ -23,7 +23,13 @@ URLSearchParams(location.search); let cfg, code = params.get('code') || '', dura
 params.get('date') : null; let viewMonth, paused = true, loading = false, loadError = '',
 step = 'pick', requestNum.
 
-[`public/app.js`](https://github.com/quirq-ai/book/blob/main/public/app.js) · code · 19161 bytes
+[`public/app.js`](https://github.com/quirq-ai/book/blob/main/public/app.js) · code · 20116 bytes
+
+### brand.js
+
+Show the host's logo, or their name when they have none. Notable exports: `showBrand`.
+
+[`public/brand.js`](https://github.com/quirq-ai/book/blob/main/public/brand.js) · code · 527 bytes
 
 ### calendar.js
 
@@ -57,9 +63,9 @@ executable source.
 
 ### status.html
 
-HTML document `status.html` titled “Your booking request”. Your booking request.
+HTML document `status.html` titled “Your booking”. Your booking.
 
-[`public/status.html`](https://github.com/quirq-ai/book/blob/main/public/status.html) · code · 1270 bytes
+[`public/status.html`](https://github.com/quirq-ai/book/blob/main/public/status.html) · code · 1196 bytes
 
 ### status.js
 
@@ -67,6 +73,6 @@ const $ = (id) => document.getElementById(id); const id =
 location.pathname.split('/').pop(); const token = location.hash.slice(1); const tz =
 Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; let pending = false.
 
-[`public/status.js`](https://github.com/quirq-ai/book/blob/main/public/status.js) · code · 2726 bytes
+[`public/status.js`](https://github.com/quirq-ai/book/blob/main/public/status.js) · code · 3010 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

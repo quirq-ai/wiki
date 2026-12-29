@@ -12,13 +12,13 @@ The agent/workspace instructions (“Agent integration”). Book exposes a plain
 agents, scheduled scripts, and calendar adapters. Calendar credentials and invitation
 delivery stay in your external integration.
 
-[`docs/agents.md`](https://github.com/quirq-ai/book/blob/main/docs/agents.md) · code · 5433 bytes
+[`docs/agents.md`](https://github.com/quirq-ai/book/blob/main/docs/agents.md) · code · 6335 bytes
 
 ### deployment.md
 
 Markdown page “Deployment”. Book runs as one Node.js process, directly or inside Docker. The
 image listens on port 3000 and stores requests and availability under /app/data.
 
-[`docs/deployment.md`](https://github.com/quirq-ai/book/blob/main/docs/deployment.md) · code · 3467 bytes
+[`docs/deployment.md`](https://github.com/quirq-ai/book/blob/main/docs/deployment.md) · code · 4130 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

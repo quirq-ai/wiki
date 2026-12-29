@@ -8,8 +8,8 @@ The docs for qq, quirq's build and release infrastructure, are live at [docs.qui
 - [Activity history](../_activity/repos/docs.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-10-27T15:35:45Z`
-- Snapshot SHA: `fe0349a25557`
+- Last push: `2026-12-29T05:01:56Z`
+- Snapshot SHA: `78a1ac0ed50c`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -28,6 +28,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `content` | 0 | [content.md](content.md) |
 | `content/docs` | 15 | [content__docs.md](content__docs.md) |
 | `content/docs/xo` | 9 | [content__docs__xo.md](content__docs__xo.md) |
+| `infra` | 1 | [infra.md](infra.md) |
 | `public` | 0 | [public.md](public.md) |
 | `public/icons` | 22 | [public__icons.md](public__icons.md) |
 | `public/images` | 2 | [public__images.md](public__images.md) |
@@ -60,4 +61,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/journeys` | 5 | [src__journeys.md](src__journeys.md) |
 | `src/lib` | 5 | [src__lib.md](src__lib.md) |
 
-_Generated 2026-12-28 14:56 UTC._
+_Generated 2026-12-29 14:04 UTC._

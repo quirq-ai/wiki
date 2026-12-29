@@ -28,7 +28,7 @@ Python module `test_canary.py`. Functions: `git`, `world`, `lkgr_to`, `passed`,
 `test_the_workflow_runs_on_the_schedule_in_channels_toml`, `test_select`,
 `test_ship_promotes_and_records`, and 27 more. Contains tests.
 
-[`tests/test_canary.py`](https://github.com/quirq-ai/release/blob/main/tests/test_canary.py) · code · 29666 bytes
+[`tests/test_canary.py`](https://github.com/quirq-ai/release/blob/main/tests/test_canary.py) · code · 29956 bytes
 
 ### test_channels.py
 
@@ -61,6 +61,12 @@ Python module `test_config.py`. Functions: `test_lkgr_ref_comes_from_channels_to
 `test_backend_comes_from_pipelines_toml`. Contains tests.
 
 [`tests/test_config.py`](https://github.com/quirq-ai/release/blob/main/tests/test_config.py) · code · 481 bytes
+
+### test_dev.py
+
+V1-REL-03: the weekly dev promotion: evidence prepared by an agent, a person's approval.
+
+[`tests/test_dev.py`](https://github.com/quirq-ai/release/blob/main/tests/test_dev.py) · code · 9348 bytes
 
 ### test_executor.py
 
@@ -98,12 +104,22 @@ worktree.
 
 [`tests/test_push_credential.py`](https://github.com/quirq-ai/release/blob/main/tests/test_push_credential.py) · code · 9419 bytes
 
+### test_soak.py
+
+V1-REL-01 (soak, automatic rollback, circuit breaker), V1-CFG-02 (thresholds from
+health.toml) and V1-REL-04 (what reaches a person). Functions: `v1`, `rounds`, `soak_doc`,
+`ship`, `test_an_old_infra_config_pin_keeps_the_v0_canary`,
+`test_part_of_the_soak_settings_is_refused`, `test_thresholds_come_from_health_toml`,
+`test_a_missing_signal_is_never_healthy`, and 53 more. Contains tests.
+
+[`tests/test_soak.py`](https://github.com/quirq-ai/release/blob/main/tests/test_soak.py) · code · 49499 bytes
+
 ### test_workflows.py
 
 Lint for the executor action: how a writer job gets its release-state push credential, and
 what runs before and while it holds it.
 
-[`tests/test_workflows.py`](https://github.com/quirq-ai/release/blob/main/tests/test_workflows.py) · code · 9634 bytes
+[`tests/test_workflows.py`](https://github.com/quirq-ai/release/blob/main/tests/test_workflows.py) · code · 10899 bytes
 
 ### timeline.py
 
@@ -112,4 +128,4 @@ Functions: `sha`, `history`, `runs_for`.
 
 [`tests/timeline.py`](https://github.com/quirq-ai/release/blob/main/tests/timeline.py) · code · 2271 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

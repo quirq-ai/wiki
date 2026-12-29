@@ -20,4 +20,4 @@ JSON document `openapi.json` whose top-level keys are `openapi`, `info`, `paths`
 
 [`tests/fixtures/openapi.json`](https://github.com/quirq-ai/xo/blob/main/tests/fixtures/openapi.json) · code · 3368 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -12,4 +12,4 @@ HTML document `index.html` titled “Mooring Lab wiki”.
 
 [`Chat/tanker-mooring-simulator/wiki/output/index.html`](https://github.com/quirq-ai/quirq/blob/main/Chat/tanker-mooring-simulator/wiki/output/index.html) · code · 54330 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

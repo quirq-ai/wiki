@@ -26,4 +26,4 @@ XO Space ↔ MCP Apps host bridge.
 
 [`plugins/quirq/ui/space-bridge.js`](https://github.com/quirq-ai/xo-space/blob/main/plugins/quirq/ui/space-bridge.js) · code · 26143 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

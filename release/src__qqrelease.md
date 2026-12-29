@@ -18,23 +18,23 @@ V0-REL-03: the daily canary pipeline v0 (plan §5.8). Classes: `Stage`, `CouldNo
 `Selection`, `CanaryRun`. Functions: `canary_repos`, `held_path`, `is_held`, `release_hold`,
 `errors_path`, `run_path`, `select`, `artifact_digest`, and 9 more.
 
-[`src/qqrelease/canary.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/canary.py) · code · 35990 bytes
+[`src/qqrelease/canary.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/canary.py) · code · 38501 bytes
 
 ### channels.py
 
 V0-REL-02: channel pointers and rollback. Functions: `ref_of`, `channel_cfg`, `check_repo`,
-`source_ref`, `check_automatic`, `plan_promote`, `rollback_target`, `named_since`, and 7
+`source_ref`, `check_automatic`, `plan_promote`, `rollback_target`, `named_since`, and 8
 more.
 
-[`src/qqrelease/channels.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/channels.py) · code · 10946 bytes
+[`src/qqrelease/channels.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/channels.py) · code · 13750 bytes
 
 ### cli.py
 
 qqrelease: release's command line. qq channel ... Runnable as a script via `if __name__ ==
 '__main__'`. Functions: `cmd_lkgr`, `cmd_repos`, `cmd_promote`, `cmd_rollback`, `cmd_show`,
-`add_channel`, `cmd_canary_plan`, `cmd_canary_stages`, and 10 more.
+`add_channel`, `cmd_canary_plan`, `cmd_canary_stages`, and 18 more.
 
-[`src/qqrelease/cli.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/cli.py) · code · 20508 bytes
+[`src/qqrelease/cli.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/cli.py) · code · 35325 bytes
 
 ### config.py
 
@@ -42,6 +42,14 @@ infra-config, read through its own loader and validator at the commit pinned in 
 Functions: `load`, `repos`, `backend_name`, `lkgr_ref`.
 
 [`src/qqrelease/config.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/config.py) · code · 1783 bytes
+
+### dev.py
+
+V1-REL-03: the weekly dev promotion. An agent prepares the evidence; a human owner approves.
+Classes: `Evidence`, `Vetted`. Functions: `environment`, `dev_repos`, `evidence`,
+`markdown`, `approver`, `vet`, `promote`.
+
+[`src/qqrelease/dev.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/dev.py) · code · 13862 bytes
 
 ### errors.py
 
@@ -55,6 +63,14 @@ The release executor: the only code that moves lkgr and channels/*. Functions: `
 `plan`, `finish_pending`, `move`.
 
 [`src/qqrelease/executor.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/executor.py) · code · 7163 bytes
+
+### health.py
+
+V1-CFG-02: the health thresholds release acts on, read from infra-config health.toml and the
+escalation rules from postmortem.toml (V1-REL-04). Classes: `SoakPolicy`. Functions:
+`soak_policy`, `signal`, `judge`, `escalation`, `reaches_human`.
+
+[`src/qqrelease/health.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/health.py) · code · 5831 bytes
 
 ### lkgr.py
 
@@ -75,7 +91,15 @@ Operations: every external effect is keyed and recorded before it happens (plan 
 V0-REL-04: the daily canary report (plan §5.8 "Everything else goes into one daily canary
 report"). Functions: `title`, `build`, `write`.
 
-[`src/qqrelease/report.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/report.py) · code · 4621 bytes
+[`src/qqrelease/report.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/report.py) · code · 6429 bytes
+
+### soak.py
+
+V1-REL-01: the canary soak, automatic rollback and the circuit breaker (plan §5.8 stages
+7-8). Functions: `run_soak`, `judge_soak`, `finish_soak`, `breaker_path`, `breaker`,
+`paused`, `breaker_after_failure`, `breaker_after_success`, and 2 more.
+
+[`src/qqrelease/soak.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/soak.py) · code · 25758 bytes
 
 ### store.py
 
@@ -84,4 +108,4 @@ Functions: `_check_name`, `_read_json`.
 
 [`src/qqrelease/store.py`](https://github.com/quirq-ai/release/blob/main/src/qqrelease/store.py) · code · 7068 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

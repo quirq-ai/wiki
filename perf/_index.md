@@ -8,20 +8,21 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/perf.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-25T16:41:21Z`
-- Snapshot SHA: `d2d594b6464f`
+- Last push: `2026-12-28T23:11:43Z`
+- Snapshot SHA: `4224c0e2773e`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
 | Source folder | Files | Wiki page |
 | --- | ---: | --- |
-| (repository root) | 5 | [_root.md](_root.md) |
+| (repository root) | 6 | [_root.md](_root.md) |
 | `.github` | 1 | [.github.md](.github.md) |
-| `.github/workflows` | 3 | [.github__workflows.md](.github__workflows.md) |
+| `.github/workflows` | 4 | [.github__workflows.md](.github__workflows.md) |
+| `budget` | 1 | [budget.md](budget.md) |
 | `infra` | 1 | [infra.md](infra.md) |
 | `src` | 0 | [src.md](src.md) |
-| `src/qqperf` | 8 | [src__qqperf.md](src__qqperf.md) |
-| `tests` | 10 | [tests.md](tests.md) |
+| `src/qqperf` | 10 | [src__qqperf.md](src__qqperf.md) |
+| `tests` | 12 | [tests.md](tests.md) |
 | `tools` | 3 | [tools.md](tools.md) |
 
-_Generated 2026-12-28 14:57 UTC._
+_Generated 2026-12-29 14:04 UTC._

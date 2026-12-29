@@ -51,6 +51,16 @@ Python module `test_land_check.py`.
 
 [`tests/test_land_check.py`](https://github.com/quirq-ai/rollers/blob/main/tests/test_land_check.py) · code · 40370 bytes
 
+### test_pins.py
+
+Python module `test_pins.py`. Classes: `FakeBackend`. Functions: `heads`, `forward`,
+`test_scan_reads_marked_lines_only`, `test_scan_refuses_ambiguous_lines`,
+`test_apply_changes_only_the_commit`, `test_plan_rolls_forward_once_per_upstream`,
+`test_plan_never_rolls_backwards_or_outside_the_owners`,
+`test_plan_reports_current_pins_and_backend_errors`, and 24 more. Contains tests.
+
+[`tests/test_pins.py`](https://github.com/quirq-ai/rollers/blob/main/tests/test_pins.py) · code · 15793 bytes
+
 ### test_roll.py
 
 Python module `test_roll.py`. Functions: `test_from_entry_is_sync_pin_form`,
@@ -67,9 +77,9 @@ Python module `test_rotation.py`. Classes: `FakeGitHub`, `Verified`. Functions: 
 `run`, `test_repo_without_a_manifest_is_skipped`, `test_current_manifest_opens_nothing`,
 `test_stale_manifest_gets_one_roll_pr_with_exactly_the_rolled_text`,
 `test_auto_merge_is_off_by_default`, `test_existing_roll_is_refreshed_not_duplicated`,
-`test_identical_roll_pushes_nothing`, and 20 more. Contains tests.
+`test_identical_roll_pushes_nothing`, and 22 more. Contains tests.
 
-[`tests/test_rotation.py`](https://github.com/quirq-ai/rollers/blob/main/tests/test_rotation.py) · code · 15095 bytes
+[`tests/test_rotation.py`](https://github.com/quirq-ai/rollers/blob/main/tests/test_rotation.py) · code · 16623 bytes
 
 ### tests_support.py
 
@@ -78,4 +88,4 @@ Functions: `registry`, `registry_from`, `npm_file`.
 
 [`tests/tests_support.py`](https://github.com/quirq-ai/rollers/blob/main/tests/tests_support.py) · code · 5747 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

@@ -49,6 +49,16 @@ Contains tests.
 
 [`tests/test_manifest.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_manifest.py) · code · 8604 bytes
 
+### test_mirror.py
+
+Python module `test_mirror.py`. Functions: `test_licence_allowed`, `vendor`, `pkg`,
+`test_check_keeps_allowed_and_lists_the_rest`,
+`test_check_refuses_paths_outside_the_vendor_folder`,
+`test_check_refuses_another_schema_and_an_empty_folder`, `test_pack_is_reproducible`,
+`test_pack_refuses_symlinks`, and 14 more. Contains tests.
+
+[`tests/test_mirror.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_mirror.py) · code · 18097 bytes
+
 ### test_pins.py
 
 Python module `test_pins.py`. Classes: `Registry`. Functions: `sha`, `artifact`,
@@ -68,4 +78,4 @@ Contains tests.
 
 [`tests/test_schema.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_schema.py) · code · 7938 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

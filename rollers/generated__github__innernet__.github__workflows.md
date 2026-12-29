@@ -16,4 +16,4 @@ not edit here: change rollers.toml, regenerate in quirq-ai/rollers, and copy.
 
 [`generated/github/innernet/.github/workflows/qq-roll-land.yml`](https://github.com/quirq-ai/rollers/blob/main/generated/github/innernet/.github/workflows/qq-roll-land.yml) · code · 58333 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

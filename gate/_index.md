@@ -8,7 +8,7 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/gate.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-10-31T22:26:47Z`
+- Last push: `2026-12-28T21:28:33Z`
 - Snapshot SHA: `766b94b54786`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -31,4 +31,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests/golden` | 1 | [tests__golden.md](tests__golden.md) |
 | `timing` | 1 | [timing.md](timing.md) |
 
-_Generated 2026-12-28 14:56 UTC._
+_Generated 2026-12-29 14:04 UTC._

@@ -14,9 +14,10 @@ Python module `conftest.py`. Functions: `junit_dir`. Contains tests.
 
 ### test_cli.py
 
-Python module `test_cli.py`. Functions: `test_version`. Contains tests.
+Python module `test_cli.py`. Functions: `test_version`,
+`test_compat_plan_creates_the_out_folder`. Contains tests.
 
-[`tests/test_cli.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_cli.py) · code · 221 bytes
+[`tests/test_cli.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_cli.py) · code · 1004 bytes
 
 ### test_codeowners.py
 
@@ -36,7 +37,7 @@ A partial collect must not publish a scorecard that looks complete (AUDIT N7). C
 
 Python module `test_compat.py`.
 
-[`tests/test_compat.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_compat.py) · code · 22992 bytes
+[`tests/test_compat.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_compat.py) · code · 24527 bytes
 
 ### test_explicit_base.py
 
@@ -55,6 +56,16 @@ Contains tests.
 
 [`tests/test_failures.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_failures.py) · code · 65604 bytes
 
+### test_flakes.py
+
+Python module `test_flakes.py`. Functions: `put`,
+`test_history_counts_flaky_runs_per_test_from_postsubmit_only`,
+`test_exonerated_then_unexpected_is_a_failure_not_a_flake`,
+`test_the_flake_rate_threshold_counts`, `test_too_few_runs_is_not_known_flaky`,
+`history_file`, `failing`, `flaky_with`, and 18 more. Contains tests.
+
+[`tests/test_flakes.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_flakes.py) · code · 12866 bytes
+
 ### test_junit.py
 
 Python module `test_junit.py`. Functions: `parse`, `test_pytest_report_is_normalized`,
@@ -64,6 +75,34 @@ Python module `test_junit.py`. Functions: `parse`, `test_pytest_report_is_normal
 tests.
 
 [`tests/test_junit.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_junit.py) · code · 14013 bytes
+
+### test_labels.py
+
+Item 27: the public labels come from infra-config's postmortem.toml [labels].
+
+[`tests/test_labels.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_labels.py) · code · 5145 bytes
+
+### test_org_metrics.py
+
+The scorecard's org rows: revert precision (gardener), rollback time (release), recurring
+classes. Functions: `write`, `test_precision_missing_is_not_measured`,
+`test_precision_from_the_summary`, `test_precision_with_nothing_judged_is_not_measured`,
+`test_precision_bad_files`, `rb`, `test_rollback_time_newest_drill_and_median`,
+`test_rollback_time_without_a_drill_is_not_measured`, and 2 more. Contains tests.
+
+[`tests/test_org_metrics.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_org_metrics.py) · code · 3684 bytes
+
+### test_quarantine.py
+
+Python module `test_quarantine.py`.
+
+[`tests/test_quarantine.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_quarantine.py) · code · 10789 bytes
+
+### test_recurrence.py
+
+Python module `test_recurrence.py`.
+
+[`tests/test_recurrence.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_recurrence.py) · code · 8931 bytes
 
 ### test_retry.py
 
@@ -77,7 +116,7 @@ Python module `test_retry.py`. Functions: `git`, `repo_with`, `first_run`, `stat
 
 Python module `test_scorecard.py`.
 
-[`tests/test_scorecard.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_scorecard.py) · code · 17393 bytes
+[`tests/test_scorecard.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_scorecard.py) · code · 19010 bytes
 
 ### test_sink.py
 
@@ -92,7 +131,7 @@ Python module `test_sink.py`. Functions: `good_reports`, `test_bundle_round_trip
 
 Python module `test_store.py`.
 
-[`tests/test_store.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_store.py) · code · 54539 bytes
+[`tests/test_store.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_store.py) · code · 62810 bytes
 
 ### test_verdict.py
 
@@ -108,6 +147,6 @@ Python module `test_verdict.py`. Functions: `res`, `test_all_pass_passes`,
 What the workflows must keep true for the compatibility check (compat.yml, compat-
 publish.yml).
 
-[`tests/test_workflows.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_workflows.py) · code · 5483 bytes
+[`tests/test_workflows.py`](https://github.com/quirq-ai/test-pipelines/blob/main/tests/test_workflows.py) · code · 6783 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

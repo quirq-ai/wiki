@@ -46,4 +46,4 @@ Go file `up.go`. package main.
 
 [`cli/up.go`](https://github.com/quirq-ai/lan/blob/main/cli/up.go) · code · 9755 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

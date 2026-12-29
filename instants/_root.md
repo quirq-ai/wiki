@@ -82,7 +82,7 @@ The project README (“Instants”). Instants turns folders of past research and
 into Instagram-style carousel posts, so you can browse, rediscover and showcase your work.
 Drop in new data in any format (notes, CSV, JSON, images, code) and it becomes a new post.
 
-[`README.md`](https://github.com/quirq-ai/instants/blob/main/README.md) · code · 7573 bytes
+[`README.md`](https://github.com/quirq-ai/instants/blob/main/README.md) · code · 9115 bytes
 
 ### SECURITY.md
 
@@ -118,11 +118,11 @@ an identity for sync commits, then start Next. Shebang `#!/bin/sh`. Fails fast (
 
 const eslintConfig = defineConfig([ ...nextVitals, ...nextTs, Generated state and vendored
 build tooling are outside application lint. globalIgnores([ ".next/**", "dist/**", "out/**",
-"build/**", "vendor/**", "next-env.d.ts", ]), { rules: { React Compiler is not enabled.
-These compiler diagnostics flag our client hydration effects, event-time clocks, and lat
-Provides a default export as the module's public entry.
+"build/**", "vendor/**", "lib/hub/module_bindings/**", "next-env.d.ts", ]), { rules: { React
+Compiler is not enabled. These compiler diagnostics flag our client hydration effec Provides
+a default export as the module's public entry.
 
-[`eslint.config.mjs`](https://github.com/quirq-ai/instants/blob/main/eslint.config.mjs) · code · 1246 bytes
+[`eslint.config.mjs`](https://github.com/quirq-ai/instants/blob/main/eslint.config.mjs) · code · 1280 bytes
 
 ### instrumentation.ts
 
@@ -140,19 +140,19 @@ as the module's public entry.
 
 ### package-lock.json
 
-Package-manager lockfile (package-lock.json, 347.3 KB). It pins the exact dependency tree
+Package-manager lockfile (package-lock.json, 351.5 KB). It pins the exact dependency tree
 for reproducible installs. Treat this as a generated blob: read the companion manifest
 (`package.json`, `pyproject.toml`, or `requirements.txt`) for declared dependencies instead
 of this file.
 
-[`package-lock.json`](https://github.com/quirq-ai/instants/blob/main/package-lock.json) · lockfile · 355592 bytes
+[`package-lock.json`](https://github.com/quirq-ai/instants/blob/main/package-lock.json) · lockfile · 359914 bytes
 
 ### package.json
 
 npm package manifest for `instants` v0.1.0. Scripts: `dev`, `build`, `research`, `video`,
 `start`, `lint`, `typecheck`, `migrate-store`, `vendor:spacehub`.
 
-[`package.json`](https://github.com/quirq-ai/instants/blob/main/package.json) · code · 1602 bytes
+[`package.json`](https://github.com/quirq-ai/instants/blob/main/package.json) · code · 1631 bytes
 
 ### postcss.config.mjs
 
@@ -185,4 +185,4 @@ surrounding app or tooling.
 
 [`vercel.json`](https://github.com/quirq-ai/instants/blob/main/vercel.json) · code · 177 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

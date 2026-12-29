@@ -66,9 +66,9 @@ of this file.
 ### package.json
 
 npm package manifest for `xo-docs` v0.0.0. Scripts: `build`, `dev`, `start`, `types:check`,
-`prepare`, `postinstall`, `lint`, `format`.
+`typecheck`, `prepare`, `postinstall`, `lint`, `format`.
 
-[`package.json`](https://github.com/quirq-ai/docs/blob/main/package.json) · code · 1772 bytes
+[`package.json`](https://github.com/quirq-ai/docs/blob/main/package.json) · code · 1805 bytes
 
 ### pnpm-lock.yaml
 
@@ -115,4 +115,4 @@ Downstream `tsc` and bundlers read it to typecheck and emit.
 
 [`tsconfig.json`](https://github.com/quirq-ai/docs/blob/main/tsconfig.json) · code · 740 bytes
 
-_Generated 2026-12-28 14:56 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._

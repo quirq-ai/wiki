@@ -38,4 +38,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-main/public/blog/open-claw-setup-guide/step4-project-structure.webp`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-main/public/blog/open-claw-setup-guide/step4-project-structure.webp) · binary · 83194 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

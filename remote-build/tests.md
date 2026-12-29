@@ -14,13 +14,13 @@ Python module `conftest.py`. Functions: `repo`. Contains tests.
 
 ### test_cache.py
 
-Python module `test_cache.py`. Classes: `Counting`, `Down`. Functions: `pinned_image`,
-`env`, `test_rerun_is_a_reported_hit_that_restores_outputs`, `test_changed_input_misses`,
-`test_stale_request_is_refused_not_served_from_cache`,
+Python module `test_cache.py`. Classes: `Counting`, `Down`, `MakesExecutable`, `Remote`.
+Functions: `pinned_image`, `env`, `test_rerun_is_a_reported_hit_that_restores_outputs`,
+`test_changed_input_misses`, `test_stale_request_is_refused_not_served_from_cache`,
 `test_uncacheable_and_failed_actions_always_run`, `test_missing_blobs_are_a_miss`,
-`test_fallback_is_typed_counted_and_reported`, and 9 more. Contains tests.
+`test_fallback_is_typed_counted_and_reported`, and 18 more. Contains tests.
 
-[`tests/test_cache.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_cache.py) · code · 9811 bytes
+[`tests/test_cache.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_cache.py) · code · 15005 bytes
 
 ### test_cli.py
 
@@ -50,9 +50,11 @@ Classes: `FakeGitHub`.
 ### test_repo.py
 
 Repo-shape checks that hold from the first commit. Functions:
-`test_codeowners_names_suraj_for_exactly_the_trust_paths`. Contains tests.
+`test_codeowners_names_suraj_for_exactly_the_trust_paths`,
+`test_cache_actions_pin_by_commit_and_refuse_pull_request_target`,
+`test_cache_save_refuses_dispatched_runs`. Contains tests.
 
-[`tests/test_repo.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_repo.py) · code · 850 bytes
+[`tests/test_repo.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_repo.py) · code · 1625 bytes
 
 ### test_request.py
 
@@ -70,4 +72,4 @@ Python module `test_worker.py`. Functions: `write_request`,
 
 [`tests/test_worker.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_worker.py) · code · 2953 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

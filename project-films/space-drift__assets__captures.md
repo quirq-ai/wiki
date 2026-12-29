@@ -126,4 +126,4 @@ blobs.
 
 [`space-drift/assets/captures/welcome@2x.png`](https://github.com/quirq-ai/project-films/blob/main/space-drift/assets/captures/welcome@2x.png) · binary · 1538256 bytes
 
-_Generated 2026-12-28 14:58 UTC from `main`._
+_Generated 2026-12-29 14:06 UTC from `main`._

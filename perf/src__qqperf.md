@@ -18,6 +18,14 @@ Python module `__main__.py`.
 
 [`src/qqperf/__main__.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/__main__.py) · code · 58 bytes
 
+### alerts.py
+
+V1-PRF-01: trend and threshold alerts on stored benchmarks, for the gardener. Classes:
+`AlertError`, `Check`, `LocalIssues`, `GitHubIssues`. Functions: `load_config`,
+`benchmarks`, `gardeners`, `check`, `run`, `worst`, `marker`, `covered_by`, and 3 more.
+
+[`src/qqperf/alerts.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/alerts.py) · code · 16901 bytes
+
 ### bench.py
 
 Read what recipes' bench capability wrote (V0-PRF-01). Classes: `BenchError`. Functions:
@@ -25,13 +33,20 @@ Read what recipes' bench capability wrote (V0-PRF-01). Classes: `BenchError`. Fu
 
 [`src/qqperf/bench.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/bench.py) · code · 1506 bytes
 
+### budget.py
+
+V1-PRF-02: a bundle-size budget for Next.js builds, as a check that fails a change. Classes:
+`BudgetError`, `Line`. Functions: `parse_limits`, `check`, `report`, `to_json`.
+
+[`src/qqperf/budget.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/budget.py) · code · 2903 bytes
+
 ### cli.py
 
 qqperf: record performance numbers per commit, raw and with units. Functions: `cmd_pending`,
 `cmd_backlog`, `cmd_record_build_size`, `cmd_record_bench`, `merge_params`, `cmd_manifest`,
-`cmd_history`, `cmd_merge`, and 2 more.
+`cmd_history`, `cmd_merge`, and 4 more.
 
-[`src/qqperf/cli.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/cli.py) · code · 16021 bytes
+[`src/qqperf/cli.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/cli.py) · code · 20125 bytes
 
 ### record.py
 
@@ -62,4 +77,4 @@ Where perf records live, behind a backend (plan: cloud agnostic). Classes: `Stor
 
 [`src/qqperf/store.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/store.py) · code · 10569 bytes
 
-_Generated 2026-12-28 14:57 UTC from `main`._
+_Generated 2026-12-29 14:04 UTC from `main`._
