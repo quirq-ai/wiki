@@ -1,0 +1,25 @@
+# quirq infra manifest for wiki (schema quirq-repo/1, owned by quirq-ai/sync).
+# Read and edit it only through qqsync (`qqsync show`, `qqsync pin`, qqsync.manifest.Manifest):
+# no other parser. The builders that run these targets are generated from quirq-ai/infra-config.
+schema = "quirq-repo/1"
+
+[qq]
+version = "0.1.0"
+
+# From quirq-ai/toolchains promoted.toml (node 24.21.0, revision 1), in sync's OCI form: the source
+# names the image manifest by digest, and the digest pins the toolchain layer's bytes. Only
+# linux-x86_64 is built so far. Rollers move this pin; never edit it by hand.
+[toolchains.node]
+version = "24.21.0"
+platforms."linux-x86_64" = { source = "oci://ghcr.io/quirq-ai/toolchains/node@sha256:a84e067c794c73ba5ecf72064bcb6940e67f51f3fce7803edc54040e8c69a173", digest = "sha256:8c0ab89a2bc9a397f443ae9196ec95535e60e5ead1378a920cf44b2b2b392d01" }
+
+# The Astro site (static-docs, quirq-ai/recipes): `npm ci --ignore-scripts`, `npm run build` into
+# dist/, then an offline check of every link in it; deploy serves dist/ and probes these paths. The
+# pages are every repository's folder plus src/, so srcs is everything and the build is not reused
+# from cache.
+[[targets]]
+name = "site"
+kind = "static-docs"
+srcs = ["**"]
+cacheable = false
+params = { probes = ["/", "/repositories/", "/recent-changes/", "/pagefind/pagefind.js"] }

@@ -37,6 +37,7 @@ RESERVED_TOP_LEVEL = frozenset(
         ".vercel",
         "_activity",
         "_sizes",
+        "infra",  # infra/repo.toml, the quirq infra manifest
     }
 )
 
