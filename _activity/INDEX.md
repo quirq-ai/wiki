@@ -4,13 +4,14 @@
 
 Commits, pull requests, issues, releases and workflows, batched by UTC day.
 
-**Stored records:** 38,586 · **Repositories:** 64 · **Last collection:** 2026-12-29T15:03:35Z
+**Stored records:** 38,955 · **Repositories:** 64 · **Last collection:** 2026-12-30T14:23:20Z
 
 ## Daily batches
 
 | Date (UTC) | Records | Coverage |
 | --- | ---: | --- |
-| [2026-12-29](2026/12/29/README.md) | 304 | commit: 38, issue: 8, pull request: 12, workflow: 246 |
+| [2026-12-30](2026/12/30/README.md) | 219 | commit: 8, issue: 1, workflow: 210 |
+| [2026-12-29](2026/12/29/README.md) | 454 | commit: 45, issue: 11, pull request: 14, workflow: 384 |
 | [2026-12-28](2026/12/28/README.md) | 661 | commit: 83, issue: 7, pull request: 29, release: 1, workflow: 541 |
 | [2026-12-27](2026/12/27/README.md) | 367 | commit: 12, issue: 1, workflow: 354 |
 | [2026-12-26](2026/12/26/README.md) | 373 | commit: 12, issue: 3, workflow: 358 |
@@ -104,70 +105,70 @@ Commits, pull requests, issues, releases and workflows, batched by UTC day.
 
 | Repository | Records | Requested from (UTC) | Last success (UTC) | Status |
 | --- | ---: | --- | --- | --- |
-| [quirq-ai/.github](repos/.github.md) | 21 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/agent-skills](repos/agent-skills.md) | 17 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/argus-code](repos/argus-code.md) | 0 | 2026-10-12T13:21:02Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/book](repos/book.md) | 19 | 2026-11-26T07:27:34Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/chat](repos/chat.md) | 7 | 2026-12-09T02:21:40Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/claude-code](repos/claude-code.md) | 1 | 2026-10-23T12:59:00Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/cli-console](repos/cli-console.md) | 2 | 2026-10-07T11:56:28Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/control](repos/control.md) | 2 | 2026-10-31T13:05:44Z | 2026-12-29T15:03:35Z | Collected |
+| [quirq-ai/.github](repos/.github.md) | 21 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/agent-skills](repos/agent-skills.md) | 17 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/argus-code](repos/argus-code.md) | 0 | 2026-10-12T13:21:02Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/book](repos/book.md) | 19 | 2026-11-26T07:27:34Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/chat](repos/chat.md) | 7 | 2026-12-09T02:21:40Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/claude-code](repos/claude-code.md) | 1 | 2026-10-23T12:59:00Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/cli-console](repos/cli-console.md) | 2 | 2026-10-07T11:56:28Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/control](repos/control.md) | 2 | 2026-10-31T13:05:44Z | 2026-12-30T14:23:20Z | Collected |
 | [quirq-ai/depot](repos/depot.md) | 154 | unknown | none | Not collected |
-| [quirq-ai/docs](repos/docs.md) | 136 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/environment](repos/environment.md) | 0 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/euler](repos/euler.md) | 52 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
+| [quirq-ai/docs](repos/docs.md) | 136 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/environment](repos/environment.md) | 0 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/euler](repos/euler.md) | 52 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
 | [quirq-ai/executor](repos/executor.md) | 1 | 2026-11-07T13:34:35Z | 2026-12-19T12:14:00Z | Collected |
-| [quirq-ai/experiments](repos/experiments.md) | 65 | 2026-10-09T11:27:42Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/fabric-chat](repos/fabric-chat.md) | 11 | 2026-11-06T14:37:17Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/fabric-chat-node](repos/fabric-chat-node.md) | 4 | 2026-11-06T14:37:17Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/galileo](repos/galileo.md) | 0 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/gardener](repos/gardener.md) | 27,269 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/gate](repos/gate.md) | 361 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/github-activity](repos/github-activity.md) | 1 | 2026-10-17T11:04:40Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/heartwood](repos/heartwood.md) | 2 | 2026-11-14T14:41:57Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/hub](repos/hub.md) | 12 | 2026-11-27T14:53:55Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/infra-config](repos/infra-config.md) | 556 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/innernet](repos/innernet.md) | 193 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/installer](repos/installer.md) | 276 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/instants](repos/instants.md) | 44 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/lan](repos/lan.md) | 3 | 2026-10-11T11:09:45Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/launchpad](repos/launchpad.md) | 2 | 2026-10-21T12:58:44Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/library](repos/library.md) | 7 | 2026-10-15T11:56:22Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/liftoff](repos/liftoff.md) | 2 | 2026-11-07T13:34:35Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/llm-benchmark-dashboard](repos/llm-benchmark-dashboard.md) | 65 | 2026-12-01T18:31:45Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/marketing](repos/marketing.md) | 4 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/minutes](repos/minutes.md) | 10 | 2026-12-09T17:16:07Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/monitoring](repos/monitoring.md) | 128 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/perf](repos/perf.md) | 861 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/project-films](repos/project-films.md) | 88 | 2026-12-03T22:50:05Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/qq](repos/qq.md) | 161 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/quirq](repos/quirq.md) | 264 | 2026-10-20T12:15:34Z | 2026-12-28T16:43:54Z | FAILED: GitHub API 502 for https://api.github.com/repos/quirq-ai/quirq/actions/runs?per\_page=100&amp;page=1: {   &quot;message&quot;: &quot;Server Error&quot; }  |
-| [quirq-ai/quirq-orbit](repos/quirq-orbit.md) | 11 | 2026-11-20T16:42:48Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/quirq\_ai](repos/quirq_ai.md) | 19 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/quirqy](repos/quirqy.md) | 60 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/quitter](repos/quitter.md) | 2 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/recipes](repos/recipes.md) | 163 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/release](repos/release.md) | 1,702 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/remote-build](repos/remote-build.md) | 123 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/research](repos/research.md) | 298 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/rollers](repos/rollers.md) | 173 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
+| [quirq-ai/experiments](repos/experiments.md) | 65 | 2026-10-09T11:27:42Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/fabric-chat](repos/fabric-chat.md) | 11 | 2026-11-06T14:37:17Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/fabric-chat-node](repos/fabric-chat-node.md) | 4 | 2026-11-06T14:37:17Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/galileo](repos/galileo.md) | 0 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/gardener](repos/gardener.md) | 27,581 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/gate](repos/gate.md) | 361 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/github-activity](repos/github-activity.md) | 1 | 2026-10-17T11:04:40Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/heartwood](repos/heartwood.md) | 2 | 2026-11-14T14:41:57Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/hub](repos/hub.md) | 12 | 2026-11-27T14:53:55Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/infra-config](repos/infra-config.md) | 556 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/innernet](repos/innernet.md) | 193 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/installer](repos/installer.md) | 276 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/instants](repos/instants.md) | 44 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/lan](repos/lan.md) | 3 | 2026-10-11T11:09:45Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/launchpad](repos/launchpad.md) | 2 | 2026-10-21T12:58:44Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/library](repos/library.md) | 7 | 2026-10-15T11:56:22Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/liftoff](repos/liftoff.md) | 2 | 2026-11-07T13:34:35Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/llm-benchmark-dashboard](repos/llm-benchmark-dashboard.md) | 65 | 2026-12-01T18:31:45Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/marketing](repos/marketing.md) | 4 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/minutes](repos/minutes.md) | 10 | 2026-12-09T17:16:07Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/monitoring](repos/monitoring.md) | 128 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/perf](repos/perf.md) | 877 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/project-films](repos/project-films.md) | 88 | 2026-12-03T22:50:05Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/qq](repos/qq.md) | 161 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/quirq](repos/quirq.md) | 264 | 2026-10-20T12:15:34Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/quirq-orbit](repos/quirq-orbit.md) | 11 | 2026-11-20T16:42:48Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/quirq\_ai](repos/quirq_ai.md) | 19 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/quirqy](repos/quirqy.md) | 60 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/quitter](repos/quitter.md) | 2 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/recipes](repos/recipes.md) | 163 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/release](repos/release.md) | 1,719 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/remote-build](repos/remote-build.md) | 133 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/research](repos/research.md) | 298 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/rollers](repos/rollers.md) | 173 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
 | [quirq-ai/scorsese](repos/scorsese.md) | 0 | 2026-11-10T16:03:25Z | 2026-11-17T16:03:25Z | Collected |
-| [quirq-ai/setup](repos/setup.md) | 233 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/space-hub](repos/space-hub.md) | 436 | 2026-10-16T11:42:20Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/sync](repos/sync.md) | 165 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/test-pipelines](repos/test-pipelines.md) | 1,041 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/toolchains](repos/toolchains.md) | 197 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/ui](repos/ui.md) | 10 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/vangogh](repos/vangogh.md) | 1 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/vercel-activity](repos/vercel-activity.md) | 2 | 2026-10-17T11:04:40Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/website](repos/website.md) | 183 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/wiki](repos/wiki.md) | 626 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo](repos/xo.md) | 526 | 2026-10-08T11:33:02Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo-claude-plugin](repos/xo-claude-plugin.md) | 1 | 2026-11-20T16:42:48Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo-cowork-api](repos/xo-cowork-api.md) | 21 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo-landing](repos/xo-landing.md) | 8 | 2026-12-04T23:34:22Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo-plugins](repos/xo-plugins.md) | 35 | 2026-12-02T21:06:04Z | 2026-12-29T15:03:35Z | Collected |
-| [quirq-ai/xo-space](repos/xo-space.md) | 1,749 | 2026-10-01T18:05:58Z | 2026-12-29T15:03:35Z | Collected |
+| [quirq-ai/setup](repos/setup.md) | 233 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/space-hub](repos/space-hub.md) | 436 | 2026-10-16T11:42:20Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/sync](repos/sync.md) | 165 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/test-pipelines](repos/test-pipelines.md) | 1,047 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/toolchains](repos/toolchains.md) | 197 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/ui](repos/ui.md) | 10 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/vangogh](repos/vangogh.md) | 1 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/vercel-activity](repos/vercel-activity.md) | 2 | 2026-10-17T11:04:40Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/website](repos/website.md) | 183 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/wiki](repos/wiki.md) | 633 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo](repos/xo.md) | 526 | 2026-10-08T11:33:02Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo-claude-plugin](repos/xo-claude-plugin.md) | 1 | 2026-11-20T16:42:48Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo-cowork-api](repos/xo-cowork-api.md) | 21 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo-landing](repos/xo-landing.md) | 8 | 2026-12-04T23:34:22Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo-plugins](repos/xo-plugins.md) | 35 | 2026-12-02T21:06:04Z | 2026-12-30T14:23:20Z | Collected |
+| [quirq-ai/xo-space](repos/xo-space.md) | 1,750 | 2026-10-01T18:05:58Z | 2026-12-30T14:23:20Z | Collected |
 
 ## Coverage
 
