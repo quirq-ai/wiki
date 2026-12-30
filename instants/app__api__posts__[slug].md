@@ -13,4 +13,4 @@ Notable exports: `DELETE`, `runtime`, `dynamic`.
 
 [`app/api/posts/[slug]/route.ts`](https://github.com/quirq-ai/instants/blob/main/app/api/posts/[slug]/route.ts) · code · 1391 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

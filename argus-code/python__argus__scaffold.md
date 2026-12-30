@@ -36,4 +36,4 @@ Locate and resolve argus claude project-scaffolding templates. Functions:
 
 [`python/argus/scaffold/storage.py`](https://github.com/quirq-ai/argus-code/blob/main/python/argus/scaffold/storage.py) · code · 2741 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

@@ -13,4 +13,4 @@ the plugin is installed, or when the user asks to set up XO Space in ChatGPT or 
 
 [`plugins/quirq/skills/quirq-onboarding/SKILL.md`](https://github.com/quirq-ai/xo-space/blob/main/plugins/quirq/skills/quirq-onboarding/SKILL.md) · code · 1741 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

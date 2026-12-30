@@ -55,4 +55,4 @@ const quiet = { info() {}, error() {} } Automated test file.
 
 [`test/sync.test.js`](https://github.com/quirq-ai/book/blob/main/test/sync.test.js) · code · 9300 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

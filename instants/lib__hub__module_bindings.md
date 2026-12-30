@@ -590,4 +590,4 @@ public entry.
 
 [`lib/hub/module_bindings/xo_put_record_reducer.ts`](https://github.com/quirq-ai/instants/blob/main/lib/hub/module_bindings/xo_put_record_reducer.ts) · code · 428 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

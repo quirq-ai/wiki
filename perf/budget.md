@@ -13,4 +13,4 @@ generated presubmits (infra-config qqcfg).
 
 [`budget/action.yml`](https://github.com/quirq-ai/perf/blob/main/budget/action.yml) · code · 1068 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

@@ -34,4 +34,4 @@ not a run of the model: the paper studied Claude, whose weights are not public. 
 
 [`j-space/lab/run.sh`](https://github.com/quirq-ai/project-films/blob/main/j-space/lab/run.sh) · code · 923 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

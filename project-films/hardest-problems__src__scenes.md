@@ -179,4 +179,4 @@ Notable exports: `typeCss`.
 
 [`hardest-problems/src/scenes/_type.mjs`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/src/scenes/_type.mjs) · code · 1241 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

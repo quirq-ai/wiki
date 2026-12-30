@@ -112,4 +112,4 @@ Space, directing the work in every project itself). Classes: `_InProject`. Funct
 
 [`services/cowork_agent/storm/comms/workspace.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/comms/workspace.py) · code · 10864 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

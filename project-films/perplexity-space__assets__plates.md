@@ -90,4 +90,4 @@ executable source.
 
 [`perplexity-space/assets/plates/world.svg`](https://github.com/quirq-ai/project-films/blob/main/perplexity-space/assets/plates/world.svg) · code · 21550 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

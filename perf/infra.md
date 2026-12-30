@@ -14,6 +14,6 @@ config, and shows the result on the scorecard. This repo is not in infra-config'
 repos.toml, so no generated workflow, builder or roller reads this file. Nothing rolls its
 pins: toolchains move only with qqsync pin, and [qq] only by hand.
 
-[`infra/repo.toml`](https://github.com/quirq-ai/perf/blob/main/infra/repo.toml) · code · 1514 bytes
+[`infra/repo.toml`](https://github.com/quirq-ai/perf/blob/main/infra/repo.toml) · code · 1643 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

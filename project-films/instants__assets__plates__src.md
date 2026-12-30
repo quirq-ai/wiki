@@ -58,4 +58,4 @@ schema (generate.mjs:226-233, 254-262, 531-544).
 
 [`instants/assets/plates/src/write.mjs`](https://github.com/quirq-ai/project-films/blob/main/instants/assets/plates/src/write.mjs) · code · 6890 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

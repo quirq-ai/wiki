@@ -62,4 +62,4 @@ executable source.
 
 [`j-space/assets/plates/window.svg`](https://github.com/quirq-ai/project-films/blob/main/j-space/assets/plates/window.svg) · code · 7024 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

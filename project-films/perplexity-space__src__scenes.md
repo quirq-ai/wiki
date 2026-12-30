@@ -198,4 +198,4 @@ the row that stands for the sandbox in SPACE's database. Sizes are from lab/out.
 
 [`perplexity-space/src/scenes/_store.mjs`](https://github.com/quirq-ai/project-films/blob/main/perplexity-space/src/scenes/_store.mjs) · code · 3284 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

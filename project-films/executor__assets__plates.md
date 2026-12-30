@@ -27,4 +27,4 @@ executable source.
 
 [`executor/assets/plates/turns.svg`](https://github.com/quirq-ai/project-films/blob/main/executor/assets/plates/turns.svg) · code · 9828 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

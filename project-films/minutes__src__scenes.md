@@ -159,4 +159,4 @@ from the LOCAL RUN on this Mac (FACTS.md "LOCAL RUN log"); "…" marks whole lin
 
 [`minutes/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/minutes/src/scenes/_term.mjs) · code · 2667 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

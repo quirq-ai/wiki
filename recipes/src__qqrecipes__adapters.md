@@ -27,4 +27,4 @@ Scripts that vendor and offline fetch run with the target's own interpreter.
 
 [`src/qqrecipes/adapters/_vendor_python.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/_vendor_python.py) · code · 19740 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

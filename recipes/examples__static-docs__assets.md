@@ -12,4 +12,4 @@ Stylesheet `site.css` for layout and visual treatment in this folder.
 
 [`examples/static-docs/assets/site.css`](https://github.com/quirq-ai/recipes/blob/main/examples/static-docs/assets/site.css) · code · 82 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

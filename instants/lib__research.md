@@ -47,4 +47,4 @@ The research post contract shared by the generator (research/*.mjs), the server 
 
 [`lib/research/types.ts`](https://github.com/quirq-ai/instants/blob/main/lib/research/types.ts) · code · 6271 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

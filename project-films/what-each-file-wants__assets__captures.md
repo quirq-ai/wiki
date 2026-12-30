@@ -134,4 +134,4 @@ blobs.
 
 [`what-each-file-wants/assets/captures/words-before.png`](https://github.com/quirq-ai/project-films/blob/main/what-each-file-wants/assets/captures/words-before.png) · binary · 7228 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

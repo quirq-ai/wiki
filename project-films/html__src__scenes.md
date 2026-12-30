@@ -273,4 +273,4 @@ kettle). Notable exports: `sold`, `PG`, `SAID`, `SW`, `HOLE`, `soldCss`.
 
 [`html/src/scenes/_sold.mjs`](https://github.com/quirq-ai/project-films/blob/main/html/src/scenes/_sold.mjs) · code · 3879 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

@@ -78,4 +78,4 @@ Contains tests.
 
 [`tests/test_schema.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_schema.py) · code · 7938 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

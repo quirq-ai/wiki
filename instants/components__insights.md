@@ -14,4 +14,4 @@ Notable exports: `Section`, `Stat`, `ColumnChart`, `BarList`, `StackedBar`, `Rin
 
 [`components/insights/charts.tsx`](https://github.com/quirq-ai/instants/blob/main/components/insights/charts.tsx) · code · 8018 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

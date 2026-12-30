@@ -10,7 +10,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 Python module `conftest.py`. Functions: `repo`. Contains tests.
 
-[`tests/conftest.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/conftest.py) · code · 371 bytes
+[`tests/conftest.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/conftest.py) · code · 783 bytes
 
 ### test_cache.py
 
@@ -72,4 +72,4 @@ Python module `test_worker.py`. Functions: `write_request`,
 
 [`tests/test_worker.py`](https://github.com/quirq-ai/remote-build/blob/main/tests/test_worker.py) · code · 2953 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

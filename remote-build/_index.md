@@ -8,8 +8,8 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/remote-build.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-29T05:03:29Z`
-- Snapshot SHA: `ded132b7b1cb`
+- Last push: `2026-12-29T16:42:36Z`
+- Snapshot SHA: `cfb38ac62c13`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -28,4 +28,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/qqrbe/backends` | 3 | [src__qqrbe__backends.md](src__qqrbe__backends.md) |
 | `tests` | 8 | [tests.md](tests.md) |
 
-_Generated 2026-12-29 14:06 UTC._
+_Generated 2026-12-30 13:17 UTC._

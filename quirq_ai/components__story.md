@@ -32,4 +32,4 @@ Notable exports: `FigureSeries`, `FigureMark`, `Figure`, `BeatData`.
 
 [`components/story/types.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/components/story/types.ts) · code · 2707 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

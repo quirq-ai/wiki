@@ -14,4 +14,4 @@ import debounce from 'lodash/debounce' Notable exports: `SearchBar`.
 
 [`src/components/Editor/SearchBar.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/Editor/SearchBar.tsx) · code · 4615 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

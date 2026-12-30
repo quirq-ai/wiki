@@ -77,4 +77,4 @@ Where perf records live, behind a backend (plan: cloud agnostic). Classes: `Stor
 
 [`src/qqperf/store.py`](https://github.com/quirq-ai/perf/blob/main/src/qqperf/store.py) · code · 10569 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

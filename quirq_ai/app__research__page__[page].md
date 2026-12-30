@@ -16,4 +16,4 @@ Notable exports: `generateStaticParams`, `generateMetadata`, `ResearchIndexPage`
 
 [`app/research/page/[page]/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/research/page/[page]/page.tsx) · code · 1566 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

@@ -36,4 +36,4 @@ each read straight from the run's summary CSVs. 2.
 
 [`llm-serving/output/app/llm-benchmark-dashboard/src/scoring.js`](https://github.com/quirq-ai/research/blob/main/llm-serving/output/app/llm-benchmark-dashboard/src/scoring.js) · code · 10703 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

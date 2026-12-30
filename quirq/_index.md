@@ -147,4 +147,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `Library` | 2 | [Library.md](Library.md) |
 | `Vision` | 2 | [Vision.md](Vision.md) |
 
-_Generated 2026-12-29 14:06 UTC._
+_Generated 2026-12-30 13:17 UTC._

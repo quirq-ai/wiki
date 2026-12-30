@@ -93,4 +93,4 @@ crop). X and Y map page pixels to screen pixels for callouts.
 
 [`quirq-orbit/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/quirq-orbit/src/scenes/_kit.mjs) · code · 8019 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

@@ -148,4 +148,4 @@ installing from that bundle alone. Functions: `wheel`, `repo`,
 
 [`tests/test_vendor.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_vendor.py) · code · 20793 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

@@ -93,4 +93,4 @@ JSON document `meta.json` whose top-level keys are `10`, `11`, `01`, `02`, `04`,
 
 [`heartwood/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/heartwood/assets/audio/vo/meta.json) · code · 22068 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

@@ -73,4 +73,4 @@ more than p - 1. Functions: `block`, `full`.
 
 [`hardest-problems/lab/sevenths.py`](https://github.com/quirq-ai/project-films/blob/main/hardest-problems/lab/sevenths.py) · code · 1996 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

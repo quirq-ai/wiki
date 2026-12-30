@@ -13,4 +13,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`registry/astryx/templates/side-gallery/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/side-gallery/page.tsx) · code · 4709 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

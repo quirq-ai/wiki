@@ -34,4 +34,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests` | 10 | [tests.md](tests.md) |
 | `tests/fixtures` | 3 | [tests__fixtures.md](tests__fixtures.md) |
 
-_Generated 2026-12-29 14:06 UTC._
+_Generated 2026-12-30 13:17 UTC._

@@ -11,7 +11,7 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 Python module `conftest.py`. Functions: `next_dist`, `git`, `product_repo`, `config_root`.
 Contains tests.
 
-[`tests/conftest.py`](https://github.com/quirq-ai/perf/blob/main/tests/conftest.py) · code · 2525 bytes
+[`tests/conftest.py`](https://github.com/quirq-ai/perf/blob/main/tests/conftest.py) · code · 2909 bytes
 
 ### test_alerts.py
 
@@ -96,6 +96,6 @@ Python module `test_store.py`. Functions: `rec`, `test_put_and_read`,
 
 Python module `test_workflows.py`.
 
-[`tests/test_workflows.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_workflows.py) · code · 3900 bytes
+[`tests/test_workflows.py`](https://github.com/quirq-ai/perf/blob/main/tests/test_workflows.py) · code · 4466 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

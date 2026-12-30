@@ -13,4 +13,4 @@ the source file for the full document.
 
 [`tests/golden/quirq-settings-plan.json`](https://github.com/quirq-ai/gate/blob/main/tests/golden/quirq-settings-plan.json) · code · 67620 bytes
 
-_Generated 2026-12-29 14:04 UTC from `main`._
+_Generated 2026-12-30 13:16 UTC from `main`._

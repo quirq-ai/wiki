@@ -14,4 +14,4 @@ more.
 
 [`tests/fakes/claude/__init__.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/fakes/claude/__init__.py) · code · 16415 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

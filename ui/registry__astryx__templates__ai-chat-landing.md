@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports: `AIChatTempl
 
 [`registry/astryx/templates/ai-chat-landing/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/ai-chat-landing/page.tsx) · code · 15587 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

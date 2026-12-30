@@ -12,4 +12,4 @@ HTML document `index.html` titled “Guide”. Guide.
 
 [`examples/static-docs/guide/index.html`](https://github.com/quirq-ai/recipes/blob/main/examples/static-docs/guide/index.html) · code · 254 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

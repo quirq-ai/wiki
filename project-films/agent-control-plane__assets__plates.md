@@ -41,4 +41,4 @@ executable source.
 
 [`agent-control-plane/assets/plates/rooms.svg`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/assets/plates/rooms.svg) · code · 81752 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

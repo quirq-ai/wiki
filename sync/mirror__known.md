@@ -13,4 +13,4 @@ consumed by the surrounding app or tooling.
 
 [`mirror/known/xo-space.json`](https://github.com/quirq-ai/sync/blob/main/mirror/known/xo-space.json) · code · 410 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

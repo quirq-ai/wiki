@@ -198,4 +198,4 @@ generated blobs.
 
 [`quitter/assets/captures/local-thread-before@2x.png`](https://github.com/quirq-ai/project-films/blob/main/quitter/assets/captures/local-thread-before@2x.png) · binary · 407890 bytes
 
-_Generated 2026-12-29 14:06 UTC from `main`._
+_Generated 2026-12-30 13:17 UTC from `main`._

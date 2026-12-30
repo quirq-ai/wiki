@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-29T14:06:37.293823+00:00",
+  "generated_at": "2026-12-30T13:17:58.706258+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -301,8 +301,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-12-28T23:11:43Z",
-      "sha": "4224c0e2773ea898e924f9173a55daa8ed2a064d"
+      "pushed_at": "2026-12-29T16:42:52Z",
+      "sha": "25204c7e0d366d3990f5e769461505c51fbf456a"
     },
     {
       "name": "project-films",
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-29T07:40:52Z",
+      "pushed_at": "2026-12-30T07:40:31Z",
       "sha": "94c9d9b90fe71488d33c0d88d3e5337fd1a58a10"
     },
     {
@@ -391,8 +391,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/remote-build",
-      "pushed_at": "2026-12-29T05:03:29Z",
-      "sha": "ded132b7b1cbac6e3646259e0fc3113a97365d5b"
+      "pushed_at": "2026-12-29T16:42:36Z",
+      "sha": "cfb38ac62c13e3335244eec9ad9bbefc3f5561b6"
     },
     {
       "name": "research",
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-29T07:24:32Z",
+      "pushed_at": "2026-12-30T06:49:19Z",
       "sha": "e1ec337034475d6ac682c993f2bc78f07275f619"
     },
     {

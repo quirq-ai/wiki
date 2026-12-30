@@ -8,7 +8,7 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/release.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-29T07:40:52Z`
+- Last push: `2026-12-30T07:40:31Z`
 - Snapshot SHA: `94c9d9b90fe7`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
@@ -30,4 +30,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests/fixtures/canary_app/tests` | 1 | [tests__fixtures__canary_app__tests.md](tests__fixtures__canary_app__tests.md) |
 | `tools` | 2 | [tools.md](tools.md) |
 
-_Generated 2026-12-29 14:06 UTC._
+_Generated 2026-12-30 13:17 UTC._
