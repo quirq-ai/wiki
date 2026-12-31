@@ -102,4 +102,4 @@ height follows the crop).
 
 [`xo-builders/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-builders/src/scenes/_kit.mjs) · code · 4735 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

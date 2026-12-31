@@ -13,4 +13,4 @@ export const metadata: Metadata = { title: "Installation" } Notable exports: `Pa
 
 [`src/app/docs/installation/page.tsx`](https://github.com/quirq-ai/ui/blob/main/src/app/docs/installation/page.tsx) · code · 228 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

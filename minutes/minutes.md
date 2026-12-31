@@ -91,4 +91,4 @@ the recorder. Classes: `Line`. Functions: `cores`, `start`.
 
 [`minutes/work.py`](https://github.com/quirq-ai/minutes/blob/main/minutes/work.py) · code · 2410 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

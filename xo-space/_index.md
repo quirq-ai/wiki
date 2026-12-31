@@ -8,8 +8,8 @@ Build, observe and measure agentic work — locally, across every coding agent y
 - [Activity history](../_activity/repos/xo-space.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-28T21:45:57Z`
-- Snapshot SHA: `57f16ca302f2`
+- Last push: `2026-12-31T08:03:43Z`
+- Snapshot SHA: `1f4be0519050`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -31,7 +31,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `.github/screenshots` | 0 | [.github__screenshots.md](.github__screenshots.md) |
 | `.github/screenshots/issue105` | 3 | [.github__screenshots__issue105.md](.github__screenshots__issue105.md) |
 | `.github/screenshots/projects-experience` | 8 | [.github__screenshots__projects-experience.md](.github__screenshots__projects-experience.md) |
-| `.github/workflows` | 6 | [.github__workflows.md](.github__workflows.md) |
+| `.github/workflows` | 7 | [.github__workflows.md](.github__workflows.md) |
 | `brand` | 2 | [brand.md](brand.md) |
 | `brand/screenshots` | 9 | [brand__screenshots.md](brand__screenshots.md) |
 | `brand/screenshots/issue-100` | 5 | [brand__screenshots__issue-100.md](brand__screenshots__issue-100.md) |
@@ -222,4 +222,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `utils` | 6 | [utils.md](utils.md) |
 | `utils/commands` | 2 | [utils__commands.md](utils__commands.md) |
 
-_Generated 2026-12-30 13:17 UTC._
+_Generated 2026-12-31 13:35 UTC._

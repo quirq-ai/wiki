@@ -100,4 +100,4 @@ comes out of). node assets/plates/src/wall.mjs.
 
 [`where-the-json-lives/assets/plates/src/wall.mjs`](https://github.com/quirq-ai/project-films/blob/main/where-the-json-lives/assets/plates/src/wall.mjs) · code · 4464 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

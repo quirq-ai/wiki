@@ -20,4 +20,4 @@ Classes: `Backend`. Functions: `_urllib_request`, `_tool_env`, `_run`.
 
 [`src/qqroll/backends/github.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/backends/github.py) · code · 13286 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

@@ -13,4 +13,4 @@ and deployed through the adapter in CI. Sections: `qq`, `toolchains.node`, `[tar
 
 [`examples/static-docs/infra/repo.toml`](https://github.com/quirq-ai/recipes/blob/main/examples/static-docs/infra/repo.toml) · code · 656 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

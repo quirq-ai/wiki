@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`flow-lab/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/flow-lab/src/script.mjs) · code · 2987 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

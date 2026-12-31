@@ -46,4 +46,4 @@ consumed by the surrounding app or tooling.
 
 [`src/journeys/home-xo.json`](https://github.com/quirq-ai/docs/blob/main/src/journeys/home-xo.json) · code · 12021 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

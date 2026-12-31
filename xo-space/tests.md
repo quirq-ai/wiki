@@ -1853,7 +1853,7 @@ sedc 09 #12): when an input ends, which calls answer it, a pause on an idle thre
 coordinator recycled only between inputs, a decision model's routing that survives a retry
 and a restart, and a project created under the name its folder gets.
 
-[`tests/test_storm_chats_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats_failures.py) · code · 43820 bytes
+[`tests/test_storm_chats_failures.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/test_storm_chats_failures.py) · code · 44107 bytes
 
 ### test_storm_chats_flows.py
 
@@ -2623,4 +2623,4 @@ Pin the usage dashboard's "today" for a test. Functions: `frozen_today`. Contain
 
 [`tests/usage_clock.py`](https://github.com/quirq-ai/xo-space/blob/main/tests/usage_clock.py) · code · 1061 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

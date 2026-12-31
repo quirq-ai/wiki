@@ -8,10 +8,8 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### test_qqcfg.py
 
-The seed config passes, and known-bad changes fail. Runnable as a script via `if __name__ ==
-'__main__'`. Classes: `SeedConfig`, `BadChangesFail`, `RepoCommands`, `Readers`, `Delivery`,
-`UserOrg`, `Golden`, `DriftWorkflow`. Contains tests.
+"""The seed config passes, and known-bad changes fail. Contains tests.
 
-[`tests/test_qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tests/test_qqcfg.py) · code · 63611 bytes
+[`tests/test_qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tests/test_qqcfg.py) · code · 70937 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

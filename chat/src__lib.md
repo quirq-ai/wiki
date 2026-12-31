@@ -26,23 +26,33 @@ routes): the app runs as one process. An answer that is stopped, or a reload, en
 
 [`src/lib/approvals.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/approvals.ts) · code · 1802 bytes
 
+### attachments.ts
+
+Photos and clips sent with chat messages: the files, on the app's disk, and their rows
+(lib/db). The browser makes them small first (components/Attachments): photos become JPEGs
+at most PHOTO_EDGE on the longer side (which also drops their location data), clips become
+MP4s at most CLIP_EDGE and MAX_CLIP_SECONDS. A file is uploaded as soon as it is picked and
+kept here, not yet on a message; sending the message joins it.
+
+[`src/lib/attachments.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/attachments.ts) · code · 15108 bytes
+
 ### db.ts
 
 Conversations and messages, in one SQLite file under DATA_DIR (a persistent disk on
 Launchpad). Every query is scoped by the signed-in user's id, so one user can never read
 another's chats. Notable exports: `database`, `listConversations`, `getConversation`,
 `createConversation`, `renameConversation`, `deleteConversation`, `addMessage`,
-`dropTrailingAnswers`, and 15 more.
+`dropTrailingAnswers`, and 18 more.
 
-[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 11384 bytes
+[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 14907 bytes
 
 ### inference.ts
 
 The inference gateway: an OpenAI-compatible API (chat completions, models) that takes the
 user's key. Notable exports: `supportsTools`, `markNoTools`, `gatewayFetch`, `errorOf`,
-`listModels`, `titleFor`, `usageFor`, `GatewayError`, and 6 more.
+`listModels`, `titleFor`, `usageFor`, `GatewayError`, and 9 more.
 
-[`src/lib/inference.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/inference.ts) · code · 6052 bytes
+[`src/lib/inference.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/inference.ts) · code · 6795 bytes
 
 ### key.ts
 
@@ -51,7 +61,16 @@ Each user chats with their own inference key, a Clerk API key the gateway accept
 makes one. The secret stays on the server: it is kept in memory only and never sent to the
 browser. Notable exports: `planOf`, `keyFor`, `SCOPE`, `KEY_NAME`.
 
-[`src/lib/key.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/key.ts) · code · 2292 bytes
+[`src/lib/key.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/key.ts) · code · 2495 bytes
+
+### media-limits.ts
+
+Limits for photos and clips in the chat, shared by the browser (which prepares the files)
+and the server (which checks them). No Node imports here: the browser bundles this file.
+Notable exports: `MAX_PER_MESSAGE`, `MAX_CLIPS_PER_MESSAGE`, `MAX_CLIP_SECONDS`,
+`PHOTO_EDGE`, `CLIP_EDGE`, `CLIP_FPS`, `MAX_PHOTO_BYTES`, `MAX_CLIP_BYTES`, and 4 more.
+
+[`src/lib/media-limits.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/media-limits.ts) · code · 1398 bytes
 
 ### origin.ts
 
@@ -70,6 +89,15 @@ derived from CLERK_SECRET_KEY, so a deployment needs no new setting.
 
 [`src/lib/secrets.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/secrets.ts) · code · 2309 bytes
 
+### sound.ts
+
+A clip's sound track on its own, for speech-to-text. Only the sound needs to reach the
+gateway, and it is a small part of a clip: a 30 MB phone clip carries about 250 KB of sound.
+Sending the whole clip took seconds, because the app reaches the gateway over the internet
+at about 1-2 MB/s.
+
+[`src/lib/sound.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/sound.ts) · code · 2762 bytes
+
 ### voice.ts
 
 Voice mode: the browser talks to the gateway's realtime API (/v1/realtime) directly, so
@@ -78,6 +106,6 @@ for it, with the user's own key, and saves each finished exchange in the convers
 Notable exports: `voiceInstructions`, `mintVoiceSession`, `VOICE_MODEL`, `VoiceSession`.
 Marked `'use client'` so it runs in the browser.
 
-[`src/lib/voice.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/voice.ts) · code · 2495 bytes
+[`src/lib/voice.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/voice.ts) · code · 2737 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

@@ -20,6 +20,6 @@ the current LTS line. Node is repackaged from the official nodejs.org Linux bina
 Chromium's 3pp repackages upstream binaries; pnpm is the npm registry tarball, unpacked into
 the toolchain.
 
-[`toolchains/node/toolchain.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains/node/toolchain.toml) · code · 2197 bytes
+[`toolchains/node/toolchain.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains/node/toolchain.toml) · code · 2314 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

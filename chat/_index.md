@@ -8,15 +8,15 @@ A small chat app for quirq inference, in xo-coworker's look with quirq's logo: s
 - [Activity history](../_activity/repos/chat.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-12-19T23:48:50Z`
-- Snapshot SHA: `38663a04b32b`
+- Last push: `2026-12-30T15:29:24Z`
+- Snapshot SHA: `f571c665eb57`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
 | Source folder | Files | Wiki page |
 | --- | ---: | --- |
 | (repository root) | 11 | [_root.md](_root.md) |
-| `e2e` | 6 | [e2e.md](e2e.md) |
+| `e2e` | 10 | [e2e.md](e2e.md) |
 | `public` | 5 | [public.md](public.md) |
 | `public/fonts` | 7 | [public__fonts.md](public__fonts.md) |
 | `public/icons` | 3 | [public__icons.md](public__icons.md) |
@@ -38,6 +38,8 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/app/api/conversations` | 1 | [src__app__api__conversations.md](src__app__api__conversations.md) |
 | `src/app/api/conversations/[id]` | 1 | [src__app__api__conversations__[id].md](src__app__api__conversations__[id].md) |
 | `src/app/api/models` | 1 | [src__app__api__models.md](src__app__api__models.md) |
+| `src/app/api/uploads` | 1 | [src__app__api__uploads.md](src__app__api__uploads.md) |
+| `src/app/api/uploads/[id]` | 1 | [src__app__api__uploads__[id].md](src__app__api__uploads__[id].md) |
 | `src/app/api/usage` | 1 | [src__app__api__usage.md](src__app__api__usage.md) |
 | `src/app/api/voice` | 0 | [src__app__api__voice.md](src__app__api__voice.md) |
 | `src/app/api/voice/session` | 1 | [src__app__api__voice__session.md](src__app__api__voice__session.md) |
@@ -45,9 +47,9 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/app/c` | 0 | [src__app__c.md](src__app__c.md) |
 | `src/app/c/[id]` | 1 | [src__app__c__[id].md](src__app__c__[id].md) |
 | `src/app/healthz` | 1 | [src__app__healthz.md](src__app__healthz.md) |
-| `src/components` | 8 | [src__components.md](src__components.md) |
-| `src/lib` | 8 | [src__lib.md](src__lib.md) |
+| `src/components` | 9 | [src__components.md](src__components.md) |
+| `src/lib` | 11 | [src__lib.md](src__lib.md) |
 | `src/lib/connectors` | 4 | [src__lib__connectors.md](src__lib__connectors.md) |
 | `src/lib/tools` | 4 | [src__lib__tools.md](src__lib__tools.md) |
 
-_Generated 2026-12-30 13:16 UTC._
+_Generated 2026-12-31 13:34 UTC._

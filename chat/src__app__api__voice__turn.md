@@ -10,6 +10,6 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 const MAX = 20_000 Notable exports: `POST`.
 
-[`src/app/api/voice/turn/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/voice/turn/route.ts) · code · 1966 bytes
+[`src/app/api/voice/turn/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/voice/turn/route.ts) · code · 2219 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

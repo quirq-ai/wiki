@@ -64,9 +64,10 @@ Python module `test_required.py`.
 
 ### test_settings.py
 
-Python module `test_settings.py`.
+import argparse import base64 import copy import dataclasses import json import re import
+subprocess Contains tests.
 
-[`tests/test_settings.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_settings.py) · code · 60902 bytes
+[`tests/test_settings.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_settings.py) · code · 70708 bytes
 
 ### test_timing.py
 
@@ -80,7 +81,7 @@ A user org's settings (qqgate settings --settings FILE, the one-command setup in
 ai/setup): only qq-main and qq-reserved-tags, only for the org its qq-config names, never
 quirq-ai's.
 
-[`tests/test_user_org.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_user_org.py) · code · 30978 bytes
+[`tests/test_user_org.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_user_org.py) · code · 31009 bytes
 
 ### test_verdict.py
 
@@ -91,4 +92,11 @@ Contains tests.
 
 [`tests/test_verdict.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_verdict.py) · code · 1519 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+### test_workflows.py
+
+The workflow guard (qqgate workflows): read-only top permissions, pinned uses:, no persisted
+checkout credentials unless the job writes contents.
+
+[`tests/test_workflows.py`](https://github.com/quirq-ai/gate/blob/main/tests/test_workflows.py) · code · 9280 bytes
+
+_Generated 2026-12-31 13:34 UTC from `main`._

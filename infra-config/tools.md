@@ -8,10 +8,8 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### qqcfg.py
 
-qqcfg: validate and generate quirq infra (qq) config. Runnable as a script via `if __name__
-== '__main__'`. Classes: `ConfigError`. Functions: `is_quirq`, `config_repo`, `load`,
-`by_name`, `check_schema`, `check_refs`, `check_policy`, `drift_check`, and 18 more.
+"""qqcfg: validate and generate quirq infra (qq) config.
 
-[`tools/qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tools/qqcfg.py) · code · 65249 bytes
+[`tools/qqcfg.py`](https://github.com/quirq-ai/infra-config/blob/main/tools/qqcfg.py) · code · 68924 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

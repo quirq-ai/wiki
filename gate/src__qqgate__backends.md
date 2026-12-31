@@ -16,10 +16,10 @@ Backend-specific gate code, one module per backend named in infra-config (org.to
 ### github.py
 
 GitHub backend: required checks are GitHub Actions jobs; the rule is a repository ruleset.
-Classes: `_NoRedirect`. Functions: `generated_workflow`, `generated_jobs`, `workflow_path`,
-`check_workflows`, `required_checks_rule`, `rulesets`, `org_ruleset`, `plan_org`, and 9
-more.
+Classes: `_NoRedirect`, `WorkflowProblem`. Functions: `generated_workflow`,
+`generated_jobs`, `workflow_path`, `check_workflows`, `required_checks_rule`, `rulesets`,
+`org_ruleset`, `plan_org`, and 14 more.
 
-[`src/qqgate/backends/github.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/backends/github.py) · code · 35392 bytes
+[`src/qqgate/backends/github.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/backends/github.py) · code · 48783 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

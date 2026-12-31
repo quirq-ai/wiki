@@ -64,4 +64,4 @@ executable source.
 
 [`docs/brand/xo/by-project/xo-no-code-launcher/public/window.svg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-no-code-launcher/public/window.svg) · code · 385 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

@@ -36,4 +36,4 @@ simulated agent, tiny test mp4.
 
 [`scripts/video.mjs`](https://github.com/quirq-ai/instants/blob/main/scripts/video.mjs) · code · 1284 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

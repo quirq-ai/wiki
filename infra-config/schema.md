@@ -36,7 +36,7 @@ JSON document `flakes.schema.json` whose top-level keys are `$schema`, `$id`, `t
 `type`, `additionalProperties`, `required`, `properties`. Structured data consumed by the
 surrounding app or tooling.
 
-[`schema/flakes.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/flakes.schema.json) · code · 1398 bytes
+[`schema/flakes.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/flakes.schema.json) · code · 2084 bytes
 
 ### fuzz.schema.json
 
@@ -60,7 +60,7 @@ JSON document `health.schema.json` whose top-level keys are `$schema`, `$id`, `t
 `type`, `additionalProperties`, `required`, `properties`. Structured data consumed by the
 surrounding app or tooling.
 
-[`schema/health.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/health.schema.json) · code · 2602 bytes
+[`schema/health.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/health.schema.json) · code · 3120 bytes
 
 ### kinds.schema.json
 
@@ -84,7 +84,7 @@ JSON document `perf.schema.json` whose top-level keys are `$schema`, `$id`, `tit
 `additionalProperties`, `required`, `properties`. Structured data consumed by the
 surrounding app or tooling.
 
-[`schema/perf.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/perf.schema.json) · code · 865 bytes
+[`schema/perf.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/perf.schema.json) · code · 1760 bytes
 
 ### pipelines.schema.json
 
@@ -92,7 +92,7 @@ JSON document `pipelines.schema.json` whose top-level keys are `$schema`, `$id`,
 `type`, `additionalProperties`, `required`, `properties`. Structured data consumed by the
 surrounding app or tooling.
 
-[`schema/pipelines.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/pipelines.schema.json) · code · 2780 bytes
+[`schema/pipelines.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/pipelines.schema.json) · code · 3117 bytes
 
 ### postmortem.schema.json
 
@@ -100,7 +100,7 @@ JSON document `postmortem.schema.json` whose top-level keys are `$schema`, `$id`
 `type`, `additionalProperties`, `required`, `properties`. Structured data consumed by the
 surrounding app or tooling.
 
-[`schema/postmortem.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/postmortem.schema.json) · code · 2374 bytes
+[`schema/postmortem.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/postmortem.schema.json) · code · 3842 bytes
 
 ### repos.schema.json
 
@@ -118,4 +118,4 @@ surrounding app or tooling.
 
 [`schema/rollers.schema.json`](https://github.com/quirq-ai/infra-config/blob/main/schema/rollers.schema.json) · code · 1385 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

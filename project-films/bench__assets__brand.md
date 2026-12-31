@@ -13,4 +13,4 @@ executable source.
 
 [`bench/assets/brand/wordmark.svg`](https://github.com/quirq-ai/project-films/blob/main/bench/assets/brand/wordmark.svg) · code · 1777 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

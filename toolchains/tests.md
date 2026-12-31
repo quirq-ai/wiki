@@ -19,9 +19,9 @@ Tests for tools/gate.py: the promotion gate's rules, on throwaway git repos. Fun
 Tests for tools/qqtc.py. Standard library plus pytest; no network. Functions: `write_spec`,
 `spec_dir`, `fake_download`, `test_repo_specs_are_valid`, `test_repo_lists_python_and_node`,
 `test_repo_consumers_are_pinned`, `test_valid_spec_loads`, `test_invalid_spec_is_rejected`,
-and 29 more. Contains tests.
+and 40 more. Contains tests.
 
-[`tests/test_qqtc.py`](https://github.com/quirq-ai/toolchains/blob/main/tests/test_qqtc.py) · code · 17491 bytes
+[`tests/test_qqtc.py`](https://github.com/quirq-ai/toolchains/blob/main/tests/test_qqtc.py) · code · 23929 bytes
 
 ### test_repo.py
 
@@ -30,4 +30,4 @@ Repo-shape checks that hold from the first commit. Functions:
 
 [`tests/test_repo.py`](https://github.com/quirq-ai/toolchains/blob/main/tests/test_repo.py) · code · 817 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

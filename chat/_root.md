@@ -55,7 +55,7 @@ The project README (“quirq chat”). A small chat app for quirq inference, in 
 look with quirq's logo: sign in with your xo account, chat with the models the gateway
 serves, find your conversations on the left, and see how much of your plan you have used.
 
-[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 14350 bytes
+[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 18007 bytes
 
 ### docker-start.sh
 
@@ -68,22 +68,22 @@ another SearXNG instead. Shebang `#!/bin/sh`. Fails fast (`set -e`).
 
 ### next.config.ts
 
-const nextConfig: NextConfig = { output: "standalone", poweredByHeader: false, The service
-worker is checked for updates on every visit, so a new release reaches installed apps at
-once. async headers() { return [ { source: "/sw.js", headers: [ { key: "Cache-Control",
-value: "no-cache, no-store, must-revalidate" }, { key: "Content-Type", value: "application/j
+const nextConfig: NextConfig = { output: "standalone", poweredByHeader: false, Clerk's proxy
+(src/proxy.ts) runs before every API route, and Next keeps only the first 10 MB of a body
+that passes through it. A clip upload can be up to 32 MB (lib/media-limits). experimental: {
+proxyClientMaxBodySize: "40mb" }, The service worker is checked for updates on every
 Provides a default export as the module's public entry.
 
-[`next.config.ts`](https://github.com/quirq-ai/chat/blob/main/next.config.ts) · code · 550 bytes
+[`next.config.ts`](https://github.com/quirq-ai/chat/blob/main/next.config.ts) · code · 793 bytes
 
 ### package-lock.json
 
-Package-manager lockfile (package-lock.json, 158.2 KB). It pins the exact dependency tree
+Package-manager lockfile (package-lock.json, 159.5 KB). It pins the exact dependency tree
 for reproducible installs. Treat this as a generated blob: read the companion manifest
 (`package.json`, `pyproject.toml`, or `requirements.txt`) for declared dependencies instead
 of this file.
 
-[`package-lock.json`](https://github.com/quirq-ai/chat/blob/main/package-lock.json) · lockfile · 162001 bytes
+[`package-lock.json`](https://github.com/quirq-ai/chat/blob/main/package-lock.json) · lockfile · 163371 bytes
 
 ### package.json
 
@@ -91,7 +91,7 @@ npm package manifest for `quirq-chat` v0.1.0. A simple chat app for the inferenc
 in with xo, chat, conversations kept on the left. Scripts: `dev`, `build`, `start`,
 `typecheck`, `e2e`.
 
-[`package.json`](https://github.com/quirq-ai/chat/blob/main/package.json) · code · 944 bytes
+[`package.json`](https://github.com/quirq-ai/chat/blob/main/package.json) · code · 972 bytes
 
 ### tsconfig.json
 
@@ -100,4 +100,4 @@ Downstream `tsc` and bundlers read it to typecheck and emit.
 
 [`tsconfig.json`](https://github.com/quirq-ai/chat/blob/main/tsconfig.json) · code · 670 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

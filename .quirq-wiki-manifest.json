@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-30T13:17:58.706258+00:00",
+  "generated_at": "2026-12-31T13:35:50.910982+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -49,8 +49,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/chat",
-      "pushed_at": "2026-12-19T23:48:50Z",
-      "sha": "38663a04b32b60068e3b30a5cba159c6339b2f46"
+      "pushed_at": "2026-12-30T15:29:24Z",
+      "sha": "f571c665eb57045f1177a2072d658c709c4e432d"
     },
     {
       "name": "claude-code",
@@ -85,7 +85,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/docs",
-      "pushed_at": "2026-12-29T05:01:56Z",
+      "pushed_at": "2026-12-30T17:14:19Z",
       "sha": "78a1ac0ed50c968bc13ee211da950621f897b1e2"
     },
     {
@@ -148,8 +148,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/gardener",
-      "pushed_at": "2026-12-28T21:37:52Z",
-      "sha": "8681a0562de4197aec801371ed18f9ab75686e0f"
+      "pushed_at": "2026-12-30T18:51:51Z",
+      "sha": "43241fe4359912f722d7d3638536d107b2e74039"
     },
     {
       "name": "gate",
@@ -157,8 +157,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/gate",
-      "pushed_at": "2026-12-28T21:28:33Z",
-      "sha": "766b94b54786b7821e3a14ac380508c0e021e3af"
+      "pushed_at": "2026-12-30T18:59:06Z",
+      "sha": "320e38bb74890f9dbab53935dee2fb891afbc691"
     },
     {
       "name": "github-activity",
@@ -193,8 +193,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/infra-config",
-      "pushed_at": "2026-12-28T21:41:10Z",
-      "sha": "36fdd2b566004b680712a2209be34edec99eddce"
+      "pushed_at": "2026-12-30T18:27:59Z",
+      "sha": "753f677bb044c9214b3bd1b96c4f79c7513591de"
     },
     {
       "name": "innernet",
@@ -202,8 +202,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/innernet",
-      "pushed_at": "2026-10-18T12:13:34Z",
-      "sha": "7afd5031c40bf857c21599018a364035a3bef0a9"
+      "pushed_at": "2026-12-31T08:03:38Z",
+      "sha": "95ff9d30e4ef2372f910083d9458627945abd37f"
     },
     {
       "name": "installer",
@@ -301,7 +301,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-12-29T16:42:52Z",
+      "pushed_at": "2026-12-31T11:15:41Z",
       "sha": "25204c7e0d366d3990f5e769461505c51fbf456a"
     },
     {
@@ -319,8 +319,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/qq",
-      "pushed_at": "2026-12-28T21:15:10Z",
-      "sha": "af16f390a8b88ed7f4aa2dd50f1b683d2bc8c749"
+      "pushed_at": "2026-12-30T15:26:33Z",
+      "sha": "73baea32c3b18115b655ef67b72242b6690f8954"
     },
     {
       "name": "quirq",
@@ -373,8 +373,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/recipes",
-      "pushed_at": "2026-12-29T04:31:30Z",
-      "sha": "91c68f48958b220a67eb6302b9109086865881ac"
+      "pushed_at": "2026-12-30T18:01:27Z",
+      "sha": "772456dd70ccb2cbb0f51e1d127cbdb28887fa3d"
     },
     {
       "name": "release",
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-30T07:40:31Z",
+      "pushed_at": "2026-12-31T08:04:15Z",
       "sha": "94c9d9b90fe71488d33c0d88d3e5337fd1a58a10"
     },
     {
@@ -427,8 +427,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/space-hub",
-      "pushed_at": "2026-12-22T12:04:48Z",
-      "sha": "f6405e16024018827a92a2a1b409268b42cecf7f"
+      "pushed_at": "2026-12-30T16:42:30Z",
+      "sha": "5466b4ad576d9d983cbf12ec3c9225f9abd7b059"
     },
     {
       "name": "sync",
@@ -436,8 +436,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/sync",
-      "pushed_at": "2026-12-29T04:34:21Z",
-      "sha": "61121b5d0af357f0faea6397d656ce0adc6bc5c8"
+      "pushed_at": "2026-12-30T16:49:31Z",
+      "sha": "c89692628b786db9da5821cedd121dc6b7f1ff3b"
     },
     {
       "name": "test-pipelines",
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-30T06:49:19Z",
+      "pushed_at": "2026-12-31T06:50:00Z",
       "sha": "e1ec337034475d6ac682c993f2bc78f07275f619"
     },
     {
@@ -454,8 +454,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/toolchains",
-      "pushed_at": "2026-12-28T22:50:47Z",
-      "sha": "c401fb18fa87af18910349442f0846444a884143"
+      "pushed_at": "2026-12-30T15:23:52Z",
+      "sha": "5176a8bacaa6dc2f14b35c0c2c56e5deae64a2c8"
     },
     {
       "name": "ui",
@@ -490,8 +490,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/website",
-      "pushed_at": "2026-10-14T00:49:48Z",
-      "sha": "d2f230671a91919b50cc296a40d422085401fe78"
+      "pushed_at": "2026-12-30T18:28:54Z",
+      "sha": "cd8a147cb5b6e424e5585995ea26022edc6784cc"
     },
     {
       "name": "xo",
@@ -499,8 +499,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo",
-      "pushed_at": "2026-12-14T20:33:16Z",
-      "sha": "4a635534bd7ac409640392b5b707b40f18fbbcee"
+      "pushed_at": "2026-12-30T16:48:54Z",
+      "sha": "5e57b2cef84cfd5aaf776594ec62c56c6cf58477"
     },
     {
       "name": "xo-claude-plugin",
@@ -544,8 +544,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/xo-space",
-      "pushed_at": "2026-12-28T21:45:57Z",
-      "sha": "57f16ca302f2720ecd04eda68f795c5f40559fff"
+      "pushed_at": "2026-12-31T08:03:43Z",
+      "sha": "1f4be05190507958d2a4ea4c287193f42b5035b5"
     }
   ]
 }

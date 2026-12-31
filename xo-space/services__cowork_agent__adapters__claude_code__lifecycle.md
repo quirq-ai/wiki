@@ -29,4 +29,4 @@ and it reads again. Functions: `auth_url`, `code`, `mark_onboarded`, `legacy_vie
 
 [`services/cowork_agent/adapters/claude_code/lifecycle/signin.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/adapters/claude_code/lifecycle/signin.py) · code · 5497 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

@@ -19,13 +19,20 @@ Classes: `Probe`, `Result`, `CommandProbe`. Functions: `bisect`.
 
 [`src/qqgarden/bisect.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/bisect.py) · code · 5811 bytes
 
+### canary.py
+
+V1-GAR-04: bisect a failed canary to its commit. Classes: `CanaryBisect`. Functions: `runs`,
+`failed_runs`, `failed_run`, `failed_stage`, `suspects`, `bisect_run`.
+
+[`src/qqgarden/canary.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/canary.py) · code · 6569 bytes
+
 ### cli.py
 
 qqgarden: the gardener's command line. Runnable as a script via `if __name__ == '__main__'`.
 Functions: `statuses`, `summary`, `cmd_status`, `cmd_groups`, `publish_groups`,
-`cmd_bisect`, `cmd_cycle`, `cmd_revert`, and 1 more.
+`cmd_bisect`, `cmd_canary_bisect`, `cmd_postmortem_draft`, and 4 more.
 
-[`src/qqgarden/cli.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/cli.py) · code · 20934 bytes
+[`src/qqgarden/cli.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/cli.py) · code · 27707 bytes
 
 ### config.py
 
@@ -39,9 +46,9 @@ commit. Classes: `Repo`. Functions: `qqcfg_module`, `load`, `repos`, `cancellabl
 V0-GAR-03: one gardening cycle. Observe every onboarded repo, group its failures, and for
 each group with a verified culprit, create a clean revert within the caps. Classes:
 `Outcome`, `Verification`. Functions: `assignees`, `pr_body`, `verify`, `backfill`, `run`,
-`inline`, `revert_title`, `follow_up`, and 5 more.
+`judge_reverts`, `inline`, `revert_title`, and 6 more.
 
-[`src/qqgarden/cycle.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/cycle.py) · code · 21881 bytes
+[`src/qqgarden/cycle.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/cycle.py) · code · 24232 bytes
 
 ### errors.py
 
@@ -60,7 +67,7 @@ store (test-pipelines' results branch, checked out as a directory). Classes: `Ev
 
 Forges: where a revert becomes a change people see, and lands. Classes: `NoIdentity`.
 
-[`src/qqgarden/forge.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/forge.py) · code · 1173 bytes
+[`src/qqgarden/forge.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/forge.py) · code · 1273 bytes
 
 ### git.py
 
@@ -90,7 +97,7 @@ Classes: `AttemptSteps`. Functions: `attempts_to_read`, `span_steps`, `key`, `ca
 The revert ledger: every revert the gardener created, write-once, so caps hold across runs.
 Classes: `Entry`, `Ledger`. Functions: `revert_id`.
 
-[`src/qqgarden/ledger.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/ledger.py) · code · 9046 bytes
+[`src/qqgarden/ledger.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/ledger.py) · code · 9844 bytes
 
 ### model.py
 
@@ -107,12 +114,28 @@ Classes: `Action`, `TypeLimits`, `Policy`, `Counts`, `Decision`. Functions: `dec
 
 [`src/qqgarden/policy.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/policy.py) · code · 5115 bytes
 
+### postmortem.py
+
+V1-GAR-03: blameless postmortem drafts from failure records, every claim citing its
+evidence. Classes: `Trigger`, `Due`. Functions: `trigger_for`, `code`, `canary_evidence`,
+`draft`, `due`, `needs_person`.
+
+[`src/qqgarden/postmortem.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/postmortem.py) · code · 15542 bytes
+
 ### postsubmit.py
 
 V0-GAR-01: a verdict for every main commit, red detection and the tree status. Functions:
 `parse_time`, `latest_runs`, `from_main`, `state_of`, `observe`, `tree_status`, `coverage`.
 
 [`src/qqgarden/postsubmit.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/postsubmit.py) · code · 10389 bytes
+
+### precision.py
+
+V1-GAR-02: revert precision. How often the commit the gardener reverted was the culprit
+after all. Classes: `Judged`. Functions: `judge`, `judge_all`, `summary`, `write_summary`,
+`stamp`.
+
+[`src/qqgarden/precision.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/precision.py) · code · 10042 bytes
 
 ### records.py
 
@@ -135,4 +158,4 @@ Classes: `GitHubTracker`, `LocalTracker`.
 
 [`src/qqgarden/tracker.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/tracker.py) · code · 4072 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

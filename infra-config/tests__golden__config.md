@@ -129,4 +129,4 @@ alone (D4). Sections: `area`, `[roller`.
 
 [`tests/golden/config/rollers.toml`](https://github.com/quirq-ai/infra-config/blob/main/tests/golden/config/rollers.toml) · code · 1496 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

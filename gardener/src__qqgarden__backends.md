@@ -17,13 +17,13 @@ Backends: where commits and post-submit runs come from. Functions: `load`.
 GitHub backend. History comes from a public git clone; post-submit runs from the Actions
 API. Classes: `Backend`. Functions: `workflow_file`.
 
-[`src/qqgarden/backends/github.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/backends/github.py) · code · 15627 bytes
+[`src/qqgarden/backends/github.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/backends/github.py) · code · 16035 bytes
 
 ### localforge.py
 
 A forge on local bare git repos, for tests and CI's done-when demos. Classes: `LocalForge`.
 
-[`src/qqgarden/backends/localforge.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/backends/localforge.py) · code · 3741 bytes
+[`src/qqgarden/backends/localforge.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/backends/localforge.py) · code · 4036 bytes
 
 ### snapshot.py
 
@@ -31,4 +31,4 @@ An offline backend: commits and runs from a JSON snapshot. Classes: `Backend`.
 
 [`src/qqgarden/backends/snapshot.py`](https://github.com/quirq-ai/gardener/blob/main/src/qqgarden/backends/snapshot.py) · code · 3705 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

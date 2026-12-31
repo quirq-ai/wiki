@@ -13,4 +13,4 @@ activity. Notable exports: `GET`.
 
 [`src/app/api/admin/users/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/admin/users/route.ts) · code · 391 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

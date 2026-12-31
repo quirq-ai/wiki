@@ -20,4 +20,4 @@ Csv file `results.csv`.
 
 [`swe/glm-4.7-flash__swe-mini__20261210-110257/results.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/swe/glm-4.7-flash__swe-mini__20261210-110257/results.csv) · code · 7069 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

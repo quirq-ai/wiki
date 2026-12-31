@@ -9,9 +9,10 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 ### green.json
 
 JSON document `green.json` whose top-level keys are `xo-space-presubmit`, `innernet-
-presubmit`, `website-presubmit`. Structured data consumed by the surrounding app or tooling.
+presubmit`, `website-presubmit`, `xo-presubmit`. Structured data consumed by the surrounding
+app or tooling.
 
-[`tests/fixtures/green.json`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/green.json) · code · 99 bytes
+[`tests/fixtures/green.json`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/green.json) · code · 126 bytes
 
 ### innernet.repo.toml
 
@@ -25,10 +26,10 @@ built so far. Sections: `qq`, `toolchains.node`, `[targets`.
 ### red.json
 
 JSON document `red.json` whose top-level keys are `xo-space-presubmit`, `innernet-
-presubmit`, `website-presubmit`, `tests`. Structured data consumed by the surrounding app or
-tooling.
+presubmit`, `website-presubmit`, `xo-presubmit`, `tests`. Structured data consumed by the
+surrounding app or tooling.
 
-[`tests/fixtures/red.json`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/red.json) · code · 119 bytes
+[`tests/fixtures/red.json`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/red.json) · code · 146 bytes
 
 ### website.repo.toml
 
@@ -47,4 +48,12 @@ built so far. Sections: `qq`, `toolchains.python`, `[targets`.
 
 [`tests/fixtures/xo-space.repo.toml`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/xo-space.repo.toml) · code · 869 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+### xo.repo.toml
+
+TOML config `xo.repo.toml`. Fixture: xo's manifest as merged in xo #58 (main 10937c6),
+comments trimmed. Sections: `[targets`, `qq`, `toolchains.python`,
+`toolchains.python.platforms`.
+
+[`tests/fixtures/xo.repo.toml`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/xo.repo.toml) · code · 580 bytes
+
+_Generated 2026-12-31 13:34 UTC from `main`._

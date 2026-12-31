@@ -23,4 +23,4 @@ MODIFY TABLES IN YOUR MODULE SOURCE CODE INSTEAD. Notable exports: `AddProjectMe
 
 [`lib/hub/module_bindings/types/reducers.ts`](https://github.com/quirq-ai/instants/blob/main/lib/hub/module_bindings/types/reducers.ts) · code · 6806 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

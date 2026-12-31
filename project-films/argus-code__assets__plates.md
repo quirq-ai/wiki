@@ -48,4 +48,4 @@ executable source.
 
 [`argus-code/assets/plates/transcripts.svg`](https://github.com/quirq-ai/project-films/blob/main/argus-code/assets/plates/transcripts.svg) · code · 6127 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

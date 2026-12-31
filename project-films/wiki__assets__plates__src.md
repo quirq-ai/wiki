@@ -80,4 +80,4 @@ four files, each a heading, a few lines and a link line.
 
 [`wiki/assets/plates/src/pages.mjs`](https://github.com/quirq-ai/project-films/blob/main/wiki/assets/plates/src/pages.mjs) · code · 5348 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

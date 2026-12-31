@@ -27,4 +27,4 @@ executable source.
 
 [`instants/assets/plates/write.svg`](https://github.com/quirq-ai/project-films/blob/main/instants/assets/plates/write.svg) · code · 13545 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

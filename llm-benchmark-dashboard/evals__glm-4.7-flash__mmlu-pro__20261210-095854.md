@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/glm-4.7-flash__mmlu-pro__20261210-095854/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/glm-4.7-flash__mmlu-pro__20261210-095854/subjects.csv) · code · 583 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

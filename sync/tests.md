@@ -6,6 +6,12 @@ Source: [tests](https://github.com/quirq-ai/sync/tree/main/tests) in [sync](http
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### conftest.py
+
+Python module `conftest.py`. Functions: `licence_policy`. Contains tests.
+
+[`tests/conftest.py`](https://github.com/quirq-ai/sync/blob/main/tests/conftest.py) · code · 505 bytes
+
 ### test_cli.py
 
 Python module `test_cli.py`. Functions: `test_version`. Contains tests.
@@ -55,9 +61,9 @@ Python module `test_mirror.py`. Functions: `test_licence_allowed`, `vendor`, `pk
 `test_check_keeps_allowed_and_lists_the_rest`,
 `test_check_refuses_paths_outside_the_vendor_folder`,
 `test_check_refuses_another_schema_and_an_empty_folder`, `test_pack_is_reproducible`,
-`test_pack_refuses_symlinks`, and 14 more. Contains tests.
+`test_pack_refuses_symlinks`, and 17 more. Contains tests.
 
-[`tests/test_mirror.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_mirror.py) · code · 18097 bytes
+[`tests/test_mirror.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_mirror.py) · code · 19554 bytes
 
 ### test_pins.py
 
@@ -78,4 +84,4 @@ Contains tests.
 
 [`tests/test_schema.py`](https://github.com/quirq-ai/sync/blob/main/tests/test_schema.py) · code · 7938 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

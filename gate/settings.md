@@ -14,6 +14,6 @@ config (V0-GAT-01) and are not listed here. Infra repos are not in pipelines.tom
 their hand-written required checks are listed below. TODO(expert): move infra repos'
 builders into infra-config pipelines.toml and compute them too.
 
-[`settings/github.toml`](https://github.com/quirq-ai/gate/blob/main/settings/github.toml) · code · 15261 bytes
+[`settings/github.toml`](https://github.com/quirq-ai/gate/blob/main/settings/github.toml) · code · 16729 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

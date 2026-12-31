@@ -8,8 +8,8 @@ website: code and deploy of the public quirq.ai site
 - [Activity history](../_activity/repos/website.md)
 - Default branch: `main`
 - Primary language (GitHub): TypeScript
-- Last push: `2026-10-14T00:49:48Z`
-- Snapshot SHA: `d2f230671a91`
+- Last push: `2026-12-30T18:28:54Z`
+- Snapshot SHA: `cd8a147cb5b6`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -80,4 +80,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `static/brand/quirq` | 1 | [static__brand__quirq.md](static__brand__quirq.md) |
 | `static/scripts` | 1 | [static__scripts.md](static__scripts.md) |
 
-_Generated 2026-12-30 13:17 UTC._
+_Generated 2026-12-31 13:35 UTC._

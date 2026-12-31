@@ -30,11 +30,11 @@ reaches people, and only suraj promotes to stable. Numbers are proposals.
 
 TOML config `flakes.toml`. How a test failure becomes a verdict, and how flaky tests are
 quarantined (plan §3 P5). SEED (V0-CFG-03): the v0 retry values. test-pipelines' verdict
-(V0-TST-03) reads [verdict]; the rest is read once quarantine lands (v1). Numbers are
-proposals, as Chromium's (cq.md) are tuned. Sections: `area`, `verdict`, `quarantine`,
+(V0-TST-03) reads [verdict]; the rest is read by V1-TST-01 to 03. Numbers are proposals, as
+Chromium's (cq.md) are tuned. Sections: `area`, `verdict`, `exoneration`, `quarantine`,
 `detection`.
 
-[`config/flakes.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/flakes.toml) · code · 1315 bytes
+[`config/flakes.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/flakes.toml) · code · 1999 bytes
 
 ### fuzz.toml
 
@@ -44,7 +44,7 @@ canary's fuzz smoke (V0-REC-04, V0-REL-03). Coverage-guided fuzzing and its sche
 (V1-REL-02): neither repo has fuzz targets yet, so the schedules below have phase = "v1" and
 nothing runs them.
 
-[`config/fuzz.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/fuzz.toml) · code · 2681 bytes
+[`config/fuzz.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/fuzz.toml) · code · 2769 bytes
 
 ### gate.toml
 
@@ -63,7 +63,7 @@ operations. SEED (V0-CFG-03): v0 uses CI signals and canary probes only. PostHog
 declared with phase = "v1" (V1-PH-01): neither repo sends PostHog events today (checked by
 grep, 2026-10-03).
 
-[`config/health.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/health.toml) · code · 3205 bytes
+[`config/health.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/health.toml) · code · 4151 bytes
 
 ### kinds.toml
 
@@ -73,7 +73,7 @@ loader: V0-REC-01). Capabilities are recipes' list: fetch, build, test, package,
 deploy, bench and fuzz. A missing capability is a declared state, not an error: a docs site
 has no test. Settled year-one stack: the latest Python and the latest Next.js.
 
-[`config/kinds.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/kinds.toml) · code · 5571 bytes
+[`config/kinds.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/kinds.toml) · code · 7173 bytes
 
 ### org.toml
 
@@ -88,9 +88,9 @@ approves V0-CFG-03.
 ### perf.toml
 
 TOML config `perf.toml`. Benchmarks on main with alert thresholds (plan §3 P7). STUB:
-nothing runs until P6. Sections: `area`, `[benchmark`.
+nothing runs until P6. Sections: `area`, `[benchmark`, `[budget`, `budget.limits`.
 
-[`config/perf.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/perf.toml) · code · 670 bytes
+[`config/perf.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/perf.toml) · code · 1432 bytes
 
 ### pipelines.toml
 
@@ -98,17 +98,16 @@ TOML config `pipelines.toml`. Builders: what runs, on which trigger, in which po
 Pipelines follow Chromium's split: presubmit (on the change, inside the gate), postsubmit
 (every main commit), release, and perf (perf.toml). Fuzz schedules live in fuzz.toml.
 
-[`config/pipelines.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/pipelines.toml) · code · 6004 bytes
+[`config/pipelines.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/pipelines.toml) · code · 6417 bytes
 
 ### postmortem.toml
 
 TOML config `postmortem.toml`. Postmortem policy and failure tracking. Every trigger below
 opens or updates one tracked record, whether or not a postmortem is written, so recurring
 failures become visible. SEED (V0-CFG-03): v0 triggers and the template. Read by gardener
-(V0-GAR-04) and release (V0-REL-03). The recurrence rule is a v1 proposal (V1-CFG-04);
-nothing enforces it in v0. Sections: `area`, `policy`, `recurrence`, `[trigger`.
+(V0-GAR-04) and release (V0-REL-03).
 
-[`config/postmortem.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/postmortem.toml) · code · 2679 bytes
+[`config/postmortem.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/postmortem.toml) · code · 4880 bytes
 
 ### repos.toml
 
@@ -129,4 +128,4 @@ alone (D4). Sections: `area`, `[roller`.
 
 [`config/rollers.toml`](https://github.com/quirq-ai/infra-config/blob/main/config/rollers.toml) · code · 1496 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

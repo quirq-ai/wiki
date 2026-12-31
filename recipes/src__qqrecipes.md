@@ -64,7 +64,7 @@ Run actions on this machine. Core file: names no language or tool. Classes: `Env
 `ActionResult`. Functions: `slug`, `run`, `stop_group`, `junit_path`, `native_junit`,
 `junit_has_failures`, `write_junit`.
 
-[`src/qqrecipes/runner.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/runner.py) · code · 7824 bytes
+[`src/qqrecipes/runner.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/runner.py) · code · 8449 bytes
 
 ### service.py
 
@@ -74,4 +74,4 @@ Classes: `Probe`, `Deployment`, `_SameHostRedirects`. Functions: `free_port`, `g
 
 [`src/qqrecipes/service.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/service.py) · code · 9195 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

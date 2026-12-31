@@ -12,4 +12,4 @@ HTML document `index.html` titled “qq”. qq container-image example.
 
 [`examples/container-image/site/index.html`](https://github.com/quirq-ai/recipes/blob/main/examples/container-image/site/index.html) · code · 63 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

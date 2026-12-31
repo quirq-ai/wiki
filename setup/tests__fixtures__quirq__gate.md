@@ -19,4 +19,4 @@ config`, `sync`.
 
 [`tests/fixtures/quirq/gate/pins.toml`](https://github.com/quirq-ai/setup/blob/main/tests/fixtures/quirq/gate/pins.toml) · code · 280 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

@@ -8,8 +8,8 @@ qq is the quirq infra command line (this repo was quirq-ai/depot until 2026-10-0
 - [Activity history](../_activity/repos/qq.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-28T21:15:10Z`
-- Snapshot SHA: `af16f390a8b8`
+- Last push: `2026-12-30T15:26:33Z`
+- Snapshot SHA: `73baea32c3b1`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -30,4 +30,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tests/parity_adapters` | 3 | [tests__parity_adapters.md](tests__parity_adapters.md) |
 | `tools` | 1 | [tools.md](tools.md) |
 
-_Generated 2026-12-30 13:17 UTC._
+_Generated 2026-12-31 13:35 UTC._

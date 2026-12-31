@@ -37,7 +37,7 @@ repos in any language. This repo holds one adapter per target kind, found by one
 adapter is the only place in quirq infra that may name a language, a build tool or a test
 runner.
 
-[`README.md`](https://github.com/quirq-ai/recipes/blob/main/README.md) · code · 14510 bytes
+[`README.md`](https://github.com/quirq-ai/recipes/blob/main/README.md) · code · 15438 bytes
 
 ### pyproject.toml
 
@@ -47,4 +47,4 @@ data`, `tool.pytest.ini_options`. Python project metadata and tool configuration
 
 [`pyproject.toml`](https://github.com/quirq-ai/recipes/blob/main/pyproject.toml) · code · 887 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

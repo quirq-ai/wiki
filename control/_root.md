@@ -53,4 +53,4 @@ directory). CLI bins: `control`. Scripts: `test`. Entry `./src/index.js`.
 
 [`package.json`](https://github.com/quirq-ai/control/blob/main/package.json) · code · 623 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

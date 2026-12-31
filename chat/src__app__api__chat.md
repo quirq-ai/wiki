@@ -14,6 +14,6 @@ id, name, args, label, connector?} tool_result {id, ok, result, approval?} appro
 approvalId} ping {} wait {seconds} done {messageId, status} title {title} error {message}
 The question is saved first; the answer is saved when it ends, also when it was stopped
 
-[`src/app/api/chat/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/chat/route.ts) · code · 17137 bytes
+[`src/app/api/chat/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/chat/route.ts) · code · 24143 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

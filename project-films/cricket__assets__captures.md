@@ -102,4 +102,4 @@ blobs.
 
 [`cricket/assets/captures/tr07c@2x.png`](https://github.com/quirq-ai/project-films/blob/main/cricket/assets/captures/tr07c@2x.png) · binary · 1658905 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

@@ -8,8 +8,8 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/recipes.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-29T04:31:30Z`
-- Snapshot SHA: `91c68f48958b`
+- Last push: `2026-12-30T18:01:27Z`
+- Snapshot SHA: `772456dd70cc`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -41,13 +41,14 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/qqrecipes` | 9 | [src__qqrecipes.md](src__qqrecipes.md) |
 | `src/qqrecipes/adapters` | 3 | [src__qqrecipes__adapters.md](src__qqrecipes__adapters.md) |
 | `src/qqrecipes/adapters/container_image` | 2 | [src__qqrecipes__adapters__container_image.md](src__qqrecipes__adapters__container_image.md) |
+| `src/qqrecipes/adapters/go_module` | 2 | [src__qqrecipes__adapters__go_module.md](src__qqrecipes__adapters__go_module.md) |
 | `src/qqrecipes/adapters/node_app` | 2 | [src__qqrecipes__adapters__node_app.md](src__qqrecipes__adapters__node_app.md) |
 | `src/qqrecipes/adapters/pytest` | 2 | [src__qqrecipes__adapters__pytest.md](src__qqrecipes__adapters__pytest.md) |
 | `src/qqrecipes/adapters/python_service` | 1 | [src__qqrecipes__adapters__python_service.md](src__qqrecipes__adapters__python_service.md) |
 | `src/qqrecipes/adapters/static_docs` | 3 | [src__qqrecipes__adapters__static_docs.md](src__qqrecipes__adapters__static_docs.md) |
-| `tests` | 17 | [tests.md](tests.md) |
+| `tests` | 18 | [tests.md](tests.md) |
 | `tests/fake_adapters` | 6 | [tests__fake_adapters.md](tests__fake_adapters.md) |
-| `tests/fixtures` | 2 | [tests__fixtures.md](tests__fixtures.md) |
+| `tests/fixtures` | 3 | [tests__fixtures.md](tests__fixtures.md) |
 | `tools` | 2 | [tools.md](tools.md) |
 
-_Generated 2026-12-30 13:17 UTC._
+_Generated 2026-12-31 13:35 UTC._

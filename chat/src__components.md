@@ -6,15 +6,24 @@ Source: [src/components](https://github.com/quirq-ai/chat/tree/main/src/componen
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### Attachments.tsx
+
+Photos and clips in the chat: picking them (button, paste, drop), making them small in the
+browser, uploading them (/api/uploads) before the message is sent, and showing them in the
+conversation. Photos are drawn onto a canvas at most PHOTO_EDGE on the longer side and saved
+as JPEG, which also leaves out their EXIF data (where and when they were taken).
+
+[`src/components/Attachments.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Attachments.tsx) · code · 20063 bytes
+
 ### ChatApp.tsx
 
-import { AlertIcon, ArrowDownIcon, ChevronDownIcon, CloseIcon, DeleteIcon, EditIcon,
-InstallIcon, LightbulbIcon, MicIcon, MenuIcon, MoreIcon, NewChatIcon, PlugIcon, RetryIcon,
-SendIcon, SidebarIcon, QuirqIcon, QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from
-"./Icons"; type UiStatus = MessageRow["status"] | "streaming"; /** asking: waiting for the
-person Notable exports: `ChatApp`. Marked `'use client'` so it runs in the browser.
+import { AlertIcon, ArrowDownIcon, CameraIcon, ChevronDownIcon, CloseIcon, DeleteIcon,
+EditIcon, InstallIcon, LightbulbIcon, MicIcon, MenuIcon, MoreIcon, NewChatIcon,
+PaperclipIcon, PlugIcon, RetryIcon, ScreenShareIcon, SendIcon, SidebarIcon, QuirqIcon,
+QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from "./Icons"; type UiStatus =
+MessageRow["status"] | "st Notable exports: `ChatApp`.
 
-[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 39058 bytes
+[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 43294 bytes
 
 ### Connectors.tsx
 
@@ -23,15 +32,15 @@ and set what each tool may do; and a small menu in the composer to switch them o
 Notable exports: `ConnectorsPanel`, `ConnectorsMenu`. Marked `'use client'` so it runs in
 the browser.
 
-[`src/components/Connectors.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Connectors.tsx) · code · 16761 bytes
+[`src/components/Connectors.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Connectors.tsx) · code · 16762 bytes
 
 ### Icons.tsx
 
 Icons from xo-coworker's icon pack (core/ui/icons/source/xo), drawn in the current text
 colour. Notable exports: `MoreIcon`, `StopIcon`, `QuirqMark`, `QuirqIcon`, `QuirqWordmark`,
-`SidebarIcon`, `NewChatIcon`, `EditIcon`, and 17 more.
+`PlayIcon`, `SidebarIcon`, `NewChatIcon`, and 23 more.
 
-[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 8085 bytes
+[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 9850 bytes
 
 ### Main.tsx
 
@@ -63,7 +72,7 @@ What the user has used and has left at the inference gateway: a meter in the sid
 details in a panel. Notable exports: `UsageCard`, `UsagePanel`. Marked `'use client'` so it
 runs in the browser.
 
-[`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 6280 bytes
+[`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 6638 bytes
 
 ### Voice.tsx
 
@@ -71,8 +80,8 @@ Voice mode: talk with the model out loud. The microphone streams to the gateway'
 API (straight from the browser, with a one-minute single-use secret from
 /api/voice/session). The server decides when you have finished talking, answers with Qwen4
 and speaks the answer back sentence by sentence. Talk over it to interrupt. Each exchange is
-saved in the chat as text. Notable exports: `VoiceMode`, `SavedTurn`.
+saved in the chat as text.
 
-[`src/components/Voice.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Voice.tsx) · code · 11770 bytes
+[`src/components/Voice.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Voice.tsx) · code · 19326 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

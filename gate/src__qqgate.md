@@ -15,9 +15,10 @@ qqgate: the quirq infra (qq) landing gate.
 ### cli.py
 
 qqgate: the quirq infra (qq) landing gate. Functions: `cmd_required`, `cmd_rule`,
-`cmd_verdict`, `cmd_settings`, `cmd_guard`, `cmd_queued_at`, `main`.
+`cmd_verdict`, `cmd_settings`, `cmd_guard`, `cmd_workflows`, `cmd_repos`, `cmd_queued_at`,
+and 1 more.
 
-[`src/qqgate/cli.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/cli.py) · code · 37211 bytes
+[`src/qqgate/cli.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/cli.py) · code · 44491 bytes
 
 ### config.py
 
@@ -70,4 +71,4 @@ Classes: `Verdict`. Functions: `evaluate`.
 
 [`src/qqgate/verdict.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/verdict.py) · code · 1952 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

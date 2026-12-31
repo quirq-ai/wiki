@@ -51,6 +51,15 @@ Python module `test_digest.py`. Functions: `test_matches`,
 
 [`tests/test_digest.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_digest.py) · code · 2735 bytes
 
+### test_go_module.py
+
+Python module `test_go_module.py`. Functions: `local_go`, `manifest`, `actions`, `module`,
+`test_capabilities_match_kinds_toml`, `test_fetch_checks_the_pinned_version_then_downloads`,
+`test_a_version_that_is_not_exact_is_refused`, `test_only_fetch_reaches_the_network`, and 11
+more. Contains tests.
+
+[`tests/test_go_module.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_go_module.py) · code · 8016 bytes
+
 ### test_guard.py
 
 Python module `test_guard.py`. Functions: `test_core_names_no_language_or_tool`,
@@ -148,4 +157,4 @@ installing from that bundle alone. Functions: `wheel`, `repo`,
 
 [`tests/test_vendor.py`](https://github.com/quirq-ai/recipes/blob/main/tests/test_vendor.py) · code · 20793 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

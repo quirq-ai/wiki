@@ -22,6 +22,6 @@ To move to a new release: change version and the source URL and sha256, reset re
 To rebuild the same release (a build-script change): bump revision. Sections: `toolchain`,
 `[source`, `build`, `build.github`, `smoke`, `[consumer`.
 
-[`toolchains/python/toolchain.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains/python/toolchain.toml) · code · 2330 bytes
+[`toolchains/python/toolchain.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains/python/toolchain.toml) · code · 2657 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

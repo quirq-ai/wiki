@@ -17,7 +17,7 @@ qqsync: the infra/repo.toml manifest schema and the only library that reads and 
 qqsync: the quirq infra manifest tool. The only program that reads or edits infra/repo.toml.
 Runnable as a script via `if __name__ == '__main__'`. Functions: `main`.
 
-[`src/qqsync/cli.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/cli.py) · code · 12693 bytes
+[`src/qqsync/cli.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/cli.py) · code · 12966 bytes
 
 ### errors.py
 
@@ -50,9 +50,9 @@ Reading and editing manifests. The one place a manifest's text becomes data. Cla
 
 Mirror bundles (V1-SYN-01): a target's dependencies, licence-checked, as one reproducible
 tarball. Classes: `MirrorError`. Functions: `licence_allowed`, `supplied_text`,
-`statements_agree`, `review`, `check`, `gaps`, `trial`, `pack`.
+`load_licences`, `statements_agree`, `review`, `check`, `gaps`, `trial`, and 1 more.
 
-[`src/qqsync/mirror.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/mirror.py) · code · 24897 bytes
+[`src/qqsync/mirror.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/mirror.py) · code · 25354 bytes
 
 ### pins.py
 
@@ -69,4 +69,4 @@ The manifest schemas and validation against them. Functions: `schema_for`, `vali
 
 [`src/qqsync/schema.py`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/schema.py) · code · 7474 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

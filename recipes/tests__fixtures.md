@@ -6,6 +6,15 @@ Source: [tests/fixtures](https://github.com/quirq-ai/recipes/tree/main/tests/fix
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### lan.repo.toml
+
+TOML config `lan.repo.toml`. quirq-ai/lan as two go-module targets (V1 item 34: close the qq
+build/test gap for Go). CI runs fetch, build and test on lan at a pinned commit with this
+manifest until lan carries its own infra/repo.toml. Sections: `qq`, `toolchains.go`,
+`[targets`.
+
+[`tests/fixtures/lan.repo.toml`](https://github.com/quirq-ai/recipes/blob/main/tests/fixtures/lan.repo.toml) · code · 813 bytes
+
 ### wiki.repo.toml
 
 TOML config `wiki.repo.toml`. quirq-ai/wiki as a static-docs repo (V1-REC-02 done-when: wiki
@@ -24,4 +33,4 @@ linux/arm64) at a pinned commit. It never runs package (a push). Sections: `qq`,
 
 [`tests/fixtures/xo-space-image.repo.toml`](https://github.com/quirq-ai/recipes/blob/main/tests/fixtures/xo-space-image.repo.toml) · code · 565 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

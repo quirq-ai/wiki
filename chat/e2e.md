@@ -6,12 +6,28 @@ Source: [e2e](https://github.com/quirq-ai/chat/tree/main/e2e) in [chat](https://
 
 Each heading is a file that lives **directly** in this folder. Nested folders have their own pages.
 
+### attach.mjs
+
+End-to-end check of photos and clips in the chat, against the real Clerk instance and
+gateway (Qwen4).
+
+[`e2e/attach.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/attach.mjs) · code · 17784 bytes
+
 ### connectors.mjs
 
 End-to-end check of connectors (MCP servers), against the real Clerk instance and inference
 gateway.
 
 [`e2e/connectors.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/connectors.mjs) · code · 21421 bytes
+
+### disk-full.mjs
+
+End-to-end check that a full disk stops photos and clips but not the chat. Start the app
+with MIN_FREE_BYTES larger than its disk (e.g. MIN_FREE_BYTES=1e15), then: node --env-
+file=.env.local e2e/disk-full.mjs <app url> <media dir> media dir: dog.png (e2e/make-
+media.sh makes it). Makes a throwaway Clerk user and deletes it.
+
+[`e2e/disk-full.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/disk-full.mjs) · code · 3897 bytes
 
 ### flow.mjs
 
@@ -20,7 +36,15 @@ throwaway user, signs in as it, chats, and checks keys, usage, history, rename, 
 and tool calls; then revokes the user's keys and deletes the user. Run: node --env-
 file=.env.local e2e/flow.mjs <app url> <screenshot dir>.
 
-[`e2e/flow.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/flow.mjs) · code · 14213 bytes
+[`e2e/flow.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/flow.mjs) · code · 14765 bytes
+
+### make-media.sh
+
+Makes the files e2e/attach.mjs sends. Needs ffmpeg and python3. Usage: e2e/make-media.sh
+speech.wav: someone (or text to speech) saying "What number is written on the card I'm
+holding up?" Shebang `#!/bin/sh`. Functions: `q`. Fails fast (`set -e`).
+
+[`e2e/make-media.sh`](https://github.com/quirq-ai/chat/blob/main/e2e/make-media.sh) · code · 2736 bytes
 
 ### mcp-servers.mjs
 
@@ -50,6 +74,14 @@ e2e/pwa.mjs <app url> <screenshot dir>.
 
 [`e2e/pwa.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/pwa.mjs) · code · 11352 bytes
 
+### video.mjs
+
+End-to-end check of video in voice mode: Chromium plays an MJPEG file as its camera (an
+orange card with "42" on it) and a WAV file as its microphone (two spoken questions about
+it), against the real Clerk instance and a gateway with pictures in /v1/realtime.
+
+[`e2e/video.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/video.mjs) · code · 12499 bytes
+
 ### voice.mjs
 
 End-to-end check of voice mode with a real microphone stream: Chromium plays a WAV file as
@@ -60,4 +92,4 @@ reload), and that ending voice mode releases the microphone.
 
 [`e2e/voice.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/voice.mjs) · code · 7252 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

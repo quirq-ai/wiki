@@ -8,8 +8,8 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/gardener.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-28T21:37:52Z`
-- Snapshot SHA: `8681a0562de4`
+- Last push: `2026-12-30T18:51:51Z`
+- Snapshot SHA: `43241fe43599`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -20,10 +20,10 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `.github/workflows` | 2 | [.github__workflows.md](.github__workflows.md) |
 | `requirements` | 1 | [requirements.md](requirements.md) |
 | `src` | 0 | [src.md](src.md) |
-| `src/qqgarden` | 18 | [src__qqgarden.md](src__qqgarden.md) |
+| `src/qqgarden` | 21 | [src__qqgarden.md](src__qqgarden.md) |
 | `src/qqgarden/backends` | 4 | [src__qqgarden__backends.md](src__qqgarden__backends.md) |
-| `tests` | 17 | [tests.md](tests.md) |
+| `tests` | 19 | [tests.md](tests.md) |
 | `tests/fixtures` | 2 | [tests__fixtures.md](tests__fixtures.md) |
 | `tools` | 1 | [tools.md](tools.md) |
 
-_Generated 2026-12-30 13:16 UTC._
+_Generated 2026-12-31 13:34 UTC._

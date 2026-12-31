@@ -35,7 +35,7 @@ The project README (“toolchains”). Part of quirq infra ("qq"), quirq-ai's CI
 repos in any language. This repo builds the toolchains every qq build uses, publishes them,
 pins them by digest, and promotes them from staging by reviewed pull request.
 
-[`README.md`](https://github.com/quirq-ai/toolchains/blob/main/README.md) · code · 5912 bytes
+[`README.md`](https://github.com/quirq-ai/toolchains/blob/main/README.md) · code · 7100 bytes
 
 ### promoted.toml
 
@@ -58,4 +58,4 @@ tools/qqtc.py. Sections: `github`.
 
 [`toolchains.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains.toml) · code · 309 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

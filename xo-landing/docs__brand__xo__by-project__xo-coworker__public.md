@@ -48,4 +48,4 @@ generated blobs.
 
 [`docs/brand/xo/by-project/xo-coworker/public/xo-logo-512.png`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-coworker/public/xo-logo-512.png) · binary · 156069 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

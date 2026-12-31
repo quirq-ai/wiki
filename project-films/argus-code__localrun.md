@@ -13,4 +13,4 @@ Functions: `iso`, `usage`. Contains tests.
 
 [`argus-code/localrun/make-sessions.py`](https://github.com/quirq-ai/project-films/blob/main/argus-code/localrun/make-sessions.py) · code · 8894 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

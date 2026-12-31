@@ -8,8 +8,8 @@ Part of quirq infra ("qq"), quirq-ai's CI/CD system for repos in any language. T
 - [Activity history](../_activity/repos/gate.md)
 - Default branch: `main`
 - Primary language (GitHub): Python
-- Last push: `2026-12-28T21:28:33Z`
-- Snapshot SHA: `766b94b54786`
+- Last push: `2026-12-30T18:59:06Z`
+- Snapshot SHA: `320e38bb7489`
 
 Pages below follow the org wiki convention: one markdown file per source directory, with `/` encoded as `__`.
 
@@ -17,7 +17,7 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | --- | ---: | --- |
 | (repository root) | 7 | [_root.md](_root.md) |
 | `.github` | 1 | [.github.md](.github.md) |
-| `.github/workflows` | 1 | [.github__workflows.md](.github__workflows.md) |
+| `.github/workflows` | 2 | [.github__workflows.md](.github__workflows.md) |
 | `docs` | 1 | [docs.md](docs.md) |
 | `guard` | 1 | [guard.md](guard.md) |
 | `scripts` | 1 | [scripts.md](scripts.md) |
@@ -26,9 +26,9 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/qqgate` | 9 | [src__qqgate.md](src__qqgate.md) |
 | `src/qqgate/backends` | 2 | [src__qqgate__backends.md](src__qqgate__backends.md) |
 | `templates` | 1 | [templates.md](templates.md) |
-| `tests` | 11 | [tests.md](tests.md) |
-| `tests/fixtures` | 5 | [tests__fixtures.md](tests__fixtures.md) |
+| `tests` | 12 | [tests.md](tests.md) |
+| `tests/fixtures` | 6 | [tests__fixtures.md](tests__fixtures.md) |
 | `tests/golden` | 1 | [tests__golden.md](tests__golden.md) |
 | `timing` | 1 | [timing.md](timing.md) |
 
-_Generated 2026-12-30 13:16 UTC._
+_Generated 2026-12-31 13:34 UTC._

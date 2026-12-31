@@ -28,4 +28,4 @@ or Next APIs).
 
 [`app/insights/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/insights/page.tsx) · code · 10662 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

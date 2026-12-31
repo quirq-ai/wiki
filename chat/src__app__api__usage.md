@@ -14,6 +14,6 @@ Response.json(await usageFor(await keyFor(userId))); } catch (e) { if (!(e insta
 GatewayError && e.status === 401)) throw e; return Response.json(await usageFor(await
 keyFor(userId, true))); } Notable exports: `GET`.
 
-[`src/app/api/usage/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/usage/route.ts) · code · 676 bytes
+[`src/app/api/usage/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/usage/route.ts) · code · 786 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

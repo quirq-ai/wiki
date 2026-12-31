@@ -13,6 +13,6 @@ rulesets are code in settings/github.toml; qqgate settings turns them into GitHu
 An agent cannot apply them (it would be changing its own gate); an org admin runs one
 command, from the gate commit the coordinator names.
 
-[`docs/apply-settings.md`](https://github.com/quirq-ai/gate/blob/main/docs/apply-settings.md) · code · 23942 bytes
+[`docs/apply-settings.md`](https://github.com/quirq-ai/gate/blob/main/docs/apply-settings.md) · code · 24592 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

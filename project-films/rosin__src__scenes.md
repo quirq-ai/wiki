@@ -137,4 +137,4 @@ pixels to screen pixels for callouts.
 
 [`rosin/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/rosin/src/scenes/_kit.mjs) · code · 4518 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

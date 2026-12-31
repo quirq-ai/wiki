@@ -26,8 +26,8 @@ via `if __name__ == '__main__'`. Classes: `GateError`. Functions: `git`, `show`,
 qqtc: build, pack, check and promote quirq infra toolchains. Runnable as a script via `if
 __name__ == '__main__'`. Classes: `SpecError`. Functions: `load_repo_config`, `load_spec`,
 `toolchain_names`, `source_filename`, `artifact_basename`, `registry_repo`,
-`check_promoted_entry`, `load_promoted`, and 14 more.
+`check_promoted_entry`, `load_promoted`, and 16 more.
 
-[`tools/qqtc.py`](https://github.com/quirq-ai/toolchains/blob/main/tools/qqtc.py) · code · 24031 bytes
+[`tools/qqtc.py`](https://github.com/quirq-ai/toolchains/blob/main/tools/qqtc.py) · code · 30398 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

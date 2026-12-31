@@ -19,7 +19,7 @@ A product repo on a local bare remote with a planted build break, plus the snaps
 gardener would see for it: green post-submits before the break, red from the break on.
 Functions: `g`, `build`, `stamp`, `snapshot`, `remote_main_state`.
 
-[`tests/forgerepo.py`](https://github.com/quirq-ai/gardener/blob/main/tests/forgerepo.py) · code · 3157 bytes
+[`tests/forgerepo.py`](https://github.com/quirq-ai/gardener/blob/main/tests/forgerepo.py) · code · 3251 bytes
 
 ### history.py
 
@@ -32,7 +32,7 @@ Functions: `sha`, `history`.
 
 Python module `test_backends.py`.
 
-[`tests/test_backends.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_backends.py) · code · 7131 bytes
+[`tests/test_backends.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_backends.py) · code · 7645 bytes
 
 ### test_backfill.py
 
@@ -52,6 +52,12 @@ Python module `test_bisect.py`. Functions: `probe_for`, `test_finds_every_culpri
 `test_single_suspect`, `test_no_suspects`, and 6 more. Contains tests.
 
 [`tests/test_bisect.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_bisect.py) · code · 4124 bytes
+
+### test_canary.py
+
+V1-GAR-04: a failed canary is bisected to its commit.
+
+[`tests/test_canary.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_canary.py) · code · 4454 bytes
 
 ### test_cli.py
 
@@ -81,7 +87,7 @@ Contains tests.
 
 Python module `test_cycle.py`.
 
-[`tests/test_cycle.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_cycle.py) · code · 25290 bytes
+[`tests/test_cycle.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_cycle.py) · code · 42995 bytes
 
 ### test_groups.py
 
@@ -115,6 +121,15 @@ more. Contains tests.
 
 [`tests/test_policy.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_policy.py) · code · 5351 bytes
 
+### test_postmortem.py
+
+V1-GAR-03: postmortem drafts from failure records; triggers from postmortem.toml
+(V1-CFG-04). Functions: `with_records`, `cfg_v1`, `root_v1`, `rollback_record`,
+`canary_run`, `bisected`, `test_trigger_comes_from_postmortem_toml`,
+`test_a_rollback_draft_cites_evidence_for_every_claim`, and 13 more. Contains tests.
+
+[`tests/test_postmortem.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_postmortem.py) · code · 12996 bytes
+
 ### test_postsubmit.py
 
 Python module `test_postsubmit.py`. Functions: `status`,
@@ -138,4 +153,4 @@ S6).
 
 [`tests/test_workflows.py`](https://github.com/quirq-ai/gardener/blob/main/tests/test_workflows.py) · code · 6917 bytes
 
-_Generated 2026-12-30 13:16 UTC from `main`._
+_Generated 2026-12-31 13:34 UTC from `main`._

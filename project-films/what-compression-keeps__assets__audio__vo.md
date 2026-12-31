@@ -158,4 +158,4 @@ tooling.
 
 [`what-compression-keeps/assets/audio/vo/meta.json`](https://github.com/quirq-ai/project-films/blob/main/what-compression-keeps/assets/audio/vo/meta.json) · code · 50665 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

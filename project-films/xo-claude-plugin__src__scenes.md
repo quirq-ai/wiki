@@ -125,4 +125,4 @@ Notable exports: `termCard`, `termCss`, `bar`.
 
 [`xo-claude-plugin/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/src/scenes/_term.mjs) · code · 2707 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._

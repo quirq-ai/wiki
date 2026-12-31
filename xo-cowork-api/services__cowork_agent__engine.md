@@ -46,4 +46,4 @@ Dynamic loader for the active agent's usage module. Functions: `load_usage_modul
 
 [`services/cowork_agent/engine/usage_loader.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/services/cowork_agent/engine/usage_loader.py) · code · 1198 bytes
 
-_Generated 2026-12-30 13:17 UTC from `main`._
+_Generated 2026-12-31 13:35 UTC from `main`._
