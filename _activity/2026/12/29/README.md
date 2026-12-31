@@ -2,7 +2,7 @@
 
 [Activity index](../../../INDEX.md) · [Structured records](records.jsonl)
 
-454 observed records. commit: 45, issue: 11, pull request: 14, workflow: 384.
+455 observed records. commit: 46, issue: 11, pull request: 14, workflow: 384.
 
 | Time (UTC) | Repository | Kind | Author / actor | Activity | State |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | 23:02:42 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52632229227) | failure |
 | 22:58:11 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52631548580) | failure |
 | 22:53:41 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52630839255) | failure |
+| 22:50:10 | [chat](../../../repos/chat.md) | commit | quirq-gates | [Clips: send only their sound to speech-to-text; stop uploads before the disk fills](https://github.com/quirq-ai/chat/commit/7ac8ab2bbe08782934703ffb6f494b31b14d3b6c) |  |
 | 22:49:10 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52630128583) | failure |
 | 22:44:37 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52629413006) | failure |
 | 22:40:07 | [gardener](../../../repos/gardener.md) | workflow | github-actions\[bot\] | [tree-status](https://github.com/quirq-ai/gardener/actions/runs/52628709086) | failure |
