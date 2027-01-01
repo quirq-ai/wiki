@@ -13,4 +13,4 @@ hosting behind app.xo.builders.
 
 [`plugins/xo/skills/launchpad/SKILL.md`](https://github.com/quirq-ai/xo-claude-plugin/blob/main/plugins/xo/skills/launchpad/SKILL.md) · code · 8811 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

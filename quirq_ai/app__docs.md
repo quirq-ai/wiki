@@ -25,4 +25,4 @@ Next APIs).
 
 [`app/docs/page.tsx`](https://github.com/quirq-ai/quirq_ai/blob/main/app/docs/page.tsx) · code · 7273 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

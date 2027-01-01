@@ -52,4 +52,4 @@ exterior distance, and lit DE raymarching. Notable exports: `paletteIndex`,
 
 [`src/fractal/shaders.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/fractal/shaders.js) · code · 16992 bytes
 
-_Generated 2026-12-31 13:35 UTC from `quirq`._
+_Generated 2027-01-01 14:03 UTC from `quirq`._

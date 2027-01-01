@@ -66,4 +66,4 @@ standard library (serve.py:1-24).
 
 [`xo-swim/assets/plates/src/serve.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-swim/assets/plates/src/serve.mjs) · code · 5279 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

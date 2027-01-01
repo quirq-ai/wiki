@@ -46,4 +46,4 @@ Python project metadata and tool configuration.
 
 [`pyproject.toml`](https://github.com/quirq-ai/qq/blob/main/pyproject.toml) · code · 968 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

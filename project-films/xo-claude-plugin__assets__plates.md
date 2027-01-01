@@ -34,4 +34,4 @@ source.
 
 [`xo-claude-plugin/assets/plates/up.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/assets/plates/up.svg) · code · 7903 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

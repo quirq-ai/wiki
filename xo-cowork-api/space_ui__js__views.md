@@ -34,4 +34,4 @@ export as the module's public entry.
 
 [`space_ui/js/views/sessions.js`](https://github.com/quirq-ai/xo-cowork-api/blob/main/space_ui/js/views/sessions.js) · code · 20829 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

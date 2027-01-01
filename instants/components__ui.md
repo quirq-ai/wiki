@@ -455,4 +455,4 @@ in the browser.
 
 [`components/ui/tooltip.tsx`](https://github.com/quirq-ai/instants/blob/main/components/ui/tooltip.tsx) · code · 1830 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

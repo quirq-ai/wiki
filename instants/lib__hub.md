@@ -15,4 +15,4 @@ a compare-and-swap. A stale head (someone pushed meanwhile) retries from the new
 
 [`lib/hub/commit.ts`](https://github.com/quirq-ai/instants/blob/main/lib/hub/commit.ts) · code · 10982 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

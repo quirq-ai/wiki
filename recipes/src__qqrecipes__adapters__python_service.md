@@ -13,4 +13,4 @@ python-service: a Python server or app run from source on the pinned CPython. Cl
 
 [`src/qqrecipes/adapters/python_service/__init__.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/python_service/__init__.py) · code · 3598 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

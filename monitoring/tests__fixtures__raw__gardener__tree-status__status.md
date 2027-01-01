@@ -31,4 +31,4 @@ consumed by the surrounding app or tooling.
 
 [`tests/fixtures/raw/gardener/tree-status/status/xo-space.json`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gardener/tree-status/status/xo-space.json) · code · 714 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

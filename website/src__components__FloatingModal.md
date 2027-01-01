@@ -16,4 +16,4 @@ Provides a default export as the module's public entry.
 
 [`src/components/FloatingModal/index.tsx`](https://github.com/quirq-ai/website/blob/main/src/components/FloatingModal/index.tsx) · code · 7425 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

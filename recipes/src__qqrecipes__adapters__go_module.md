@@ -20,4 +20,4 @@ library only.
 
 [`src/qqrecipes/adapters/go_module/qq_gotest.go`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/go_module/qq_gotest.go) · code · 5904 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

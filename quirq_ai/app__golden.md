@@ -24,4 +24,4 @@ mad Notable exports: `STORY`.
 
 [`app/golden/story.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/golden/story.ts) · code · 4019 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

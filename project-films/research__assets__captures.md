@@ -86,4 +86,4 @@ generated blobs.
 
 [`research/assets/captures/live-users-csv@2x.png`](https://github.com/quirq-ai/project-films/blob/main/research/assets/captures/live-users-csv@2x.png) · binary · 203205 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

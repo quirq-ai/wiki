@@ -71,4 +71,4 @@ Classes: `Verdict`. Functions: `evaluate`.
 
 [`src/qqgate/verdict.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/verdict.py) · code · 1952 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

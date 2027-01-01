@@ -102,4 +102,4 @@ is serialised on its own and can import nothing). Notable exports: `mount`, `NAM
 
 [`xo-docs/src/scenes/_kit.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-docs/src/scenes/_kit.mjs) · code · 3517 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

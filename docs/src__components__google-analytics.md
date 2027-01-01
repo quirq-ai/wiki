@@ -20,4 +20,4 @@ const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID Notable exports:
 
 [`src/components/google-analytics/provider.tsx`](https://github.com/quirq-ai/docs/blob/main/src/components/google-analytics/provider.tsx) · code · 245 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

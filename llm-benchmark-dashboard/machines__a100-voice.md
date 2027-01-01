@@ -14,4 +14,4 @@ and 4 more. Structured data consumed by the surrounding app or tooling.
 
 [`machines/a100-voice/meta.json`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/machines/a100-voice/meta.json) · code · 12600 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

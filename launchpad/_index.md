@@ -21,4 +21,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `src/xo_launchpad` | 7 | [src__xo_launchpad.md](src__xo_launchpad.md) |
 | `tests` | 4 | [tests.md](tests.md) |
 
-_Generated 2026-12-31 13:34 UTC._
+_Generated 2027-01-01 14:02 UTC._

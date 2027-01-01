@@ -71,4 +71,4 @@ uPlot needs a canvas; jsdom has none. Stub getContext so mounts don't throw.
 
 [`dashboard/vitest.setup.ts`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/vitest.setup.ts) · code · 1263 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

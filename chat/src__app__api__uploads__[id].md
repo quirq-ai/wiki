@@ -15,4 +15,4 @@ Notable exports: `GET`, `DELETE`.
 
 [`src/app/api/uploads/[id]/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/uploads/[id]/route.ts) · code · 2504 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

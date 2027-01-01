@@ -26,4 +26,4 @@ Classes: `UsesTool`.
 
 [`tests/parity_adapters/uses_tool.py`](https://github.com/quirq-ai/qq/blob/main/tests/parity_adapters/uses_tool.py) · code · 356 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

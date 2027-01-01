@@ -92,4 +92,4 @@ reload), and that ending voice mode releases the microphone.
 
 [`e2e/voice.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/voice.mjs) · code · 7252 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

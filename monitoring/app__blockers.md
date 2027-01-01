@@ -20,4 +20,4 @@ Notable exports: `BlockersPage`. Wired into a Next.js app (App Router or Next AP
 
 [`app/blockers/page.tsx`](https://github.com/quirq-ai/monitoring/blob/main/app/blockers/page.tsx) · code · 6869 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

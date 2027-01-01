@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/nemotron-3.5-bolt-e4b__mmlu-pro__20261210-170008/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/nemotron-3.5-bolt-e4b__mmlu-pro__20261210-170008/subjects.csv) · code · 581 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

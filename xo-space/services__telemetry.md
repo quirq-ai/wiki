@@ -85,4 +85,4 @@ Classes: `_CorruptStore`, `Store`. Functions: `zone_of`.
 
 [`services/telemetry/store.py`](https://github.com/quirq-ai/xo-space/blob/main/services/telemetry/store.py) · code · 26882 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

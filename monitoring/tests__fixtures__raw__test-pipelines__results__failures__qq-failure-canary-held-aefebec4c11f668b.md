@@ -15,4 +15,4 @@ tooling.
 
 [`tests/fixtures/raw/test-pipelines/results/failures/qq-failure-canary-held-aefebec4c11f668b/failure.json`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/test-pipelines/results/failures/qq-failure-canary-held-aefebec4c11f668b/failure.json) · code · 529 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:02 UTC from `main`._

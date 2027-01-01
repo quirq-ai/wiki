@@ -34,4 +34,4 @@ executable source.
 
 [`unit-of-work/assets/plates/wall.svg`](https://github.com/quirq-ai/project-films/blob/main/unit-of-work/assets/plates/wall.svg) · code · 22931 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

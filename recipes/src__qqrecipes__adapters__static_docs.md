@@ -30,4 +30,4 @@ PATH.md.
 
 [`src/qqrecipes/adapters/static_docs/qq_serve.mjs`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/static_docs/qq_serve.mjs) · code · 3616 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

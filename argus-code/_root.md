@@ -121,4 +121,4 @@ of this file.
 
 [`uv.lock`](https://github.com/quirq-ai/argus-code/blob/main/uv.lock) · lockfile · 166066 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

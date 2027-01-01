@@ -38,4 +38,4 @@ plate). Notable exports: `linkPath`, `WEB`, `ASPECT`, `places`, `radius`, `pageM
 
 [`markov-processes/assets/plates/src/web-geo.mjs`](https://github.com/quirq-ai/project-films/blob/main/markov-processes/assets/plates/src/web-geo.mjs) · code · 1766 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

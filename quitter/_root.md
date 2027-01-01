@@ -82,4 +82,4 @@ export default defineConfig({ plugins: [react()], server: { watch: { usePolling:
 
 [`vite.config.ts`](https://github.com/quirq-ai/quitter/blob/main/vite.config.ts) · code · 179 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

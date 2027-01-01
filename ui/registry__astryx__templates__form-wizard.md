@@ -13,4 +13,4 @@ Copyright (c) Meta Platforms, Inc. and affiliates. Notable exports: `FormWizardP
 
 [`registry/astryx/templates/form-wizard/page.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/templates/form-wizard/page.tsx) · code · 36044 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

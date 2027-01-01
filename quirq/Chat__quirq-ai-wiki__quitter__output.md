@@ -12,4 +12,4 @@ Markdown page “quitter”. A Twitter-style agent activity feed prototype.
 
 [`Chat/quirq-ai-wiki/quitter/output/one-pager.md`](https://github.com/quirq-ai/quirq/blob/main/Chat/quirq-ai-wiki/quitter/output/one-pager.md) · code · 1768 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

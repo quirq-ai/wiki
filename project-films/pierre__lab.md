@@ -68,4 +68,4 @@ scroll over real lines.
 
 [`pierre/lab/shots.mjs`](https://github.com/quirq-ai/project-films/blob/main/pierre/lab/shots.mjs) · code · 5136 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

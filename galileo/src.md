@@ -39,4 +39,4 @@ galileo's sources: what it inspects, by name. A source is one of two kinds: Nota
 
 [`src/sources.mjs`](https://github.com/quirq-ai/galileo/blob/main/src/sources.mjs) · code · 7963 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

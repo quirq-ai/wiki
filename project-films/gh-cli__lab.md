@@ -84,4 +84,4 @@ showed. Classes: `Screen`. Functions: `run`.
 
 [`gh-cli/lab/term.py`](https://github.com/quirq-ai/project-films/blob/main/gh-cli/lab/term.py) · code · 3228 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

@@ -121,4 +121,4 @@ screen pixels for callouts.
 
 [`quirq/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/quirq/src/scenes/_mount.mjs) · code · 3977 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

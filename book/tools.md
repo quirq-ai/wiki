@@ -27,4 +27,4 @@ answers (see AGENTS.md); it can be run again at any time and only changes what y
 
 [`tools/setup.mjs`](https://github.com/quirq-ai/book/blob/main/tools/setup.mjs) · code · 7558 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

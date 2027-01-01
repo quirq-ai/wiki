@@ -15,4 +15,4 @@ Instructions used: `FROM`, `COPY`, `CMD`.
 
 [`examples/container-image/Dockerfile`](https://github.com/quirq-ai/recipes/blob/main/examples/container-image/Dockerfile) · other · 256 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

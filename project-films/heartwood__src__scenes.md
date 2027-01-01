@@ -98,4 +98,4 @@ Callouts that land on the picture go in a timed overlay (.ocam) above it.
 
 [`heartwood/src/scenes/_clip.mjs`](https://github.com/quirq-ai/project-films/blob/main/heartwood/src/scenes/_clip.mjs) · code · 2839 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

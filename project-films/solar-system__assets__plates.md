@@ -41,4 +41,4 @@ executable source.
 
 [`solar-system/assets/plates/terms.svg`](https://github.com/quirq-ai/project-films/blob/main/solar-system/assets/plates/terms.svg) · code · 37930 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

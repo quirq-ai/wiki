@@ -24,4 +24,4 @@ To rebuild the same release (a build-script change): bump revision. Sections: `t
 
 [`toolchains/python/toolchain.toml`](https://github.com/quirq-ai/toolchains/blob/main/toolchains/python/toolchain.toml) · code · 2657 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

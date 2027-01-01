@@ -15,4 +15,4 @@ APIs).
 
 [`app/blog/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/blog/page.tsx) · code · 5460 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

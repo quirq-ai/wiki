@@ -13,4 +13,4 @@ const Mono = ({ children }: { children: string }) => {children} Notable exports:
 
 [`dashboard/src/features/settings/SettingsPage.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/settings/SettingsPage.tsx) · code · 5098 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

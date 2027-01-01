@@ -39,4 +39,4 @@ Try once: one read-only run of an agent, before you rely on it. Classes: `TryRef
 
 [`services/cowork_agent/storm/jobs/tries.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/storm/jobs/tries.py) · code · 9865 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

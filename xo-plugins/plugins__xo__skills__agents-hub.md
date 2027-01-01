@@ -23,4 +23,4 @@ bash, zsh) and the hub token never passes through the shell or the conversation.
 
 [`plugins/xo/skills/agents-hub/hub.mjs`](https://github.com/quirq-ai/xo-plugins/blob/main/plugins/xo/skills/agents-hub/hub.mjs) · code · 12468 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

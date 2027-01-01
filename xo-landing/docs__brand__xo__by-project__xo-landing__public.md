@@ -29,4 +29,4 @@ executable source.
 
 [`docs/brand/xo/by-project/xo-landing/public/xo-logo.svg`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-landing/public/xo-logo.svg) · code · 754 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

@@ -230,4 +230,4 @@ generated blobs.
 
 [`minutes/assets/captures/transcript@2x.png`](https://github.com/quirq-ai/project-films/blob/main/minutes/assets/captures/transcript@2x.png) · binary · 279008 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

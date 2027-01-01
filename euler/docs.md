@@ -42,4 +42,4 @@ build, and launch it at http://localhost:2713.
 
 [`docs/euler.md`](https://github.com/quirq-ai/euler/blob/main/docs/euler.md) · code · 5865 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

@@ -90,4 +90,4 @@ executable source.
 
 [`pubsub/assets/plates/village.svg`](https://github.com/quirq-ai/project-films/blob/main/pubsub/assets/plates/village.svg) · code · 27512 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

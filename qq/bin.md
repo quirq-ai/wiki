@@ -12,4 +12,4 @@ Extensionless file `qq`. qq bootstrap. Put this directory on PATH, like depot_to
 
 [`bin/qq`](https://github.com/quirq-ai/qq/blob/main/bin/qq) · other · 1016 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

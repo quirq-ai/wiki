@@ -19,4 +19,4 @@ const Pending = () => ( Notable exports: `router`.
 
 [`dashboard/src/app/router.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/app/router.tsx) · code · 639 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

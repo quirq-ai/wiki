@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2026-12-31T13:35:50.910982+00:00",
+  "generated_at": "2027-01-01T14:03:54.122139+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -301,7 +301,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/perf",
-      "pushed_at": "2026-12-31T11:15:41Z",
+      "pushed_at": "2026-12-31T18:54:19Z",
       "sha": "25204c7e0d366d3990f5e769461505c51fbf456a"
     },
     {
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2026-12-31T08:04:15Z",
+      "pushed_at": "2027-01-01T07:40:19Z",
       "sha": "94c9d9b90fe71488d33c0d88d3e5337fd1a58a10"
     },
     {
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2026-12-31T06:50:00Z",
+      "pushed_at": "2027-01-01T07:14:56Z",
       "sha": "e1ec337034475d6ac682c993f2bc78f07275f619"
     },
     {

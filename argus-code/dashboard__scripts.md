@@ -13,4 +13,4 @@ excluded).
 
 [`dashboard/scripts/size.mjs`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/scripts/size.mjs) · code · 746 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

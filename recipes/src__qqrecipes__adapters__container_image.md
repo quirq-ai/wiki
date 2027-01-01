@@ -22,4 +22,4 @@ more.
 
 [`src/qqrecipes/adapters/container_image/qq_container.py`](https://github.com/quirq-ai/recipes/blob/main/src/qqrecipes/adapters/container_image/qq_container.py) · code · 14983 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

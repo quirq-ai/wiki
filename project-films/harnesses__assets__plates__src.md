@@ -136,4 +136,4 @@ column 3. Notable exports: `TOTALS`.
 
 [`harnesses/assets/plates/src/totals.mjs`](https://github.com/quirq-ai/project-films/blob/main/harnesses/assets/plates/src/totals.mjs) · code · 1901 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

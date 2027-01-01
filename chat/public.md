@@ -44,4 +44,4 @@ against aliasing).
 
 [`public/voice-worklet.js`](https://github.com/quirq-ai/chat/blob/main/public/voice-worklet.js) · code · 1122 bytes
 
-_Generated 2026-12-31 13:34 UTC from `main`._
+_Generated 2027-01-01 14:01 UTC from `main`._

@@ -27,4 +27,4 @@ JSON document `workspace_messages.json` whose top-level keys are `about`, `proje
 
 [`tests/fixtures/storm/workspace_messages.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/fixtures/storm/workspace_messages.json) · code · 2398 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._

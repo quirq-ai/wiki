@@ -122,4 +122,4 @@ the inner .cam wrapper, never the mount's clip. Notable exports: `mount`, `PL`, 
 
 [`argus-code/src/scenes/_mount.mjs`](https://github.com/quirq-ai/project-films/blob/main/argus-code/src/scenes/_mount.mjs) · code · 1419 bytes
 
-_Generated 2026-12-31 13:35 UTC from `main`._
+_Generated 2027-01-01 14:03 UTC from `main`._
