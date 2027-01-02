@@ -20,4 +20,4 @@ executable source.
 
 [`xo-docs/assets/plates/source.svg`](https://github.com/quirq-ai/project-films/blob/main/xo-docs/assets/plates/source.svg) · code · 8549 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

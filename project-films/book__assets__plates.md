@@ -34,4 +34,4 @@ executable source.
 
 [`book/assets/plates/small.svg`](https://github.com/quirq-ai/project-films/blob/main/book/assets/plates/small.svg) · code · 9991 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

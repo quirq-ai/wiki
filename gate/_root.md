@@ -65,4 +65,4 @@ dependencies`, `project.scripts`, `tool.setuptools.packages.find`,
 
 [`pyproject.toml`](https://github.com/quirq-ai/gate/blob/main/pyproject.toml) · code · 837 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

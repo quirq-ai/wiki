@@ -24,4 +24,4 @@ MODIFY TABLES IN YOUR MODULE SOURCE CODE INSTEAD. Notable exports:
 
 [`cli/src/module_bindings/types/reducers.ts`](https://github.com/quirq-ai/space-hub/blob/main/cli/src/module_bindings/types/reducers.ts) · code · 7409 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

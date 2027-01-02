@@ -58,4 +58,4 @@ Run a scripted terminal session for real and record its output with timings. Fun
 
 [`scripts/videos/recorder.py`](https://github.com/quirq-ai/docs/blob/main/scripts/videos/recorder.py) · code · 3182 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

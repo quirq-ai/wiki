@@ -68,4 +68,4 @@ crosses both slits and its current at the screen carries the stripes.
 
 [`quantum-lab/assets/plates/src/paths.mjs`](https://github.com/quirq-ai/project-films/blob/main/quantum-lab/assets/plates/src/paths.mjs) · code · 5460 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

@@ -71,4 +71,4 @@ against FACTS.md. scripts/voice.mjs renders it with the voice below. Notable exp
 
 [`agent-control-plane/src/script.mjs`](https://github.com/quirq-ai/project-films/blob/main/agent-control-plane/src/script.mjs) · code · 3675 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

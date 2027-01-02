@@ -19,11 +19,11 @@ as JPEG, which also leaves out their EXIF data (where and when they were taken).
 
 import { AlertIcon, ArrowDownIcon, CameraIcon, ChevronDownIcon, CloseIcon, DeleteIcon,
 EditIcon, InstallIcon, LightbulbIcon, MicIcon, MenuIcon, MoreIcon, NewChatIcon,
-PaperclipIcon, PlugIcon, RetryIcon, ScreenShareIcon, SendIcon, SidebarIcon, QuirqIcon,
-QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from "./Icons"; type UiStatus =
-MessageRow["status"] | "st Notable exports: `ChatApp`.
+PaperclipIcon, CodeIcon, PlugIcon, RetryIcon, ScreenShareIcon, SendIcon, SidebarIcon,
+QuirqIcon, QuirqMark, QuirqWordmark, StopIcon, ToolIcon, } from "./Icons"; type UiStatus =
+MessageRow["stat Notable exports: `ChatApp`.
 
-[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 43294 bytes
+[`src/components/ChatApp.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/ChatApp.tsx) · code · 43439 bytes
 
 ### Connectors.tsx
 
@@ -38,9 +38,9 @@ the browser.
 
 Icons from xo-coworker's icon pack (core/ui/icons/source/xo), drawn in the current text
 colour. Notable exports: `MoreIcon`, `StopIcon`, `QuirqMark`, `QuirqIcon`, `QuirqWordmark`,
-`PlayIcon`, `SidebarIcon`, `NewChatIcon`, and 23 more.
+`PlayIcon`, `SidebarIcon`, `NewChatIcon`, and 24 more.
 
-[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 9850 bytes
+[`src/components/Icons.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Icons.tsx) · code · 9970 bytes
 
 ### Main.tsx
 
@@ -69,10 +69,10 @@ the browser.
 ### Usage.tsx
 
 What the user has used and has left at the inference gateway: a meter in the sidebar,
-details in a panel. Notable exports: `UsageCard`, `UsagePanel`. Marked `'use client'` so it
-runs in the browser.
+details in a panel. Notable exports: `UsageCard`, `UsagePanel`, `UsageDetails`, `planName`.
+Marked `'use client'` so it runs in the browser.
 
-[`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 6638 bytes
+[`src/components/Usage.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Usage.tsx) · code · 7103 bytes
 
 ### Voice.tsx
 
@@ -84,4 +84,4 @@ saved in the chat as text.
 
 [`src/components/Voice.tsx`](https://github.com/quirq-ai/chat/blob/main/src/components/Voice.tsx) · code · 19326 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

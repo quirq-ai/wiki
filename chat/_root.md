@@ -55,7 +55,7 @@ The project README (“quirq chat”). A small chat app for quirq inference, in 
 look with quirq's logo: sign in with your xo account, chat with the models the gateway
 serves, find your conversations on the left, and see how much of your plan you have used.
 
-[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 18007 bytes
+[`README.md`](https://github.com/quirq-ai/chat/blob/main/README.md) · code · 20934 bytes
 
 ### docker-start.sh
 
@@ -100,4 +100,4 @@ Downstream `tsc` and bundlers read it to typecheck and emit.
 
 [`tsconfig.json`](https://github.com/quirq-ai/chat/blob/main/tsconfig.json) · code · 670 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

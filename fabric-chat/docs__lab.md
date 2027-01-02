@@ -55,4 +55,4 @@ and both orderers.
 
 [`docs/lab/who-needs-whom.ts`](https://github.com/quirq-ai/fabric-chat/blob/main/docs/lab/who-needs-whom.ts) · code · 6009 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

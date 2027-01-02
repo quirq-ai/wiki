@@ -61,4 +61,4 @@ up: ONE HELPER, CREATE TO READY.
 
 [`xo-claude-plugin/assets/plates/src/up.mjs`](https://github.com/quirq-ai/project-films/blob/main/xo-claude-plugin/assets/plates/src/up.mjs) · code · 4851 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

@@ -19,4 +19,4 @@ Source protocol — what every runtime source must implement. Classes: `Presence
 
 [`services/cowork_agent/visualizer/sources/base.py`](https://github.com/quirq-ai/xo-space/blob/main/services/cowork_agent/visualizer/sources/base.py) · code · 1462 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

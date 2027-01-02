@@ -19,4 +19,4 @@ Centralized Claude Code client with Claude-native skills support. Classes:
 
 [`config/models/claude_code/client.py`](https://github.com/quirq-ai/xo-cowork-api/blob/main/config/models/claude_code/client.py) · code · 11121 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

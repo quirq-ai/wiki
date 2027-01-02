@@ -14,4 +14,4 @@ or tooling.
 
 [`docs/brand/xo/by-project/xo-phone-os/public/page-data/pricing/page-data.json`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-project/xo-phone-os/public/page-data/pricing/page-data.json) · code · 143 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

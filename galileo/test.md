@@ -38,4 +38,4 @@ Sources: names, where a source is, which source a Host means, and the list galil
 
 [`test/sources.test.mjs`](https://github.com/quirq-ai/galileo/blob/main/test/sources.test.mjs) · code · 7000 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

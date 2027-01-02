@@ -208,4 +208,4 @@ is plain JSON so the index can be inspected by hand. Notable exports: `PageKind`
 
 [`lib/types.ts`](https://github.com/quirq-ai/innernet/blob/main/lib/types.ts) · code · 7948 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

@@ -8,13 +8,13 @@ Each heading is a file that lives **directly** in this folder. Nested folders ha
 
 ### admin.ts
 
-/** * The token the admin dashboard sends to /api/admin/*. CHAT_ADMIN_TOKEN if set, else
-derived from the Clerk * secret key (HKDF-SHA256), so the dashboard, which holds the same
-key, needs no second secret. The gateway * derives its own with "gateway" in place of "chat"
-(inference repo, gateway/app.py admin_token_for). */ export function adminToken(): strin
+/** * The token the admin dashboard sends to /api/admin/* to read. Changes (plans) take the
+write token below. CHAT_ADMIN_TOKEN if set, else derived from the Clerk * secret key (HKDF-
+SHA256), so the dashboard, which holds the same key, needs no second secret. The gateway *
+derives its own with "gateway" in place of "chat" (inference repo, gateway/app.py admi
 Notable exports: `adminToken`, `adminRefusal`.
 
-[`src/lib/admin.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/admin.ts) · code · 1298 bytes
+[`src/lib/admin.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/admin.ts) · code · 1548 bytes
 
 ### approvals.ts
 
@@ -42,17 +42,34 @@ Conversations and messages, in one SQLite file under DATA_DIR (a persistent disk
 Launchpad). Every query is scoped by the signed-in user's id, so one user can never read
 another's chats. Notable exports: `database`, `listConversations`, `getConversation`,
 `createConversation`, `renameConversation`, `deleteConversation`, `addMessage`,
-`dropTrailingAnswers`, and 18 more.
+`dropTrailingAnswers`, and 26 more.
 
-[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 14907 bytes
+[`src/lib/db.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/db.ts) · code · 18895 bytes
+
+### developer-route.ts
+
+What every /api/developer route shares: who is asking, and errors as JSON the page can show.
+Notable exports: `signedIn`, `failure`, `asOwner`, `noStore`.
+
+[`src/lib/developer-route.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/developer-route.ts) · code · 1388 bytes
+
+### developer.ts
+
+The Developers page's server side: whose keys (the user's own, or a team's they belong to),
+making and revoking inference keys, and plans. Keys are Clerk API keys with the scope
+`inference`; the gateway checks them with Clerk. A key's secret leaves this server once, in
+the answer that made it. Notable exports: `ownersOf`, `ownerFor`, `listKeys`, `createKey`,
+`revokeKey`, `readingKey`, `setPlan`, `DevError`, and 5 more.
+
+[`src/lib/developer.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/developer.ts) · code · 8688 bytes
 
 ### inference.ts
 
 The inference gateway: an OpenAI-compatible API (chat completions, models) that takes the
 user's key. Notable exports: `supportsTools`, `markNoTools`, `gatewayFetch`, `errorOf`,
-`listModels`, `titleFor`, `usageFor`, `GatewayError`, and 9 more.
+`listModels`, `titleFor`, `usageFor`, `listAllModels`, and 16 more.
 
-[`src/lib/inference.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/inference.ts) · code · 6795 bytes
+[`src/lib/inference.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/inference.ts) · code · 10147 bytes
 
 ### key.ts
 
@@ -108,4 +125,4 @@ Marked `'use client'` so it runs in the browser.
 
 [`src/lib/voice.ts`](https://github.com/quirq-ai/chat/blob/main/src/lib/voice.ts) · code · 2737 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

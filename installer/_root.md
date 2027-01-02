@@ -70,4 +70,4 @@ requirements-ci.txt.
 
 [`requirements-ci.txt`](https://github.com/quirq-ai/installer/blob/main/requirements-ci.txt) · code · 18767 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

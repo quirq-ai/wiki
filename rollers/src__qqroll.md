@@ -75,4 +75,4 @@ roll its manifest to the promoted digests and open (or refresh) one roll PR. Cla
 
 [`src/qqroll/rotation.py`](https://github.com/quirq-ai/rollers/blob/main/src/qqroll/rotation.py) · code · 6187 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

@@ -110,4 +110,4 @@ blobs.
 
 [`kurukshetra/assets/captures/title.png`](https://github.com/quirq-ai/project-films/blob/main/kurukshetra/assets/captures/title.png) · binary · 2134584 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

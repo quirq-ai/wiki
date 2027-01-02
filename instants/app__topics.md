@@ -13,4 +13,4 @@ Wired into a Next.js app (App Router or Next APIs).
 
 [`app/topics/page.tsx`](https://github.com/quirq-ai/instants/blob/main/app/topics/page.tsx) · code · 1825 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

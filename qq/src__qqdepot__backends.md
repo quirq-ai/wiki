@@ -20,4 +20,4 @@ GitHub backend: thin wrappers over the gh command line. Functions: `repo`, `defa
 
 [`src/qqdepot/backends/github.py`](https://github.com/quirq-ai/qq/blob/main/src/qqdepot/backends/github.py) · code · 7041 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

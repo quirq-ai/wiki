@@ -114,4 +114,4 @@ token, or a scratch path (STORYBOARD.md says which). Notable exports: `termCard`
 
 [`claude-code/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/claude-code/src/scenes/_term.mjs) · code · 2828 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

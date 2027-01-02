@@ -98,4 +98,4 @@ npm package manifest for `explainer-film`. Scripts: `postinstall`, `build`, `dev
 
 [`what-the-parser-hears/package.json`](https://github.com/quirq-ai/project-films/blob/main/what-the-parser-hears/package.json) · code · 781 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

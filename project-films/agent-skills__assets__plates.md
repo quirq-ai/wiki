@@ -55,4 +55,4 @@ executable source.
 
 [`agent-skills/assets/plates/steps.svg`](https://github.com/quirq-ai/project-films/blob/main/agent-skills/assets/plates/steps.svg) · code · 7036 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

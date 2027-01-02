@@ -27,4 +27,4 @@ structural rules. One claim per line. No narrative.
 
 [`services/cowork_agent/project_template/memory/semantic/project-facts.md`](https://github.com/quirq-ai/xo-cowork-api/blob/main/services/cowork_agent/project_template/memory/semantic/project-facts.md) · code · 141 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

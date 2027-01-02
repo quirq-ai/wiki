@@ -96,4 +96,4 @@ Notable exports: `defaultBackend`, `cleanSecret`, `Vault`.
 
 [`src/vault.js`](https://github.com/quirq-ai/liftoff/blob/main/src/vault.js) · code · 6404 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

@@ -22,4 +22,4 @@ Classes: `_NoRedirect`, `WorkflowProblem`. Functions: `generated_workflow`,
 
 [`src/qqgate/backends/github.py`](https://github.com/quirq-ai/gate/blob/main/src/qqgate/backends/github.py) · code · 48783 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

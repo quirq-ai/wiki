@@ -16,4 +16,4 @@ more. Structured data consumed by the surrounding app or tooling.
 
 [`tests/golden/connect.json`](https://github.com/quirq-ai/xo-space/blob/main/tests/golden/connect.json) · code · 10408 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

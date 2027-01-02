@@ -14,4 +14,4 @@ config`, `test-pipelines`, `gate`.
 
 [`tests/fixtures/raw/gardener/main/pins.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gardener/main/pins.toml) · code · 699 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

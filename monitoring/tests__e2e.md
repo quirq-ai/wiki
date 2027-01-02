@@ -42,4 +42,4 @@ height: 844 }, { name: "1280", width: 1280, height: 800 }, ] as const.
 
 [`tests/e2e/shell.spec.ts`](https://github.com/quirq-ai/monitoring/blob/main/tests/e2e/shell.spec.ts) · code · 2805 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

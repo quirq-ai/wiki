@@ -30,4 +30,4 @@ __name__ == '__main__'`. Classes: `SpecError`. Functions: `load_repo_config`, `l
 
 [`tools/qqtc.py`](https://github.com/quirq-ai/toolchains/blob/main/tools/qqtc.py) · code · 30398 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

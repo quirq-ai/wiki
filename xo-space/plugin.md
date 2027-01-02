@@ -13,4 +13,4 @@ space](https://github.com/quirq-ai/xo-space), the local control plane for AI cod
 
 [`plugin/README.md`](https://github.com/quirq-ai/xo-space/blob/main/plugin/README.md) · code · 1188 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

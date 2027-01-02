@@ -16,4 +16,4 @@ builders into infra-config pipelines.toml and compute them too.
 
 [`tests/fixtures/raw/gate/main/settings/github.toml`](https://github.com/quirq-ai/monitoring/blob/main/tests/fixtures/raw/gate/main/settings/github.toml) · code · 14420 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

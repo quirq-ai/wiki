@@ -14,4 +14,4 @@ exports: `MetricStrip`, `Metric`, `MetricStripProps`.
 
 [`registry/astryx/metric-strip/metric-strip.tsx`](https://github.com/quirq-ai/ui/blob/main/registry/astryx/metric-strip/metric-strip.tsx) · code · 1977 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

@@ -13,4 +13,4 @@ http://www.apache.org/licenses/.
 
 [`src/qqsync/licences/Apache-2.0.txt`](https://github.com/quirq-ai/sync/blob/main/src/qqsync/licences/Apache-2.0.txt) · code · 10280 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

@@ -13,4 +13,4 @@ const DIR = path.join(process.cwd(), ".quirq", "journeys") Notable exports: `GET
 
 [`app/api/journeys/[slug]/route.ts`](https://github.com/quirq-ai/quirq_ai/blob/main/app/api/journeys/[slug]/route.ts) · code · 1052 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

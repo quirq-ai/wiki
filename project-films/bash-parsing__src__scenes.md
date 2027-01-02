@@ -189,4 +189,4 @@ Notable exports: `termCard`, `termCss`.
 
 [`bash-parsing/src/scenes/_term.mjs`](https://github.com/quirq-ai/project-films/blob/main/bash-parsing/src/scenes/_term.mjs) · code · 2559 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

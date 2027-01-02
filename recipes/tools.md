@@ -22,4 +22,4 @@ test. Runnable as a script via `if __name__ == '__main__'`. Functions: `run_test
 
 [`tools/check_planted_bug.py`](https://github.com/quirq-ai/recipes/blob/main/tools/check_planted_bug.py) · code · 2658 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

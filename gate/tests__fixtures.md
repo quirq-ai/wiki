@@ -56,4 +56,4 @@ comments trimmed. Sections: `[targets`, `qq`, `toolchains.python`,
 
 [`tests/fixtures/xo.repo.toml`](https://github.com/quirq-ai/gate/blob/main/tests/fixtures/xo.repo.toml) · code · 580 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

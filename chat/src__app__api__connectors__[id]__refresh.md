@@ -13,4 +13,4 @@ server wants the person to sign in (first, or again). Notable exports: `POST`.
 
 [`src/app/api/connectors/[id]/refresh/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/connectors/[id]/refresh/route.ts) · code · 788 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

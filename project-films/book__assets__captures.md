@@ -150,4 +150,4 @@ blobs.
 
 [`book/assets/captures/local-status-pending@2x.png`](https://github.com/quirq-ai/project-films/blob/main/book/assets/captures/local-status-pending@2x.png) · binary · 88078 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

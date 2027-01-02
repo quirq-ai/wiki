@@ -35,4 +35,4 @@ Pages below follow the org wiki convention: one markdown file per source directo
 | `tools` | 0 | [tools.md](tools.md) |
 | `tools/import-quirq` | 7 | [tools__import-quirq.md](tools__import-quirq.md) |
 
-_Generated 2027-01-01 14:03 UTC._
+_Generated 2027-01-02 12:44 UTC._

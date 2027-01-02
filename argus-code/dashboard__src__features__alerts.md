@@ -16,4 +16,4 @@ Notable exports: `AlertsPage`.
 
 [`dashboard/src/features/alerts/AlertsPage.tsx`](https://github.com/quirq-ai/argus-code/blob/main/dashboard/src/features/alerts/AlertsPage.tsx) · code · 5906 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

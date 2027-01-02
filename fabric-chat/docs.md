@@ -50,4 +50,4 @@ executable source.
 
 [`docs/send.svg`](https://github.com/quirq-ai/fabric-chat/blob/main/docs/send.svg) · code · 4746 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

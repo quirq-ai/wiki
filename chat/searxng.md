@@ -16,4 +16,4 @@ not set here is SearXNG's own default.
 
 [`searxng/settings.yml`](https://github.com/quirq-ai/chat/blob/main/searxng/settings.yml) · code · 1251 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

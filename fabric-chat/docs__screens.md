@@ -102,4 +102,4 @@ generated blobs.
 
 [`docs/screens/side-by-side.png`](https://github.com/quirq-ai/fabric-chat/blob/main/docs/screens/side-by-side.png) · binary · 418598 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

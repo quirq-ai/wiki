@@ -561,4 +561,4 @@ exports: `createLeafGeometry`, `rootReadableViewport`, `TreeScene`.
 
 [`src/data-lab/tree-scene.js`](https://github.com/quirq-ai/quirqy/blob/quirq/src/data-lab/tree-scene.js) · code · 53961 bytes
 
-_Generated 2027-01-01 14:03 UTC from `quirq`._
+_Generated 2027-01-02 12:44 UTC from `quirq`._

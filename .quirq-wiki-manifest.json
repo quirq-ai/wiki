@@ -1,6 +1,6 @@
 {
   "org": "quirq-ai",
-  "generated_at": "2027-01-01T14:03:54.122139+00:00",
+  "generated_at": "2027-01-02T12:44:20.838006+00:00",
   "skip_archived": true,
   "excluded_repos": [
     "wiki"
@@ -49,8 +49,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/chat",
-      "pushed_at": "2026-12-30T15:29:24Z",
-      "sha": "f571c665eb57045f1177a2072d658c709c4e432d"
+      "pushed_at": "2027-01-01T18:45:49Z",
+      "sha": "3d127035d7f900b1c975cdbff2da3422776c12e9"
     },
     {
       "name": "claude-code",
@@ -112,8 +112,8 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/experiments",
-      "pushed_at": "2026-12-15T14:27:58Z",
-      "sha": "bdf665c59b329ec36fccde17b94a4c552705c96e"
+      "pushed_at": "2027-01-01T19:01:03Z",
+      "sha": "d18f2792376fd8efeb4ebb88ecdb28f631d01275"
     },
     {
       "name": "fabric-chat",
@@ -382,7 +382,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/release",
-      "pushed_at": "2027-01-01T07:40:19Z",
+      "pushed_at": "2027-01-02T07:40:26Z",
       "sha": "94c9d9b90fe71488d33c0d88d3e5337fd1a58a10"
     },
     {
@@ -445,7 +445,7 @@
       "archived": false,
       "default_branch": "main",
       "html_url": "https://github.com/quirq-ai/test-pipelines",
-      "pushed_at": "2027-01-01T07:14:56Z",
+      "pushed_at": "2027-01-02T06:45:28Z",
       "sha": "e1ec337034475d6ac682c993f2bc78f07275f619"
     },
     {

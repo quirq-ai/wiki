@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/nemotron-3.5-lightning-30b-a3b__mmlu-pro__20261210-223934/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/nemotron-3.5-lightning-30b-a3b__mmlu-pro__20261210-223934/subjects.csv) · code · 579 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

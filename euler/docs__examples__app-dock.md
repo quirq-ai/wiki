@@ -22,4 +22,4 @@ the app's custom dock assets have loaded. Notable exports: `mount`.
 
 [`docs/examples/app-dock/dock.js`](https://github.com/quirq-ai/euler/blob/main/docs/examples/app-dock/dock.js) · code · 5962 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

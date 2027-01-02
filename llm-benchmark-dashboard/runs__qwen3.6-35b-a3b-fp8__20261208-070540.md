@@ -46,4 +46,4 @@ Csv file `users.csv`.
 
 [`runs/qwen3.6-35b-a3b-fp8__20261208-070540/users.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/runs/qwen3.6-35b-a3b-fp8__20261208-070540/users.csv) · code · 1768 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

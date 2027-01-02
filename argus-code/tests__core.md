@@ -30,4 +30,4 @@ Shutdown must not close SQLite under a live writer thread (H5). Classes: `_DBPro
 
 [`tests/core/test_runtime_shutdown.py`](https://github.com/quirq-ai/argus-code/blob/main/tests/core/test_runtime_shutdown.py) · code · 8914 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

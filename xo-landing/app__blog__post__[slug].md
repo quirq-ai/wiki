@@ -13,4 +13,4 @@ export const dynamic = "force-dynamic" Notable exports: `generateMetadata`,
 
 [`app/blog/post/[slug]/page.tsx`](https://github.com/quirq-ai/xo-landing/blob/main/app/blog/post/[slug]/page.tsx) · code · 3506 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

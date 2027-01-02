@@ -16,4 +16,4 @@ Notable exports: `Console`. Marked `'use client'` so it runs in the browser.
 
 [`src/components/console.tsx`](https://github.com/quirq-ai/cli-console/blob/main/src/components/console.tsx) · code · 22904 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

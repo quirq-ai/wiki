@@ -33,4 +33,4 @@ linux/arm64) at a pinned commit. It never runs package (a push). Sections: `qq`,
 
 [`tests/fixtures/xo-space-image.repo.toml`](https://github.com/quirq-ai/recipes/blob/main/tests/fixtures/xo-space-image.repo.toml) · code · 565 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

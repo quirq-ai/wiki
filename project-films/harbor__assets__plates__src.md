@@ -85,4 +85,4 @@ sizes are read from the lab's output, never typed.
 
 [`harbor/assets/plates/src/stage-geo.mjs`](https://github.com/quirq-ai/project-films/blob/main/harbor/assets/plates/src/stage-geo.mjs) · code · 8047 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

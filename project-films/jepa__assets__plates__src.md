@@ -57,4 +57,4 @@ toy's pixels and the real table share their places. Everything is given in units
 
 [`jepa/assets/plates/src/room-geo.mjs`](https://github.com/quirq-ai/project-films/blob/main/jepa/assets/plates/src/room-geo.mjs) · code · 7118 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:43 UTC from `main`._

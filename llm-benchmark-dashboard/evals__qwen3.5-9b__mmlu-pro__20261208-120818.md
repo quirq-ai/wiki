@@ -26,4 +26,4 @@ Csv file `subjects.csv`.
 
 [`evals/qwen3.5-9b__mmlu-pro__20261208-120818/subjects.csv`](https://github.com/quirq-ai/llm-benchmark-dashboard/blob/main/evals/qwen3.5-9b__mmlu-pro__20261208-120818/subjects.csv) · code · 583 bytes
 
-_Generated 2027-01-01 14:02 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

@@ -31,4 +31,4 @@ surrounding app or tooling.
 
 [`docs/brand/xo/by-type/data/xo-phone-os__page-data.json`](https://github.com/quirq-ai/xo-landing/blob/main/docs/brand/xo/by-type/data/xo-phone-os__page-data.json) · code · 145 bytes
 
-_Generated 2027-01-01 14:03 UTC from `main`._
+_Generated 2027-01-02 12:44 UTC from `main`._

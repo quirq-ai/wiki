@@ -12,4 +12,4 @@ const MAX = 20_000 Notable exports: `POST`.
 
 [`src/app/api/voice/turn/route.ts`](https://github.com/quirq-ai/chat/blob/main/src/app/api/voice/turn/route.ts) · code · 2219 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

@@ -15,4 +15,4 @@ surrounding app or tooling.
 
 [`config/booking.example.json`](https://github.com/quirq-ai/book/blob/main/config/booking.example.json) · code · 376 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._

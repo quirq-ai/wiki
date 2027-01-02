@@ -20,6 +20,16 @@ gateway.
 
 [`e2e/connectors.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/connectors.mjs) · code · 21421 bytes
 
+### developers.mjs
+
+End-to-end check of the Developers page against the real Clerk instance and an inference
+gateway. Makes a throwaway user, signs in, and goes through every tab: makes keys (one
+limited to a model, one expiring), calls the gateway with them, reads usage and requests,
+the quickstart, tools, models, the playground, and asks for Pro, which it approves through
+the admin API as chat-admin would. Then a team: a throwaway organization with a key.
+
+[`e2e/developers.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/developers.mjs) · code · 15985 bytes
+
 ### disk-full.mjs
 
 End-to-end check that a full disk stops photos and clips but not the chat. Start the app
@@ -92,4 +102,4 @@ reload), and that ending voice mode releases the microphone.
 
 [`e2e/voice.mjs`](https://github.com/quirq-ai/chat/blob/main/e2e/voice.mjs) · code · 7252 bytes
 
-_Generated 2027-01-01 14:01 UTC from `main`._
+_Generated 2027-01-02 12:42 UTC from `main`._
